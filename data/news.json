@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:40+00:00",
+ "updated": "2026-11-29T07:25+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -32,40 +32,35 @@
  ],
  "trending": [
   {
-   "topic": "Eisenkot",
-   "sources": 11,
+   "topic": "Espanha",
+   "sources": 8,
    "examples": [
     {
-     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-     "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
-     "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "title": "Spain votes in election that could see far-right Vox enter government",
+     "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
      "source": "France 24"
     },
     {
-     "title": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
-     "source": "Le Monde"
+     "title": "España marca el inicio de un superciclo electoral en Europa",
+     "link": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
+     "source": "El País"
+    },
+    {
+     "title": "Elecciones generales 2026, última hora en directo: horario de los colegios electorales, participación y votaciones del 29N en España",
+     "link": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+     "source": "La Vanguardia"
+    },
+    {
+     "title": "España sitúa a 77 restaurantes entre los mil mejores del mundo según La Liste 2027: estos son los mejor valorados",
+     "link": "https://www.eldiario.es/viajes/espana-situa-77-restaurantes-mil-mejores-mundo-liste-2027-son-mejor-valorados-pm_1_13701877.html",
+     "source": "elDiario.es"
     }
    ]
   },
   {
    "topic": "Netanyahu",
-   "sources": 11,
+   "sources": 6,
    "examples": [
-    {
-     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian"
-    },
     {
      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
      "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
@@ -80,194 +75,95 @@
      "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
      "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
      "source": "Euronews"
+    },
+    {
+     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "topic": "Israel",
-   "sources": 8,
-   "examples": [
-    {
-     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-     "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
-     "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
-     "source": "France 24"
-    },
-    {
-     "title": "Netanyahu propone que Eisenkot sea el próximo primer ministro de Israel en un Ejecutivo rotatorio",
-     "link": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
-     "source": "El País"
-    }
-   ]
-  },
-  {
-   "topic": "Espanha",
+   "topic": "China",
    "sources": 5,
    "examples": [
     {
-     "title": "La ‘baby’ España de Bermúdez se pasea ante Chile en León",
-     "link": "https://elpais.com/deportes/futbol/2026-11-28/la-baby-espana-de-bermudez-se-pasea-ante-chile-en-leon.html",
-     "source": "El País"
-    },
-    {
-     "title": "España se divierte ante Chile pese a fallar dos penaltis",
-     "link": "https://www.lavanguardia.com/deportes/20261128/11695925/espana-divierte-ante-chile-pese-fallar-dos-penaltis.html",
-     "source": "La Vanguardia"
-    },
-    {
-     "title": "La sentencia que impediría a España investigar el naufragio del barco Med Emre en el que murió un marinero",
-     "link": "https://www.eldiario.es/illes-balears/sociedad/sentencia-impediria-espana-investigar-naufragio-barco-med-emre-murio-marinero_1_13700190.html",
-     "source": "elDiario.es"
-    },
-    {
-     "title": "Spanish researcher captures 7 elusive 2-kg wild cats in Costa Rica",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
-     "source": "Times of India"
-    }
-   ]
-  },
-  {
-   "topic": "Afghanistan",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-     "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-     "source": "The Guardian"
-    },
-    {
-     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-     "source": "NPR"
-    },
-    {
-     "title": "Afghanistan: Several killed in blast near middle school",
-     "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    }
-   ]
-  },
-  {
-   "topic": "Angeles",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
+     "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+     "link": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
      "source": "Le Monde"
     },
     {
-     "title": "How an army of rolling robots acts as Santa's little helpers in Los Angeles",
-     "link": "https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles",
+     "title": "Trump, dismissing Chinese espionage, adds to national security concerns",
+     "link": "https://www.latimes.com/politics/story/2026-11-25/trump-dismissing-chinese-espionage-adds-to-counterintelligence-concerns",
      "source": "Los Angeles Times"
     },
     {
-     "title": "Terremoto de magnitude 5 atinge a costa de Los Angeles",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml",
-     "source": "Folha — Mundo"
-    },
-    {
-     "title": "Earthquake and multiple aftershocks rattle Los Angeles",
-     "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+     "title": "South Korea spy agency denies offering China intel on Taiwan",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
      "source": "The Japan Times"
+    },
+    {
+     "title": "‘Strategic significance’: Chinese device breaks efficiency limit for making oxygen on Mars",
+     "link": "https://www.scmp.com/news/china/science/article/3376003/strategic-significance-chinese-device-breaks-efficiency-limit-making-oxygen-mars",
+     "source": "South China Morning Post"
     }
    ]
   },
   {
-   "topic": "Costa",
-   "sources": 4,
+   "topic": "Europa",
+   "sources": 5,
    "examples": [
     {
-     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+     "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
      "source": "The Guardian"
     },
     {
-     "title": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
-     "source": "Le Monde"
+     "title": "España marca el inicio de un superciclo electoral en Europa",
+     "link": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
+     "source": "El País"
     },
     {
-     "title": "Spanish researcher captures 7 elusive 2-kg wild cats in Costa Rica",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
-     "source": "Times of India"
+     "title": "Al volante de RAM Rampage, una 'pickup' americana que aspira a SUV para conquistar Europa",
+     "link": "https://www.eldiario.es/motor/novedades/volante-ram-rampage-pickup-americana-aspira-suv-conquistar-europa_1_13700646.html",
+     "source": "elDiario.es"
     },
     {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "topic": "Ecuador",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-     "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-     "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-     "source": "Euronews"
-    },
-    {
-     "title": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
-     "link": "https://www.infobae.com/america/agencias/2026/11/28/inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-en-visperas-de-elecciones-locales/",
+     "title": "Elecciones en España: una jornada clave para Europa marcada por la crisis de vivienda y posibles avances de la derecha",
+     "link": "https://www.infobae.com/espana/2026/11/29/elecciones-en-espana-una-jornada-clave-para-europa-marcada-por-la-crisis-de-vivienda-y-posibles-avances-de-la-derecha/",
      "source": "Infobae"
-    },
-    {
-     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "topic": "Rica",
-   "sources": 4,
+   "topic": "Taiwan",
+   "sources": 5,
    "examples": [
     {
-     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-     "source": "The Guardian"
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
     },
     {
-     "title": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
-     "source": "Le Monde"
+     "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+     "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+     "source": "NPR"
     },
     {
-     "title": "Spanish researcher captures 7 elusive 2-kg wild cats in Costa Rica",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
+     "title": "South Korea spy agency denies offering China intel on Taiwan",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
+     "source": "The Japan Times"
+    },
+    {
+     "title": "Taiwan referendum backs return to nuclear power, overturns decades-old energy policy",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms",
      "source": "Times of India"
-    },
-    {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "topic": "Rússia",
-   "sources": 4,
+   "topic": "Ucrânia",
+   "sources": 5,
    "examples": [
     {
      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
@@ -280,55 +176,169 @@
      "source": "France 24"
     },
     {
-     "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-     "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-     "source": "The New York Times"
+     "title": "EN DIRECT, guerre en Ukraine : une personne tuée dans des frappes russes nocturnes à Zaporijia",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-une-personne-tuee-dans-des-frappes-russes-nocturnes-a-zaporijia_6816226_3210.html",
+     "source": "Le Monde"
     },
     {
-     "title": "Rússia de Putin apaga memória dos gulags e reabilita imagem de Stálin",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/russia-de-putin-apaga-memoria-dos-gulags-e-reabilita-imagem-de-stalin.shtml",
+     "title": "Ukraine restricts media coverage of Russian strikes on critical infra ahead of winter",
+     "link": "https://timesofindia.indiatimes.com/world/europe/ukraine-restricts-media-coverage-of-russian-strikes-on-critical-infrastructure-ahead-of-winter/articleshow/136259941.cms",
+     "source": "Times of India"
+    }
+   ]
+  },
+  {
+   "topic": "Beach",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+     "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "source": "France 24"
+    },
+    {
+     "title": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+     "link": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+     "source": "Le Monde"
+    },
+    {
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
+   "topic": "Boys",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+     "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "source": "France 24"
+    },
+    {
+     "title": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+     "link": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+     "source": "Le Monde"
+    },
+    {
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
+   "topic": "EUA",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "US military denied any issues with computing platform after hack reported",
+     "link": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
+     "source": "Euronews"
+    },
+    {
+     "title": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
+     "link": "https://www.infobae.com/america/agencias/2026/11/29/iran-informa-de-un-desaparecido-tras-un-ataque-de-eeuu-contra-un-pesquero-en-ormuz/",
+     "source": "Infobae"
+    },
+    {
+     "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
+     "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
+     "source": "Times of India"
+    },
+    {
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
+   "topic": "Eisenkot",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+     "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+     "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "source": "France 24"
+    },
+    {
+     "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+     "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+     "source": "Euronews"
+    },
+    {
+     "title": "Netanyahu diz que aceita abrir mão de ser premiê por acordo com Eisenkot",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml",
      "source": "Folha — Mundo"
     }
    ]
   },
   {
-   "topic": "Albanese",
-   "sources": 3,
+   "topic": "Love",
+   "sources": 4,
    "examples": [
     {
-     "title": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
+     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+     "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "source": "France 24"
+    },
+    {
+     "title": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+     "link": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
      "source": "Le Monde"
     },
     {
-     "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
-     "link": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
-     "source": "El País"
-    },
-    {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+     "source": "South China Morning Post"
     }
    ]
   },
   {
-   "topic": "Argentina",
-   "sources": 3,
+   "topic": "Mike",
+   "sources": 4,
    "examples": [
     {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-     "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+     "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
      "source": "Deutsche Welle"
     },
     {
-     "title": "International court rejects Argentina’s bid to halt Falklands oil project",
-     "link": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project",
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "source": "France 24"
+    },
+    {
+     "title": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+     "link": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+     "source": "Le Monde"
+    },
+    {
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
      "source": "South China Morning Post"
     }
    ]
@@ -344,60 +354,60 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
+     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+     "published": "2026-11-29T07:19+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Google halts 'illegal construction' of Belgian AI data centre",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+     "published": "2026-11-29T02:28+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+    },
+    {
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+     "published": "2026-11-29T02:17+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+     "title": "Watch: Flight aborts landing at LAX due to earthquake",
+     "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+     "published": "2026-11-29T00:15+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
+    },
+    {
+     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+     "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+     "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+     "published": "2026-11-28T23:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+    },
+    {
+     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+     "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+     "published": "2026-11-28T20:57+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
+    },
+    {
+     "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+     "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+     "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+     "published": "2026-11-28T19:54+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+    },
+    {
      "title": "Argentina's bid to stop Falklands oil drilling rejected",
      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
      "published": "2026-11-28T18:01+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-     "published": "2026-11-28T16:53+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
-    },
-    {
-     "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-     "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-     "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-     "published": "2026-11-28T16:18+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
-    },
-    {
-     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-     "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-     "published": "2026-11-28T14:10+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-     "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-     "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-     "published": "2026-11-28T11:35+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
-    },
-    {
-     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-     "published": "2026-11-28T10:34+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-     "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-     "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-     "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-     "published": "2026-11-28T07:31+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
-    },
-    {
-     "title": "Eight killed in Peruvian military helicopter crash",
-     "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-     "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-     "published": "2026-11-28T04:19+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg"
     }
    ]
   },
@@ -409,60 +419,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
-     "title": "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats",
+     "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+     "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=0f6659e9129ff5d3702d82c211931446"
+    },
+    {
+     "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+     "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+     "summary": "£233m contract awarded to Tata IT firm was supposed to fix years of failures under previous administrator Capita Last month, without warning, Maria Spyrou stopped receiving her pension. The retired teacher was informed…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/8fd4df1fe8f474beac20f4dd5e0c92bf6eff14eb/333_0_3305_2643/master/3305.jpg?width=140&quality=85&auto=format&fit=max&s=cda0824ed8f8d8fc458ec567296a3b98"
+    },
+    {
+     "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
      "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled…",
-     "published": "2026-11-28T23:33+00:00",
-     "image": "https://i.guim.co.uk/img/media/81751091bd696b9c728894f6afe67e0be794ceba/364_0_3623_2900/master/3623.jpg?width=140&quality=85&auto=format&fit=max&s=5832fdc7dbec274ce239cc1fdacb2ae4"
+     "published": "2026-11-29T06:39+00:00",
+     "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
     },
     {
-     "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-     "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-     "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues…",
-     "published": "2026-11-28T21:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f"
+     "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+     "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email …",
+     "published": "2026-11-29T06:15+00:00",
+     "image": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=140&quality=85&auto=format&fit=max&s=cd4e928a2e5f579d33b4afa4177cd745"
     },
     {
-     "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
-     "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
-     "summary": "Mohamed Yusuf passes away in hospital after passenger assaulted him in suburban Minnesota city The Somali American Uber driver who was the victim of a brutal attack earlier this month in what his family called a “hate…",
-     "published": "2026-11-28T21:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/29239b5d36bfc3becbfe379a9331bd3437005cae/184_0_1633_1306/master/1633.jpg?width=140&quality=85&auto=format&fit=max&s=71c1f49dea5190e4523ddb7c04894fd8"
+     "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
+     "link": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+     "summary": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce Alan Milburn’s plans to tackle the Neet crisis could help mitigate concerns over shrinking populations, according to…",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/f80afc307589a27ed9fbd5dbef921648d92089e1/0_0_4645_3715/master/4645.jpg?width=140&quality=85&auto=format&fit=max&s=745d083db21a7e9de882c065cf0c80c5"
     },
     {
-     "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-     "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-     "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death…",
-     "published": "2026-11-28T21:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/09efe8473a005868f646b3880c6d76b3420342c7/370_0_3280_2624/master/3280.jpg?width=140&quality=85&auto=format&fit=max&s=c57ca0ba3b727033489de0efdca362fe"
+     "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+     "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals…",
+     "published": "2026-11-29T04:01+00:00",
+     "image": "https://i.guim.co.uk/img/media/d48320e9d03107bcc313ff1d9b68306c1669dc14/573_0_6586_5271/master/6586.jpg?width=140&quality=85&auto=format&fit=max&s=3a206c320e3a752958462a173918fe23"
     },
     {
-     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-     "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-     "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed…",
-     "published": "2026-11-28T20:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5ee73f794a40b201b3e3190b20319b3a"
+     "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+     "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at…",
+     "published": "2026-11-29T04:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=bbd5c4ec64bdcb314e23d557ba797332"
     },
     {
-     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-     "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after…",
-     "published": "2026-11-28T20:04+00:00",
-     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970"
-    },
-    {
-     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-     "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits…",
-     "published": "2026-11-28T20:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/c6984092659bb4d83cb554d43946da1a292e4a85/114_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=3f102f95c6149dfcd314c893caaddd36"
-    },
-    {
-     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-     "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories…",
-     "published": "2026-11-28T18:44+00:00",
-     "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=140&quality=85&auto=format&fit=max&s=188394a6b26f4cc5575dbf0f3048ff11"
+     "title": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
+     "summary": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholes Get our breaking news email , free app or daily news podcast Live votes tracker, map and seat counts…",
+     "published": "2026-11-29T03:50+00:00",
+     "image": "https://i.guim.co.uk/img/media/2c28db42a76a0a95da666e67bb702ea6228c73f0/517_211_1761_1409/master/1761.jpg?width=140&quality=85&auto=format&fit=max&s=825ea9c195c4b8b97acde78820419dcd"
     }
    ]
   },
@@ -539,6 +549,48 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
     {
+     "title": "India, Denmark adopt five-year action plan to boost ties",
+     "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-rdf",
+     "summary": "India and Denmark have hailed the Green Strategic Partnership between them and are looking to elevate it. DW has the latest.",
+     "published": "2026-11-29T06:15+00:00",
+     "image": ""
+    },
+    {
+     "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+     "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf",
+     "summary": "The Beach Boys were known for hits such as \"Surfin' USA\" and \"California Girls,\" among many others. Love had called off several shows this year.",
+     "published": "2026-11-29T06:06+00:00",
+     "image": ""
+    },
+    {
+     "title": "How East Germany boosted Vietnam's coffee industry",
+     "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
+     "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
+     "published": "2026-11-29T05:16+00:00",
+     "image": ""
+    },
+    {
+     "title": "How permanent crisis fuels an appetite for radical change",
+     "link": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-all-1573-rdf",
+     "summary": "The crises themselves might not threaten democracy, but feelings of powerlessness and longing for easy solutions certainly do. But new research has identified ways out of this crisis mode.",
+     "published": "2026-11-29T05:15+00:00",
+     "image": ""
+    },
+    {
+     "title": "Bondi beach attack hero receives Australia's civilian bravery award",
+     "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+     "summary": "Ahmed Al-Amed has received the Cross of Valor for saving lives during the Bondi Beach attack in December 2025. He is just the sixth recipient of the honor.",
+     "published": "2026-11-29T04:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+     "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+     "summary": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" over links to terrorist acts.",
+     "published": "2026-11-29T01:15+00:00",
+     "image": ""
+    },
+    {
      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
      "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
      "summary": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.",
@@ -551,48 +603,6 @@
      "summary": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
      "published": "2026-11-28T20:39+00:00",
      "image": ""
-    },
-    {
-     "title": "UK pensions department confirms cyberattack",
-     "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
-     "summary": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal data was compromised.",
-     "published": "2026-11-28T19:16+00:00",
-     "image": ""
-    },
-    {
-     "title": "Afghanistan: Several killed in blast near middle school",
-     "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-     "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing.",
-     "published": "2026-11-28T17:35+00:00",
-     "image": ""
-    },
-    {
-     "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-     "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
-     "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
-     "published": "2026-11-28T17:28+00:00",
-     "image": ""
-    },
-    {
-     "title": "Albania: Clashes erupt at anti-government protest in Tirana",
-     "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
-     "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tear gas and water cannons against demonstrators.",
-     "published": "2026-11-28T16:34+00:00",
-     "image": ""
-    },
-    {
-     "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
-     "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
-     "summary": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
-     "published": "2026-11-28T15:30+00:00",
-     "image": ""
-    },
-    {
-     "title": "AI-generated lawsuits flood German courts",
-     "link": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
-     "summary": "German courts are being overwhelmed by AI-generated lawsuits, many riddled with errors and running to huge lengths. Some state justice ministers want to introduce a fee to stem the flow, but that brings its own problems.",
-     "published": "2026-11-28T14:13+00:00",
-     "image": ""
     }
    ]
   },
@@ -603,6 +613,20 @@
    "region": "europa",
    "url": "https://www.france24.com/en/rss",
    "items": [
+    {
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "summary": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given.",
+     "published": "2026-11-29T06:55+00:00",
+     "image": "https://s.france24.com/media/display/f262aa68-ebbd-11f1-a904-77d069279b82/w:1024/p:16x9/AP26333170477476.jpg"
+    },
+    {
+     "title": "Spain votes in election that could see far-right Vox enter government",
+     "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+     "summary": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his…",
+     "published": "2026-11-29T06:14+00:00",
+     "image": "https://s.france24.com/media/display/4f9f20ae-ebb8-11f1-a2c8-1991d4929b54/w:1024/p:16x9/2026-11-28T203834Z-1525824542-RC24XOAQTLVU-RTRMADP-3-SPAIN-ELECTION.jpg"
+    },
     {
      "title": "France and seven other countries call for Palestinian elections in early 2027",
      "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
@@ -644,20 +668,6 @@
      "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
      "published": "2026-11-28T14:35+00:00",
      "image": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg"
-    },
-    {
-     "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-     "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
-     "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\". The Friday night strike in…",
-     "published": "2026-11-28T14:31+00:00",
-     "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg"
-    },
-    {
-     "title": "France holds nationwide protests against violence towards women",
-     "link": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-     "summary": "Demonstrations condemning violence against women drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists joining in. The marches come amid a broader wave…",
-     "published": "2026-11-28T14:00+00:00",
-     "image": "https://s.france24.com/media/display/b1f8a3ae-eb33-11f1-b251-174dac1c1bf0/w:1024/p:16x9/EN-20261128-144006-144225-CS.jpg"
     }
    ]
   },
@@ -669,60 +679,60 @@
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
     {
-     "title": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
-     "summary": "Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes…",
-     "published": "2026-11-28T22:15+00:00",
-     "image": "https://img.lemde.fr/2026/11/27/516/0/6192/3096/644/322/60/0/09215a9_ftp-1-wvl6smts5jmw-2026-11-27t182942z-239184642-rc29woajn2fc-rtrmadp-3-costa-rica-united-nations-albanese.JPG"
+     "title": "Suisse : un référendum décisif sur l’assouplissement des exportations d’armes",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/suisse-un-referendum-decisif-sur-l-assouplissement-des-exportations-d-armes_6816319_3210.html",
+     "summary": "Cet assouplissement doit, selon ses partisans, préserver la compétitivité de l’industrie suisse de défense. Même en cas de victoire du oui, les livraisons directes à l’Ukraine resteraient interdites et les transferts…",
+     "published": "2026-11-29T06:43+00:00",
+     "image": "https://img.lemde.fr/2026/11/09/421/0/5919/2959/644/322/60/0/47715ef_ftp-1-jauih9j0rrx2-2026-11-09t060012z-1169312314-rc2gcoa1j2dw-rtrmadp-3-swiss-vote-arms.JPG"
     },
     {
-     "title": "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
-     "summary": "Les pompiers de Los Angeles ont confirmé que le tremblement de terre n’avait pas fait de dégâts significatifs, ajoutant que leur procédure d’urgence en cas de séisme était désormais terminée.",
-     "published": "2026-11-28T21:43+00:00",
-     "image": "https://img.lemde.fr/2026/11/28/500/0/6000/3000/644/322/60/0/e0c7d2c_ftp-1-okd5qg1ev5et-2306757627.jpg"
+     "title": "« Mahmoud Abbas est devenu le président de la division palestinienne et du refus des élections »",
+     "link": "https://www.lemonde.fr/un-si-proche-orient/article/2026/11/29/mahmoud-abbas-est-devenu-le-president-de-la-division-palestinienne-et-du-refus-des-elections_6816286_6116995.html",
+     "summary": "Le président palestinien, désormais nonagénaire, a largement dilapidé l’héritage politique de Yasser Arafat, auquel il a succédé en 2005.",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://img.lemde.fr/2026/11/02/458/0/5500/2750/644/322/60/0/6fb3660_ftp-1-2tggfierx8xn-2026-11-02t153607z-60582879-rc2pfoawisev-rtrmadp-3-israel-palestinians-abbas.JPG"
     },
     {
-     "title": "En Géorgie, des dizaines de milliers de manifestants pro-européens se réunissent dans la capitale",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/en-georgie-des-dizaines-de-milliers-de-manifestants-pro-europeens-se-reunissent-dans-la-capitale_6816143_3210.html",
-     "summary": "Malgré la répression, des centaines de personnes manifestent quotidiennement depuis la suspension, en novembre 2024, du processus d’intégration à l’Union européenne.",
-     "published": "2026-11-28T19:32+00:00",
-     "image": "https://img.lemde.fr/2026/11/28/500/0/6000/3000/644/322/60/0/0d355ee_ftp-1-dn3nvmf2q64i-5b8e14653c5143a5ab8cd3837bc1d5eb-0-067943c9277e490a8d1cb5a84b2923fa.jpg"
+     "title": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+     "link": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+     "summary": "Visage emblématique du groupe de pop-rock américain pendant des décennies, ce natif de Los Angeles avait coécrit et interprété, comme chanteur principal, des classiques tels que « Surfin’ U.S.A. » et « California Girls…",
+     "published": "2026-11-29T05:39+00:00",
+     "image": "https://img.lemde.fr/2026/11/29/78/0/1848/924/644/322/60/0/c4c8d72_ftp-1-gkdtu7jb6s6v-afp-d8xn2we.jpg"
     },
     {
-     "title": "« En Chine, si je me tais, je vis heureux. Mais on est en cage » : Chiang Mai, en Thaïlande, paradis précaire pour intellectuels chinois",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/en-chine-si-je-me-tais-je-vis-heureux-mais-on-est-en-cage-chiang-mai-en-thailande-paradis-precaire-pour-intellectuels-chinois_6816142_3210.html",
-     "summary": "Depuis la pandémie de Covid-19, en 2020, artistes et lettrés chinois ont afflué à Chiang Mai, la plus bohème des villes thaïlandaises, où ils se sentent incomparablement plus libres. Mais l’ombre croissante de Pékin…",
-     "published": "2026-11-28T19:00+00:00",
-     "image": "https://img.lemde.fr/2026/10/16/416/0/5000/2500/644/322/60/0/7b063c8_upload-1-zxg5643fl8ia-jittrapon-kaicome-le-monde-chinese-dissenters-21.jpg"
+     "title": "A Djibouti, l’incessant chassé-croisé migratoire des naufragés de la mer Rouge",
+     "link": "https://www.lemonde.fr/afrique/article/2026/11/29/a-djibouti-l-incessant-chasse-croise-migratoire-des-naufrages-de-la-mer-rouge_6816242_3212.html",
+     "summary": "A Obock, sur les rivages djiboutiens, des Ethiopiens prennent la route de l’Arabie saoudite par la mer Rouge et le Yémen en guerre, tandis que des familles yéménites viennent chercher refuge pour échapper aux combats…",
+     "published": "2026-11-29T05:00+00:00",
+     "image": "https://img.lemde.fr/2026/11/25/767/0/5000/2500/644/322/60/0/5cbb87e_upload-1-bbjo20ejy5cx-000-a97y9dw.jpg"
     },
     {
-     "title": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
-     "summary": "« La tenue d’élections libres et transparentes est indispensable pour préserver les principes démocratiques », écrivent ces pays dans une déclaration conjointe. Les dernières législatives en Palestine remontent à 2006…",
-     "published": "2026-11-28T18:04+00:00",
-     "image": "https://img.lemde.fr/2026/11/28/452/0/5617/2808/644/322/60/0/2fe53bb_upload-1-snoyx2gz5wgi-2026-06-03t181825z-778153767-rc26mlaem0z0-rtrmadp-3-palestinians-politics.JPG"
+     "title": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+     "link": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
+     "summary": "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa « diplomatie des non-alignés ». Le mouvement a multiplié les signaux à l’égard de ce potentiel allié alors que…",
+     "published": "2026-11-29T04:30+00:00",
+     "image": "https://img.lemde.fr/2026/11/13/840/0/6000/3000/644/322/60/0/0dfbaa3_upload-1-20z0ugfousqi-cbi1356142.jpg"
     },
     {
-     "title": "Au Nigeria, une fausse élection organisée pour tester le dispositif électoral avant la présidentielle de janvier",
-     "link": "https://www.lemonde.fr/afrique/article/2026/11/28/au-nigeria-une-fausse-election-organisee-pour-tester-le-dispositif-electoral-avant-la-presidentielle-de-janvier_6816134_3212.html",
-     "summary": "Dans sept semaines, les Nigérians se rendront aux urnes pour élire leur président et leurs parlementaires, dans un pays où les accusations de fraude électorale entachent la plupart des scrutins.",
-     "published": "2026-11-28T17:37+00:00",
-     "image": "https://img.lemde.fr/2026/11/28/0/0/7728/3864/644/322/60/0/3b1a760_ftp-1-5exgj2druuqv-afp-d8w299f.jpg"
+     "title": "EN DIRECT, guerre en Ukraine : une personne tuée dans des frappes russes nocturnes à Zaporijia",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-une-personne-tuee-dans-des-frappes-russes-nocturnes-a-zaporijia_6816226_3210.html",
+     "summary": "Deux autres personnes, dont une mineure, ont été blessées au cours de l’attaque, a annoncé Mykhaïlo Semikine, chef de l’administration militaire régionale, dans la nuit de samedi à dimanche.",
+     "published": "2026-11-29T04:20+00:00",
+     "image": "https://img.lemde.fr/2026/11/25/841/0/5045/2522/644/322/60/0/bcfb2d7_ftp-1-jiztjo5amqbe-2026-11-25t104325z-799415143-rc2wuoahclqk-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG"
     },
     {
-     "title": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
-     "link": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
-     "summary": "M. Eisenkot est chargé de former un gouvernement à la suite des législatives de la fin d’octobre, qui n’ont dégagé aucune majorité absolue, ni pour son camp ni pour celui du premier ministre sortant.",
-     "published": "2026-11-28T17:21+00:00",
-     "image": "https://img.lemde.fr/2026/11/25/459/0/5500/2750/644/322/60/0/ef7222e_ftp-1-y80im324hsky-2026-11-25t103111z-186991965-rc2opoaf5v8p-rtrmadp-3-israel-politics.JPG"
+     "title": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+     "summary": "Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue. Un scrutin aux allures de référendum sur l’avenir du socialiste…",
+     "published": "2026-11-29T04:00+00:00",
+     "image": "https://img.lemde.fr/2026/11/26/262/0/6500/3250/644/322/60/0/82a4a3e_ftp-1-cfk9euxqudpy-2026-11-26t205033z-1080737992-rc2wvoazg0up-rtrmadp-3-spain-election-debate.JPG"
     },
     {
-     "title": "EN DIRECT, guerre en Ukraine : le gouvernement ukrainien veut restreindre les informations sur l’impact des frappes russes",
-     "link": "https://www.lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-les-dernieres-informations_6814183_3210.html",
-     "summary": "Un décret publié par Volodymyr Zelensky va restreindre la possibilité pour les médias de publier des détails sur l’impact des bombardements russes sur des infrastructures critiques. Le gouvernement estime que ces…",
-     "published": "2026-11-28T17:04+00:00",
-     "image": "https://img.lemde.fr/2026/11/26/326/0/3920/1960/644/322/60/0/23def19_ftp-1-1i16aivtoqqf-2026-11-26t095526z-808500151-rc2kvoap0syc-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+     "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+     "link": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+     "summary": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle…",
+     "published": "2026-11-29T04:00+00:00",
+     "image": "https://img.lemde.fr/2026/11/28/154/0/3600/1800/644/322/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg"
     }
    ]
   },
@@ -733,6 +743,13 @@
    "region": "europa",
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
+    {
+     "title": "Latest news bulletin | November 29th, 2026 – Morning",
+     "link": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-morning",
+     "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "published": "2026-11-29T06:00+00:00",
+     "image": ""
+    },
     {
      "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
      "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
@@ -781,13 +798,6 @@
      "summary": "Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "published": "2026-11-28T11:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Australia's conservatives hope for victory in trendsetting state",
-     "link": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state",
-     "summary": "Victoria's state election could deal a blow to the Prime Minister's Labor party that has been ruling the region for 12 years, in favour of the country's conservatives.",
-     "published": "2026-11-28T10:05+00:00",
-     "image": ""
     }
    ]
   },
@@ -799,60 +809,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
-     "link": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
-     "summary": "La relatora especial de la ONU sobre Palestina acusa al Gobierno costarricense de aplicar de manera automática las sanciones que EEUU le impuso",
-     "published": "2026-11-28T23:14+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/Z5NEX2WRWBFWPPHUQ6PDC6XEN4.jpg?auth=a2aab3c897590946df998df81890bbab8465dc537a7abcd2ea319e9654f69571"
+     "title": "La cartera superventas de Tommy Hilfiger cae a su precio más bajo de 2026 en Black Friday",
+     "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-cartera-tommy-hilfiger.html",
+     "summary": "El accesorio destaca por su diseño premium y sus múltiples compartimentos. Aprovecha ahora su descuento del 54 % que finaliza muy pronto",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/TREHXUUPF5AYPHHVDS5MSLNQNE.png?auth=9dcd64cc059aa3749604f812a158ed5c27f68f79496047002b01ecdb0576ca6b"
     },
     {
-     "title": "El Alavés caza a un Real Madrid sin fútbol ni gracia",
-     "link": "https://elpais.com/deportes/futbol/2026-11-28/el-alaves-caza-a-un-real-madrid-sin-gracia.html",
-     "summary": "Al conjunto de Mourinho, que acaba con un jugador menos por la expulsión de Bellingham, le falta juego ante un gran rival",
-     "published": "2026-11-28T22:29+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef"
+     "title": "Hemos cubierto todo Black Friday y estas son las 15 ofertas que compraríamos con nuestro dinero",
+     "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-29-noviembre.html",
+     "summary": "De tecnología y pequeños electrodomésticos a moda, belleza y cuidado personal: esta es nuestra selección de chollos de Amazon para aprovechar los últimos días de Black Friday",
+     "published": "2026-11-29T05:45+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/VS4YYAYOF5HATGHIK2GJX2S4AI.png?auth=8cbc9f30c272f60643ef32662484246526e374e2d37ae539340a57c3042424ad"
     },
     {
-     "title": "El Athletic denuncia insultos racistas en La Rosaleda hacia Iñaki y Nico Williams",
-     "link": "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html",
-     "summary": "En unas imágenes de Euskal Telebista se pudieron escuchar gritos de “mono” y “puto negro”; el Málaga condena los hechos y confirma que el aficionado ha sido identificado y será expulsado de la entidad",
-     "published": "2026-11-28T21:41+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/T74SCXB4GRPA7EKGAICUFKXLTU.jpg?auth=6dbef8a73ae26b1f6fff375138667da977f017964ffb1d54fd0b29961a452d47"
+     "title": "Evita multas: la baliza V16 obligatoria y homologada por la DGT baja de precio por Black Friday",
+     "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-baliza-coche.html",
+     "summary": "Lleva conectividad anónima gratuita durante más de doce años y base imantada para señalizar cualquier avería en segundos",
+     "published": "2026-11-29T05:30+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/24GPGK7GHZFWLLWD3YT33LV4YA.png?auth=4bce872f1dfb19107eefc5e7be3672ea085c3591293e2ba6278d3990e4629992"
     },
     {
-     "title": "Gioconda Belli abre la FIL: “Me estaba quedando sin esperanza. Los jóvenes en Europa y la derrota de Bolsonaro me salvaron la vida”",
-     "link": "https://elpais.com/mexico/2026-11-28/gioconda-belli-abre-la-fil-me-estaba-quedando-sin-esperanza-los-jovenes-en-europa-y-la-derrota-de-bolsonaro-me-salvaron-la-vida.html",
-     "summary": "La escritora, la primera nicaragüense en recibir el Premio de Literatura en Lenguas Romances, reivindica la escucha, el feminismo y la obra creada por mujeres",
-     "published": "2026-11-28T21:23+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/CSVCO6QQDZBHPPM7W4JZSMVPTA.jpg?auth=7edf9cb14ebbaab175f3c293b26abf2407d5f994c36d4036b98c6766a0b38a26"
+     "title": "Los ‘smartwatch’ infantiles de SaveFamily que arrasan como regalo de Navidad están en oferta",
+     "link": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-relojes-inteligentes-savefamily-mediamarkt.html",
+     "summary": "MediaMarkt rebaja los relojes inteligentes infantiles más buscados, con funciones de seguridad y control parental para tranquilidad de toda la familia",
+     "published": "2026-11-29T05:15+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/L7XOMUL6K5HCZB67KJL463VWX4.png?auth=9906d3e4241648a3a8b043952a56a16cbe3298e285d0e097b3371a3c262e48ab"
     },
     {
-     "title": "Un menor de 11 años herido crítico en una pelea con cuchillos en un pueblo de Barcelona",
-     "link": "https://elpais.com/espana/catalunya/2026-11-28/un-menor-de-11-anos-herido-critico-en-una-pelea-con-cuchillos-en-un-pueblo-de-barcelona.html",
-     "summary": "La policía ha detenido a dos hombres por su relación con los hechos",
-     "published": "2026-11-28T21:05+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/OLZ3IQGA5NDUVEOBRUUX2WJBJU.jpg?auth=f3de22459b9a7769327573137f35a2020d2afd6a3fa80926ef0eadc471521b5a"
+     "title": "Alma Guillermoprieto: “¿Qué es lo que amenaza mi mundo hoy?’ Eso es lo que los lectores quieren saber\"",
+     "link": "https://elpais.com/mexico/2026-11-29/alma-guillermoprieto-que-es-lo-que-amenaza-mi-mundo-hoy-eso-es-lo-que-los-lectores-quieren-saber.html",
+     "summary": "La cronista latinoamericana conversa en la FIL de Guadalajara con el subdirector de EL PAÍS América, Javier Lafuente, sobre el oficio del periodista en el continente",
+     "published": "2026-11-29T05:10+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/GQ2PTR4Y7VHYJFEFQQHUWG35YI.jpg?auth=b040d6849f90a171b1e59223a4afedd82e9b1f7585cc6592aa8c1dbdbf35158b"
     },
     {
-     "title": "Netanyahu propone que Eisenkot sea el próximo primer ministro de Israel en un Ejecutivo rotatorio",
-     "link": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
-     "summary": "El líder opositor emplaza al mandatario en funciones a reunirse para “probar la seriedad” de su oferta. El plazo para formar gobierno vence en ocho días",
-     "published": "2026-11-28T19:35+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/DDYV4GKKDNIWDKQOOZUWDYGKWM.jpg?auth=f751a52333a54eb42237af54853c2fbd85edd4c82b078d34a7e67b1bb43f644b"
+     "title": "El Roto: luz que guía",
+     "link": "https://elpais.com/opinion/2026-11-29/el-roto-luz-que-guia.html",
+     "summary": "Viñeta del 29 de noviembre de 2026",
+     "published": "2026-11-29T04:45+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/QDA7JUJGB5FQLMZCNW6BYEYZGA.jpg?auth=e6642201d8a206bb77d3b9bf18b12c41dd35a3358809fe19178601c9233fa10a"
     },
     {
-     "title": "La ‘baby’ España de Bermúdez se pasea ante Chile en León",
-     "link": "https://elpais.com/deportes/futbol/2026-11-28/la-baby-espana-de-bermudez-se-pasea-ante-chile-en-leon.html",
-     "summary": "Silvia Cristóbal, Sara Ortega, Cecilia Marcos, Júlia Bartel y Lucía Rodríguez debutan con la Roja en un amistoso controlado de inicio a fin frente a un rival débil (3-0)",
-     "published": "2026-11-28T19:35+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/I4IDLH7WNJCMTCOFM5TWJJK4IM.jpg?auth=64b6e4b05b3aeb1dd377ccc4947e2cdcfa8850e0994c3548b094d79fe6357a70"
+     "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
+     "link": "https://elpais.com/television/2026-11-29/como-seguir-los-resultados-de-las-elecciones-en-television-horario-y-programacion-especial-por-cadenas.html",
+     "summary": "Este domingo los principales canales de televisión emiten programas dedicados íntegramente a conocer la evolución de la jornada electoral del 29 de noviembre",
+     "published": "2026-11-29T04:45+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
     },
     {
-     "title": "Los “grandes problemas” de Ferrari",
-     "link": "https://elpais.com/deportes/formula-1/2026-11-28/los-grandes-problemas-de-ferrari.html",
-     "summary": "La tensión entre Hamilton y Leclerc roza cotas inauditas dentro de un equipo que posee una habilidad innegable para hacerse trampas al solitario",
-     "published": "2026-11-28T19:24+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/FYIV3YCRERLQRH5TKPCWVLBUFM.jpg?auth=2d4c2b9281272da535b0fb57c52390de0beafa602ec1aa75c8a2dfe21425ff58"
+     "title": "España marca el inicio de un superciclo electoral en Europa",
+     "link": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
+     "summary": "La altura de la ola ultra se medirá en el continente en los próximos meses tras las derrotas de Trump en Estados Unidos y Bolsonaro en Brasil",
+     "published": "2026-11-29T04:40+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/F653UUHO5FL37EQBVAQHS7GU5A.jpg?auth=b68786cccbe559a1345b32ef4fd33ff60d47967d6b841fe15664a0860f54a26c"
     }
    ]
   },
@@ -864,60 +874,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "Esta cámara DJI que cabe en el bolsillo cuesta 174 euros menos",
-     "link": "https://www.lavanguardia.com/comprar/black-friday/20261128/11695914/dji-osmo-pocket-3-camara-4k-oferta-black-friday-mkt-nrt.html",
-     "summary": "La DJI Osmo Pocket 3 con estabilizador de tres ejes tiene un 41 % de descuento por el Black Friday",
-     "published": "2026-11-28T21:45+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b2496b3884.jpeg"
+     "title": "Elecciones generales 2026, última hora en directo: horario de los colegios electorales, participación y votaciones del 29N en España",
+     "link": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+     "summary": "Sigue la última hora de la jornada electoral en España y las votaciones",
+     "published": "2026-11-29T06:08+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0b5d95a0095.jpeg"
     },
     {
-     "title": "Las ofertas que están arrasando en el Black Friday y siguen activas hoy sábado",
-     "link": "https://www.lavanguardia.com/comprar/black-friday/20261128/11694136/ofertas-black-friday-sabado.html",
-     "summary": "El fin de semana tras el Black Friday sigue siendo una buena ocasión para encontrar esas ofertas que tanto estabas esperando, así que aprovecha mientras estés a tiempo",
-     "published": "2026-11-28T20:38+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/26/6b083ba737cac.jpeg"
+     "title": "Más allá de las autocaravanas: cuatro furgonetas camper para disfrutar de escapadas en formato compacto",
+     "link": "https://www.lavanguardia.com/motor/vehiculos/caravaning/20261129/11694954/mas-autocaravanas-cuatro-furgonetas-camper-disfrutar-escapadas-formato-compacto.html",
+     "summary": "Stellantis ofrece en su catálogo desde un modelo pequeño capaz de transportar bicicletas hasta uno más grande, con cocina, baño y espacio para cuatro personas",
+     "published": "2026-11-29T05:55+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b096984bf9bf.r_d.3082-1809-844.jpeg"
     },
     {
-     "title": "Rebaja de 184 € del altavoz Sonos Era 300 por el Black Friday",
-     "link": "https://www.lavanguardia.com/comprar/black-friday/20261128/11695892/sonos-era-300-altavoz-dolby-atmos-oferta-black-friday-mkt-nrt.html",
-     "summary": "El altavoz inalámbrico con audio espacial Dolby Atmos, Wi-Fi y Bluetooth baja de los 400 euros durante el Black Friday",
-     "published": "2026-11-28T20:15+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b1a1087918.jpeg"
+     "title": "Estas son las mejores series que llegan a las plataformas este diciembre",
+     "link": "https://www.lavanguardia.com/television/20261129/11694879/harry-potter-estrella-diciembre-llega-regresos-grandes-firmas-television.html",
+     "summary": "El mes traerá los nuevos trabajos de Jed Mercurio ('Line of duty'), Robert y Michelle King ('The good wife') y Taylor Sheridan ('Yellowstone'), entre otros",
+     "published": "2026-11-29T05:54+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/27/6b096b01a4af9.jpeg"
     },
     {
-     "title": "Nuevos incendios intencionados de coches y contenedores en Terrassa ponen en alerta a los vecinos",
-     "link": "https://www.lavanguardia.com/local/valles-occidental/20261128/11695940/incendio-coches-terrassa.html",
-     "summary": "El Ayuntamiento de la localidad del Vallès Occidental se personará como acusación popular contra los autores de los hechos",
-     "published": "2026-11-28T20:14+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b2fb49fff0.r_d.664-550-3507.jpeg"
+     "title": "Begoña Vargas, atreverse a quererse",
+     "link": "https://www.lavanguardia.com/magazine/protagonistas/20261129/11694175/begona-vargas-atreverse-quererse.html",
+     "summary": "",
+     "published": "2026-11-29T05:43+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     },
     {
-     "title": "El Atlético sufre en Elche, pero llegará al Camp Nou en plena racha",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261128/11695939/atletico-sufre-elche-llegara-camp-nou-plena-racha.html",
-     "summary": "El conjunto rojiblanco pierde a Pubill por sanción para el partido del miércoles ante el Barça",
-     "published": "2026-11-28T19:56+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b31387633e.jpeg"
+     "title": "Arte y moda en Nueva York: Keith Haring revive en la Frick Collection",
+     "link": "https://www.lavanguardia.com/magazine/moda/20261129/11693280/arte-moda-nueva-york-keith-haring-revive-frick-collection.html",
+     "summary": "Entre Rembrandt, Velázquez y Vermeer, Louis Vuitton presentó en la Frick Collection de Nueva York su colección crucero inspirada en los grafitis reivindicativos de Keith Haring",
+     "published": "2026-11-29T05:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06fbb75978a.r_d.1384-1287-1615.jpeg"
     },
     {
-     "title": "Amazon rebaja más de 100 euros la plancha de pelo ghd Gold, uno de los regalos que triunfan en Navidad",
-     "link": "https://www.lavanguardia.com/comprar/black-friday/20261128/11695876/ghd-gold-plancha-pelo-oferta-amazon-black-friday-mkt-nrt.html",
-     "summary": "La plancha profesional de ghd con tecnología Dual-Zone para alisar, ondular y rizar el cabello cuesta ahora 136,95 euros",
-     "published": "2026-11-28T19:30+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b12b703c32.r_d.434-293-0.jpeg"
+     "title": "‘La Vanguardia’ estrena un espacio para descubrir recetas y organizar menús",
+     "link": "https://www.lavanguardia.com/comer/20261129/11695062/la-vanguardia-nueva-seccion-recetas-menus-cocinar.html",
+     "summary": "El canal Comer del diario acoge un aplicativo con más de 4.000 platos",
+     "published": "2026-11-29T05:10+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b097a73d4cf2.r_d.580-321-3940.jpeg"
     },
     {
-     "title": "España se divierte ante Chile pese a fallar dos penaltis",
-     "link": "https://www.lavanguardia.com/deportes/20261128/11695925/espana-divierte-ante-chile-pese-fallar-dos-penaltis.html",
-     "summary": "Pina abrió el marcador, Fiamma hizo el segundo y la debutante Cecilia Marcos redondeó el resultado",
-     "published": "2026-11-28T19:29+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/28/6b0b292b2fc2d.jpeg"
+     "title": "Los dos bloques se miden en unas elecciones inciertas",
+     "link": "https://www.lavanguardia.com/politica/20261129/11695872/sanchez-feijoo-solo-hay-sitio.html",
+     "summary": "Pase lo que pase hoy, Pedro Sánchez o Alberto Núñez Feijóo , uno de los dos, se apeará probablemente pronto de la primera línea política. Después de casi cuatro años de un enfrentamiento cada día más visceral entre…",
+     "published": "2026-11-29T05:00+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/23/6b041dab8ff35.jpeg"
     },
     {
-     "title": "Rumer Willis comparte una emotiva imagen junto a su padre tras la polémica por la fotografía que borró su hermana",
-     "link": "https://www.lavanguardia.com/gente/20261128/11695932/rumer-willis-comparte-emotiva-imagen-padre-polemica-fotografia-borro-hermana.html",
-     "summary": "El intérprete paralizó su vida profesional hace cuatro años tras ser diagnosticado de afasia y demencia frontotemporal",
-     "published": "2026-11-28T19:28+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b2a8b1c852.r_d.585-780-3837.jpeg"
+     "title": "No todos son iguales",
+     "link": "https://www.lavanguardia.com/opinion/20261129/11695990/todos-son-iguales.html",
+     "summary": "Este 29-N es trascendental para la democracia, como admiten los políticos de ambos bloques",
+     "published": "2026-11-29T05:00+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     }
    ]
   },
@@ -929,6 +939,27 @@
    "url": "https://www.eldiario.es/rss/",
    "items": [
     {
+     "title": "¿Quieren quedarse calladitos los votantes?",
+     "link": "https://www.eldiario.es/blog/politica-para-supervivientes/quieren-quedarse-calladitos-votantes_132_13700151.html",
+     "summary": "'Política para supervivientes' es una carta semanal de Iñigo Sáenz de Ugarte exclusiva para socios y socias de elDiario.es con historias sobre política nacional. Si tú también lo quieres leer y recibir cada domingo en…",
+     "published": "2026-11-29T07:12+00:00",
+     "image": "https://static.eldiario.es/clip/1ae616fe-9a69-438d-8c44-743ecbc11f22_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "title": "España sitúa a 77 restaurantes entre los mil mejores del mundo según La Liste 2027: estos son los mejor valorados",
+     "link": "https://www.eldiario.es/viajes/espana-situa-77-restaurantes-mil-mejores-mundo-liste-2027-son-mejor-valorados-pm_1_13701877.html",
+     "summary": "El restaurante de Martín Berasategui comparte la máxima puntuación de la clasificación con otros doce establecimientos internacionales, seguido en España por El Celler de Can Roca El bar de vinos más famoso del mundo…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://static.eldiario.es/clip/0cbb4752-bd8a-40dd-9b41-04e395b93495_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "title": "Dónde viajar estas fiestas: cinco destinos españoles que se transforman con la llegada de la Navidad",
+     "link": "https://www.eldiario.es/viajes/viajar-fiestas-cinco-destinos-espanoles-transforman-llegada-navidad-pm_1_13701892.html",
+     "summary": "Espectáculos de luces, mercados tradicionales, belenes y cabalgatas son algunos de los atractivos que ofrecen estas localidades durante diciembre y los primeros días de enero Estrasburgo, capital europea de la Navidad…",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://static.eldiario.es/clip/617aa740-6616-46b1-ad72-ef0e839445ef_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
      "title": "Al volante de RAM Rampage, una 'pickup' americana que aspira a SUV para conquistar Europa",
      "link": "https://www.eldiario.es/motor/novedades/volante-ram-rampage-pickup-americana-aspira-suv-conquistar-europa_1_13700646.html",
      "summary": "La nueva apuesta de la marca estadounidense de Stellantis combina una carrocería de poco más de cinco metros, capacidad todoterreno con motores de combustión y un interior digitalizado y de calidad para atraer a quienes…",
@@ -936,53 +967,32 @@
      "image": "https://static.eldiario.es/clip/a123a213-1e1f-4a73-a6ae-8b6a647fa237_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Estrasburgo, capital europea de la Navidad: qué hacer en esta ciudad de cuento en diciembre",
-     "link": "https://www.eldiario.es/viajes/estrasburgo-capital-europea-navidad-ciudad-cuento-diciembre_1_13698685.html",
-     "summary": "Más de 300 casetas, un abeto gigante, casas de entramado de madera, canales y siglos de tradición convierten a la ciudad francesa en uno de los grandes destinos europeos para disfrutar de la Navidad Más de 200 puestos…",
+     "title": "Qué decía la media de las encuestas antes del apagón: avance de la izquierda, acercamiento entre bloques, pero mayoría de derechas",
+     "link": "https://www.eldiario.es/politica/decia-media-encuestas-apagon-avance-izquierda-acercamiento-bloques-mayoria-derechas_1_13701781.html",
+     "summary": "El promedio realizado por elDiario.es con los sondeos publicados hasta el pasado lunes situaba a la suma de PP y Vox por encima de 190 escaños, más de una quincena sobre la mayoría absoluta, pero con los socialistas en…",
+     "published": "2026-11-28T22:07+00:00",
+     "image": "https://static.eldiario.es/clip/7457ed3f-68fa-4142-84cf-3478e4764206_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "title": "España elige entre la remontada de la izquierda o unirse a la ola derechista",
+     "link": "https://www.eldiario.es/politica/espana-elige-remontada-izquierda-unirse-ola-derechista_1_13700615.html",
+     "summary": "PP y Vox llegan al 29N con las encuestas a su favor y sin desvelar qué tipo de alianza quieren cerrar si logran la mayoría en las urnas, mientras el PSOE y el Frente Amplio se aferran al impulso del último tramo de la…",
      "published": "2026-11-28T20:31+00:00",
-     "image": "https://static.eldiario.es/clip/809eeda7-b5a4-4c0b-b78f-4e74e8c1c89c_16-9-discover-aspect-ratio_default_0.jpg"
+     "image": "https://static.eldiario.es/clip/b6b3cf7e-3a2a-46e2-850b-fb21641e5339_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Marina Mercante eligió Cartagena como \"la única solución viable\" para el 'Med Emre' ante el riesgo de hundimiento y vertido masivo",
-     "link": "https://www.eldiario.es/murcia/sociedad/marina-mercante-eligio-cartagena-unica-solucion-viable-med-emre-riesgo-hundimiento-vertido-masivo_1_13701734.html",
-     "summary": "La resolución encarga al Salvamento Marítimo el remolque del petrolero volcado y prevé que la exrtracción de la carga y el reflotamiento duren varias semanas El Gobierno de Murcia intenta que la Justicia frene el…",
-     "published": "2026-11-28T18:35+00:00",
-     "image": "https://static.eldiario.es/clip/10785ad1-06bc-4b14-927a-a3b5fd1066fa_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "¿Cómo ha votado tu municipio desde el inicio de la democracia? La evolución del voto a cada partido desde 1977",
+     "link": "https://www.eldiario.es/politica/votado-municipio-inicio-democracia-evolucion-voto-partido-1977_1_13693210.html",
+     "summary": "Recopilamos el voto histórico de cada provincia y municipio en todas las elecciones generales que se han celebrado en España desde 1977 Buscador - El mapa más detallado de las elecciones generales desde el 2000: los…",
+     "published": "2026-11-28T20:31+00:00",
+     "image": "https://static.eldiario.es/clip/2d3a8771-c676-49e4-a89a-3e0af1d64358_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "La localidad de Illana, en Guadalajara, afronta las elecciones generales sin cobertura móvil ni Internet",
-     "link": "https://www.eldiario.es/castilla-la-mancha/provincias/guadalajara/localidad-illana-guadalajara-afronta-elecciones-generales-cobertura-movil-internet_1_13701618.html",
-     "summary": "El Ayuntamiento afirma haber presentado las correspondientes reclamaciones y haber \"insistido reiteradamente\" ante la compañía para que solucione el problema Rifirrafe PP-PSOE por las cabinas electorales en Guadalajara…",
-     "published": "2026-11-28T18:25+00:00",
-     "image": "https://static.eldiario.es/clip/d2e10613-4e00-4869-b8b7-feafeaa7f04f_16-9-discover-aspect-ratio_default_1156778.jpg"
-    },
-    {
-     "title": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
-     "link": "https://www.eldiario.es/euskadi/envian-prision-preventiva-hombre-detenido-bilbao-asesinato-expareja_1_13701720.html",
-     "summary": "El presunto autor de la muerte de la mujer tenía prohibido acercarse a menos de 300 metros y comunicarse con ella Asesinada una mujer de 34 años en Bilbao a manos de su expareja, un hombre de 47 años La plaza número 10…",
-     "published": "2026-11-28T18:08+00:00",
-     "image": "https://static.eldiario.es/clip/cc3d68f4-b9ce-4e65-8bd4-f9024607832b_16-9-discover-aspect-ratio_default_1156779.jpg"
-    },
-    {
-     "title": "La fiscalía imputa por lavado y otros delitos al exministro de Economía de Paraguay por el caso Ueno",
-     "link": "https://www.eldiario.es/internacional/fiscalia-imputa-lavado-delitos-exministro-economia-paraguay-caso-ueno_1_13701631.html",
-     "summary": "Carlos Fernández Valdovinos ha sido acusado de autorizar la colocación de millonarios fondos públicos en el banco intervenido En qué consiste el escándalo bancario que ha acabado con el presidente de Paraguay La…",
-     "published": "2026-11-28T16:37+00:00",
-     "image": "https://static.eldiario.es/clip/bff03234-1c54-4055-8403-4d676da09959_16-9-discover-aspect-ratio_default_0_x967y246.jpg"
-    },
-    {
-     "title": "La sentencia que impediría a España investigar el naufragio del barco Med Emre en el que murió un marinero",
-     "link": "https://www.eldiario.es/illes-balears/sociedad/sentencia-impediria-espana-investigar-naufragio-barco-med-emre-murio-marinero_1_13700190.html",
-     "summary": "Un fallo judicial del Tribunal Supremo que autoriza a realizar rescates humanitarios en aguas internacionales sin permiso de un tercer país derivaría en la Justicia de Malta la responsabilidad de esclarecer los motivos…",
-     "published": "2026-11-28T16:04+00:00",
-     "image": "https://static.eldiario.es/clip/af4effe0-0e77-4383-831d-3bbfc6c9debb_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "title": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
-     "link": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
-     "summary": "La Policía Nacional arrestó a una joven de 22 años por presuntos delitos de odio y lesiones tras golpear a la concejala Marta Moreno en la zona de ocio La Policía Nacional detuvo en la madrugada de este sábado en Jaca…",
-     "published": "2026-11-28T14:51+00:00",
-     "image": "https://static.eldiario.es/clip/53d82bf0-489f-4d29-b4ea-7e61458d4b07_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "¿Quién controla los desvíos del Poder Judicial en España?",
+     "link": "https://www.eldiario.es/politica/controla-desvios-judicial-espana_129_13688519.html",
+     "summary": "El Poder Judicial ha demostrado su competencia para controlar los abusos de los otros dos poderes del Estado, el Ejecutivo y el Legislativo; pero también ha acreditado su incapacidad para autocontrolarse y evitar…",
+     "published": "2026-11-28T20:31+00:00",
+     "image": "https://static.eldiario.es/clip/4020020a-95bc-4d26-9859-0f7a2088d93d_16-9-discover-aspect-ratio_default_0.jpg"
     }
    ]
   },
@@ -993,6 +1003,27 @@
    "region": "americas",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
+    {
+     "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+     "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
+     "published": "2026-11-29T06:06+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-india-exams-01-gchj/29int-india-exams-01-gchj-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+     "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+     "published": "2026-11-29T05:01+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+     "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+     "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+     "published": "2026-11-29T05:01+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg"
+    },
     {
      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
@@ -1027,27 +1058,6 @@
      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
      "published": "2026-11-28T20:20+00:00",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg"
-    },
-    {
-     "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-     "summary": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
-     "published": "2026-11-28T17:58+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Why Russia Is Erasing Stalin’s Crimes",
-     "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-     "summary": "Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed. Our Moscow correspondent Valerie Hopkins takes us to one…",
-     "published": "2026-11-28T16:28+00:00",
-     "image": ""
-    },
-    {
-     "title": "Violent Protests in Albania: What to Know",
-     "link": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
-     "summary": "Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law.",
-     "published": "2026-11-28T16:10+00:00",
-     "image": "https://static01.nyt.com/images/2026/10/24/multimedia/24int-albania-protests-wtk-fhbj/24int-albania-protests-wtk-fhbj-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -1066,13 +1076,6 @@
      "image": ""
     },
     {
-     "title": "How an army of rolling robots acts as Santa's little helpers in Los Angeles",
-     "link": "https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles",
-     "summary": "Autonomous robots in Los Angeles are organizing millions of items for the sportswear maker Puma ahead of the holiday season.",
-     "published": "2026-11-28T11:00+00:00",
-     "image": "https://ca-times.brightspotcdn.com/dims4/default/b63a44f/2147483647/strip/false/crop/4788x3192+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F98%2F40%2F88a1148548848a036f51216cb805%2F1577027-fi-autonomous-retail-robots-puma-0091-rb.jpg"
-    },
-    {
      "title": "Supreme Court at a crossroads over gun rights and assault weapons",
      "link": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons",
      "summary": "The Supreme Court's conservative majority could strike down laws in California and 10 other blue states that ban the sale of assault weapons.",
@@ -1080,11 +1083,18 @@
      "image": ""
     },
     {
-     "title": "Californians pay taxes for the rest of the country. You're welcome",
-     "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
-     "summary": "California pumped $190 billion more into the federal government than it got back in 2025, far more than any other state",
-     "published": "2026-11-26T11:00+00:00",
-     "image": ""
+     "title": "How an army of rolling robots acts as Santa's little helpers in Los Angeles",
+     "link": "https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles",
+     "summary": "Autonomous robots in Los Angeles are organizing millions of items for the sportswear maker Puma ahead of the holiday season.",
+     "published": "2026-11-28T11:00+00:00",
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/b63a44f/2147483647/strip/false/crop/4788x3192+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F98%2F40%2F88a1148548848a036f51216cb805%2F1577027-fi-autonomous-retail-robots-puma-0091-rb.jpg"
+    },
+    {
+     "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
+     "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+     "summary": "The competition for control is still in its early stages: NASA is meeting with interested parties and deciding what exactly it will ask of potential contractors.",
+     "published": "2026-11-28T11:00+00:00",
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/e010f52/2147483647/strip/false/crop/4088x2726+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F15%2F65%2F59eaa6104aabbfbdec7bea49a1b9%2F1579615-me-jpl-eat-0007.jpg"
     },
     {
      "title": "Walmart delivery drones are set to touch down in Los Angeles",
@@ -1092,6 +1102,13 @@
      "summary": "Wing, a drone delivery company owned by Alphabet, is bringing drones to Los Angeles next year. The drones can carry about three pounds and travel as fast as 60 mph.",
      "published": "2026-11-26T11:00+00:00",
      "image": "https://ca-times.brightspotcdn.com/dims4/default/cebf2fc/2147483647/strip/false/crop/4937x3292+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fb7%2F2a%2F70bfd29846a6a832d5466dea8916%2F1578601-fi-drone-delivery-demo-0116-rb.jpg"
+    },
+    {
+     "title": "Californians pay taxes for the rest of the country. You're welcome",
+     "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
+     "summary": "California pumped $190 billion more into the federal government than it got back in 2025, far more than any other state",
+     "published": "2026-11-26T11:00+00:00",
+     "image": ""
     },
     {
      "title": "Trump, FCC illegally sought to punish ABC in free speech case, judge rules",
@@ -1106,13 +1123,6 @@
      "summary": "The Nvidia case is just the latest instance of Trump facing criticism for dismissing counterintelligence concerns.",
      "published": "2026-11-25T17:32+00:00",
      "image": ""
-    },
-    {
-     "title": "Schiff signals he's ready to brawl in looming oversight battle",
-     "link": "https://www.latimes.com/politics/story/2026-11-25/schiff-signals-hes-ready-to-brawl-in-looming-oversight-battle",
-     "summary": "Sen. Adam Schiff (D-Calif.), who has extensive experience investigating a combative White House, has signaled that he is ready to do it again.",
-     "published": "2026-11-25T16:58+00:00",
-     "image": ""
     }
    ]
   },
@@ -1124,60 +1134,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "México califica al Mundial Femenil 2027: la Selección Nacional derrota 4-2; siguiente objetivo JJ.OO.",
-     "link": "https://www.infobae.com/mexico/deportes/2026/11/27/mexico-vs-haiti-cuando-a-que-hora-y-donde-ver-en-vivo-el-partido-clasificatorio-para-el-mundial-femenil-brasil-2027/",
-     "summary": "El conjunto azteca está preparado para obtener su pase mundialista durante este partido, pero las caribeñas quieren sorprender en una jornada que promete un partido de alto nivel",
-     "published": "2026-11-28T23:36+00:00",
-     "image": "https://www.infobae.com/resizer/v2/HD62UBSI4ZAUFI5GKRYA2MQGTA.png?auth=1bf525d9d7adb0a46671cc52c6b5a9147a4e216d0aacf053a2aeb51809831020&smart=true&width=2752&height=1536"
-    },
-    {
-     "title": "El frío saludo de Juan Sebastián Verón y Claudio Tapia durante la premiación de Estudiantes como subcampeón de la Libertadores",
-     "link": "https://www.infobae.com/deportes/2026/11/28/el-frio-saludo-de-juan-sebastian-veron-y-claudio-tapia-durante-la-premiacion-de-estudiantes-como-subcampeon-de-la-libertadores/",
-     "summary": "Los presidentes del Pincha y de la AFA coincidieron en la ceremonia y expusieron la difícil relación que sostienen en el último tiempo",
-     "published": "2026-11-28T23:36+00:00",
-     "image": "https://www.infobae.com/resizer/v2/672SXOP6JZEZDFDTIYHR755VXM.png?auth=67d89667654268930d21394de972bec70e3beaef602d5e28557166b1dd82be4f&smart=true&width=1158&height=673"
-    },
-    {
-     "title": "Alianza Lima vs Perú Sub 19 EN VIVO HOY 2-0: punto a punto del partido por fecha 7 de Liga Peruana de Vóley 2026-27",
-     "link": "https://www.infobae.com/peru/deportes/2026/11/28/alianza-lima-vs-peru-sub-19-en-vivo-hoy-punto-a-punto-partido-fecha-7-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-     "summary": "Las ‘blanquiazules’ recibirán al combinado nacional juvenil e su penúltimo duelo de cara al Mundial de Clubes. Sigue las incidencias del crucial duelo",
-     "published": "2026-11-28T23:36+00:00",
-     "image": "https://www.infobae.com/resizer/v2/7GAZMO4UOZBYNJY6X4HH6EW3RU.jpg?auth=50127cdfd7eadbdc3eb548c55057d885653f03202f8f6f41ac6950000680a7e0&smart=true&width=1920&height=1080"
-    },
-    {
-     "title": "Atlas vs Toluca EN VIVO: los rojinegros buscan el pase a la semifinal del Apertura 2026 en casa",
-     "link": "https://www.infobae.com/mexico/2026/11/28/atlas-vs-toluca-en-vivo-los-rojinegros-buscan-el-pase-a-la-semifinal-del-apertura-2026-en-casa/",
-     "summary": "Los Zorros reciben a los Diablos Rojos en el Estadio Jalisco en cuartos de Liguilla, obligados a imponerse por dos tantos para avanzar",
-     "published": "2026-11-28T23:35+00:00",
-     "image": "https://www.infobae.com/resizer/v2/K3EAWV2YABC4NOD75AMK5D5WWQ.png?auth=2c26ac80bf21672fad9500fb48994dfe37c1cebd5ad87fbcffa31b4f03d37280&smart=true&width=2752&height=1536"
-    },
-    {
-     "title": "KATSEYE pospone su concierto en el Palacio de los Deportes: qué pasará con los boletos y cómo solicitar el reembolso",
-     "link": "https://www.infobae.com/mexico/2026/11/28/katseye-pospone-su-concierto-en-el-palacio-de-los-deportes-que-pasara-con-los-boletos-y-como-solicitar-el-reembolso/",
-     "summary": "La agrupación canceló su función de este sábado 28 de noviembre en CDMX",
-     "published": "2026-11-28T23:33+00:00",
-     "image": "https://www.infobae.com/resizer/v2/VRP3GX5PXNH4XBNBUHI7QRR7KE.JPG?auth=fd8f96d31c6e5093bd95fe335ad123abd17e5be5e288e5ff486e66d1c59e3ced&smart=true&width=5000&height=3333"
-    },
-    {
-     "title": "River Plate buscará pisar fuerte ante Instituto en Córdoba para meterse en las semifinales del Clausura: hora, TV y posibles formaciones",
-     "link": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
-     "summary": "El Millonario quiere dar otro paso en el certamen: arrancará a las 22 en Alta Córdoba (televisará ESPN Premium)",
-     "published": "2026-11-28T23:32+00:00",
-     "image": "https://www.infobae.com/resizer/v2/VFDVHIQZVFBZ7GGIMB37TTAFYQ.jpg?auth=cd311fb48e86cd49a073b1b48fffb85e72a196d19e64cb50ef5a834dc3f81bb2&smart=true&width=1920&height=1080"
-    },
-    {
-     "title": "Hoy será noticia. Domingo, 29 de noviembre",
-     "link": "https://www.infobae.com/espana/agencias/2026/11/28/hoy-sera-noticia-domingo-29-de-noviembre/",
-     "summary": "ELECCIONES GENERALES Más de 38,6 millones de electores están llamados a las urnas este 29N Madrid (EFE).- Más de 38,6 millones de electores están llamados a las urnas este 29N para elegir a 350 diputados y 209 senadores…",
-     "published": "2026-11-28T23:31+00:00",
+     "title": "Comienza la constitución de las 61.033 mesas electorales del 29N",
+     "link": "https://www.infobae.com/espana/agencias/2026/11/29/comienza-la-constitucion-de-las-61033-mesas-electorales-del-29n/",
+     "summary": "Madrid, 29 nov (EFE).- Las 61.033 mesas en las que los españoles podrán depositar su voto este 29 de noviembre para renovar el Congreso y el Senado se constituyen a partir de las 8:00 horas en los 22.493 colegios…",
+     "published": "2026-11-29T07:16+00:00",
      "image": ""
     },
     {
-     "title": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
-     "link": "https://www.infobae.com/america/agencias/2026/11/28/inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-en-visperas-de-elecciones-locales/",
-     "summary": "Quito, 28 nov (EFE).- Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua ha…",
-     "published": "2026-11-28T23:31+00:00",
+     "title": "Sorogoyen, lo último de Brad Pitt y un thriller con Eduard Fernández llegan a plataformas",
+     "link": "https://www.infobae.com/espana/agencias/2026/11/29/sorogoyen-lo-ultimo-de-brad-pitt-y-un-thriller-con-eduard-fernandez-llegan-a-plataformas/",
+     "summary": "Madrid, 29 nov (EFE).- Las nuevas películas en plataformas en diciembre incluyen 'El ser querido' de Rodrigo Sorogoyen; 'Las nuevas desventuras de Cliff Booth', protagonizada por Brad Pitt, que llega a la televisión…",
+     "published": "2026-11-29T07:15+00:00",
      "image": ""
+    },
+    {
+     "title": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
+     "link": "https://www.infobae.com/america/agencias/2026/11/29/iran-informa-de-un-desaparecido-tras-un-ataque-de-eeuu-contra-un-pesquero-en-ormuz/",
+     "summary": "Teherán, 29 nov (EFE).- El Ejército iraní informó este domingo de la desaparición de un pescador y la hospitalización de otros dos tras un presunto ataque de un dron estadounidense contra una embarcación pesquera en el…",
+     "published": "2026-11-29T07:15+00:00",
+     "image": ""
+    },
+    {
+     "title": "Elecciones generales en España 29-N, en directo: apertura de las mesas electorales y última hora de los candidatos",
+     "link": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
+     "summary": "Seguimos esta jornada histórica en la que 38 millones de ciudadanos deciden un cambio de rumbo con Feijóo a la cabeza o si Sánchez merece cuatro años más",
+     "published": "2026-11-29T07:13+00:00",
+     "image": "https://www.infobae.com/resizer/v2/HAQVNCEEINBSBLHEGZ6OOCCNWM.jpg?auth=2ad63812a699f6964b24b27dfe3c73f8fb3273961957840d62c31437e41a7b96&smart=true&width=6000&height=3375"
+    },
+    {
+     "title": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 28 de noviembre",
+     "link": "https://www.infobae.com/colombia/2026/11/29/baloto-y-revancha-numeros-ganadores-del-sabado-28-de-noviembre/",
+     "summary": "Baloto realiza tres sorteos a la semana, todos los miércoles y sábados, en los que se puede ganar varios miles de millones de pesos. Estos son los resultados del sorteo",
+     "published": "2026-11-29T07:09+00:00",
+     "image": "https://www.infobae.com/resizer/v2/D5LPCOGR4JBQFJ2PPDOH3D2ZHU.png?auth=e8e7b951d6a003ae05e13ab330f941c3ed76f19112d01c7d2369281ae1c06382&smart=true&width=1920&height=1080"
+    },
+    {
+     "title": "Elecciones en España: una jornada clave para Europa marcada por la crisis de vivienda y posibles avances de la derecha",
+     "link": "https://www.infobae.com/espana/2026/11/29/elecciones-en-espana-una-jornada-clave-para-europa-marcada-por-la-crisis-de-vivienda-y-posibles-avances-de-la-derecha/",
+     "summary": "Más de 38 millones de personas están habilitadas a votar este domingo en unos comicios únicos y anticipados, dentro de un sistema sin balotaje. Los colegios electorales abrirán a las 9:00 y cerrarán a las 20:00 (hora…",
+     "published": "2026-11-29T07:09+00:00",
+     "image": "https://www.infobae.com/resizer/v2/QEKA3A3E7ZDFFMMFHJGDAVTOKI.jpg?auth=1d74bbb25bcf7087da70fba44488a906155733e17ded4a14df861f27149c2596&smart=true&width=1920&height=1080"
+    },
+    {
+     "title": "Resultado oficial Lotería del Cauca, estos fueron los números ganadores hoy 28 de noviembre",
+     "link": "https://www.infobae.com/colombia/2026/11/29/resultado-loteria-del-cauca-hoy-28-de-noviembre/",
+     "summary": "Esta lotería colombiana tiene más de 30 premios principales que suman miles de millones de pesos",
+     "published": "2026-11-29T07:09+00:00",
+     "image": "https://www.infobae.com/resizer/v2/K6RJGSSHXZDH7NAPYRYGB5VD3Q.png?auth=1376d824bc757c9202b1c2525526ba646f073daf37f440aa7fe1f0d13b8225c4&smart=true&width=1920&height=1080"
+    },
+    {
+     "title": "Gobierno seguirá desmontando esquemas de seguridad de la UNP y ordenó aumentar al 45% la participación de veteranos",
+     "link": "https://www.infobae.com/colombia/2026/11/29/gobierno-seguira-desmontando-esquemas-de-seguridad-de-la-unp-y-ordeno-aumentar-al-45-la-participacion-de-veteranos/",
+     "summary": "Abelardo de la Espriella aseguró que su administración ya retiró miles de dispositivos asignados a personas que no los necesitaban. También cuestionó la presencia de particulares en los equipos de protección",
+     "published": "2026-11-29T07:07+00:00",
+     "image": "https://www.infobae.com/resizer/v2/PDC6FGOUQBHAJJ6FMB5YLFEORY.jpg?auth=935f8a4d3d348cf265ca5d4c08300ab50c9fcf859b10687e7a247bf6eecec9ed&smart=true&width=1920&height=1080"
     }
    ]
   },
@@ -1189,59 +1199,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "Sosa faz valer a aposta de Abel com gol do título do Palmeiras na Libertadores",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/sosa-faz-valer-a-aposta-de-abel-com-gol-do-titulo-do-palmeiras-na-libertadores.shtml",
-     "summary": "Em 2020, Breno Lopes saiu do banco de reservas do Palmeiras para marcar o gol do título da Libertadores sobre o Santos. No ano seguinte, foi a vez de Deyverson, também acionado pelo português Abel Ferreira , definir a…",
-     "published": "2026-11-28T23:35+00:00",
+     "title": "O país cuja revolução de energia solar foi tão bem-sucedida que a rede elétrica está ficando para trás",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/o-pais-cuja-revolucao-de-energia-solar-foi-tao-bem-sucedida-que-a-rede-eletrica-esta-ficando-para-tras.shtml",
+     "summary": "Joias, talheres reluzentes, sofás e um aparelho de ar-condicionado. Três meses após seu casamento, a casa de Faizal Shahzad, em uma área rural de Punjab, está repleta de presentes da família de sua esposa, como parte do…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "'Nunca foi líder e jamais será', diz leitor sobre Flávio Bolsonaro tentando ditar ritmo da direita",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/11/nunca-foi-lider-e-jamais-sera-diz-leitor-sobre-flavio-bolsonaro-tentando-ditar-ritmo-da-direita.shtml",
-     "summary": "Flávio Bolsonaro Leia mais (11/28/2026 - 20h30)",
-     "published": "2026-11-28T23:30+00:00",
+     "title": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/erika-cheung-a-jovem-que-cresceu-na-pobreza-e-expos-a-fraude-milionaria-de-elizabeth-holmes-na-theranos.shtml",
+     "summary": "Você provavelmente conhece uma das protagonistas desta história: Elizabeth Holmes, a mulher que simbolizou o potencial da tecnologia e depois caiu em desgraça. Leia mais (11/29/2026 - 04h00)",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "Globo e CazéTV fecham com Fifa e vão transmitir Copa Intercontinental com Palmeiras",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/globo-e-cazetv-fecham-com-fifa-e-vao-transmitir-copa-intercontinental-com-palmeiras.shtml",
-     "summary": "A Globo e a CazéTV confirmaram neste sábado (28) que fecham acordo com a Fifa (Federação Internacional de Futebol ) para a transmissão da Copa Intercontinental, o chamado Mundial de Clubes anual. Leia mais (11/28/2026 …",
-     "published": "2026-11-28T22:57+00:00",
+     "title": "Diferenças ideológicas não afetam as relações entre Chile e Brasil, diz ministro de Kast",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/diferencas-ideologicas-nao-afetam-as-relacoes-entre-chile-e-brasil-diz-ministro-de-kast.shtml",
+     "summary": "O ministro da Defesa do Chile , Fernando Barros Tocornal, 69, afirma que as diferenças ideológicas entre os governos de José Antonio Kast e de Luiz Inácio Lula da Silva (PT) em nada afetam as relações entre Brasil e…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "'Ganhar a Libertadores era um sonho de criança', diz Carlos Miguel",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/ganhar-a-libertadores-era-um-sonho-de-crianca-diz-carlos-miguel.shtml",
-     "summary": "\"Eu tinha um sonho de criança ser campeão da Libertadores . Eu ganhei, não consigo acreditar\", disse Carlos Miguel , goleiro do Palmeiras , após a confirmação do tetracampeonato da equipe alviverde. Leia mais…",
-     "published": "2026-11-28T22:24+00:00",
+     "title": "Com fim das bets, Globo tem dificuldade para vender patrocínio do Brasileirão para 2027",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/com-fim-das-bets-globo-tem-dificuldade-para-vender-patrocinio-do-brasileirao-para-2027.shtml",
+     "summary": "A Globo vive um problema com as vendas de patrocínios para as transmissões do futebol brasileiro em 2027. Com o fim das bets no Brasil após decreto do presidente Lula ( PT ), a emissora tem tido dificuldades para achar…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "Valdemar terá reunião com Lula e diz que PL não fará oposição radical se houver indulto por 8/1",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/valdemar-tera-reuniao-com-lula-e-diz-que-pl-nao-fara-oposicao-radical-se-houver-indulto-por-81.shtml",
-     "summary": "O presidente do PL , Valdemar Costa Neto , afirmou à Folha que se reunirá com o presidente Lula ( PT ) na próxima terça-feira (1) para defender que, caso o petista aprove um indulto aos presos do 8 de Janeiro , o…",
-     "published": "2026-11-28T22:22+00:00",
+     "title": "Veja 5 calendários do advento com itens de beleza para presentear no Natal",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/11/veja-5-calendarios-do-advento-com-itens-de-beleza-para-presentear-no-natal.shtml",
+     "summary": "Em vez de abrir um único presente no Natal , abre-se, a cada dia de dezembro que antecede a celebração, portinhas de uma caixa que guardam surpresas. Essa é a proposta do calendário do advento , objeto que virou febre…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "Netanyahu diz que aceita abrir mão de ser premiê por acordo com Eisenkot",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml",
-     "summary": "O primeiro-ministro de Israel , Binyamin Netanyahu , disse neste sábado (28) que estaria disposto a abrir mão temporariamente do poder em um governo de unidade liderado por Gadi Eisenkot, o mais recente sinal de que o…",
-     "published": "2026-11-28T22:17+00:00",
+     "title": "Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/na-espanha-ultradireita-avanca-entre-jovens-saudosos-da-ditadura-que-nao-viveram.shtml",
+     "summary": "A Espanha chega às urnas neste domingo (29) em cenário semelhante ao vivido pelo Brasil nas eleições de segundo turno deste ano. Sondagens diversas indicam que o PSOE (Partido Socialista Operário Espanhol), hoje à…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "Abel vira o técnico rei da Libertadores entre clubes brasileiros; falta Mundial",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/11/abel-vira-o-tecnico-rei-da-libertadores-entre-clubes-brasileiros-falta-mundial.shtml",
-     "summary": "Abel Ferreira , 47, é bestial, como se diz em Portugal para alguém fenomenal. Leia mais (11/28/2026 - 19h12)",
-     "published": "2026-11-28T22:12+00:00",
+     "title": "Baixa remuneração, sobrecarga e 'fadiga por compaixão' afetam saúde mental de veterinários",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/baixa-remuneracao-sobrecarga-e-fadiga-por-compaixao-afetam-saude-mental-de-veterinarios.shtml",
+     "summary": "Caren Lopes Oliveira, 31, começou a resgatar animais ainda criança. O interesse a levou para faculdade de medicina veterinária, em 2014, e depois à residência em ultrassonografia e radiologia na UFF (Universidade…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     },
     {
-     "title": "Globo chega aos 27 pontos de audiência com quarto titulo do Palmeiras na Libertadores",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/globo-chega-aos-26-pontos-de-audiencia-com-quarto-titulo-do-palmeiras-na-libertadores.shtml",
-     "summary": "A final da Libertadores que consagrou o quarto título do Palmeiras neste sábado (28) marcou boa audiência para a Globo . ESPN e GE TV também mostraram a partida em plataformas diferentes. Leia mais (11/28/2026 - 19h11)",
-     "published": "2026-11-28T22:11+00:00",
+     "title": "'O Corpo' atende preces lésbicas com drama adolescente nos anos 2000",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/o-corpo-atende-preces-lesbicas-com-drama-adolescente-nos-anos-2000.shtml",
+     "summary": "\" O Corpo \" atendeu às preces lésbicas. A produção da Netflix preenche o vácuo deixado nos anos 2000 pelos filmes \" camp \" -termo usado para descrever a estética exagerada e teatral. A série, que mistura romances entre…",
+     "published": "2026-11-29T07:00+00:00",
      "image": ""
     }
    ]
@@ -1254,60 +1264,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sábado, 28 de novembro de 2026",
-     "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sabado-28-de-novembro-de-2026.ghtml",
-     "summary": "Reveja as notícias do telejornal.",
-     "published": "2026-11-28T23:33+00:00",
-     "image": "https://s2-g1.glbimg.com/XAqDM9R19skAG3WD428z-bkzqZs=/s01.video.glbimg.com/deo/vi/57/10/15291057"
+     "title": "VÍDEO: urubu é flagrado dentro de banheiro de universidade estadual, no Paraná",
+     "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/29/urubu-banheiro-uem.ghtml",
+     "summary": "Urubu é flagrado dentro de banheiro de universidade estadual, no Paraná Um urubu foi encontrado dentro de um dos banheiros da Universidade Estadual de Maringá(UEM), no Norte do Paraná. O momento foi registrado em vídeo…",
+     "published": "2026-11-29T07:02+00:00",
+     "image": "https://s2-g1.glbimg.com/vyW1nO5lIHsSRDt_SJbUDoZmmFc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/d/dxjF4jS8GrHXGzNMs0DQ/urubu-uem1.png"
     },
     {
-     "title": "Criança de 4 anos vítima de tortura em Grajaú é transferida para hospital em São Luís",
-     "link": "https://g1.globo.com/ma/maranhao/noticia/2026/11/28/crianca-de-4-anos-vitima-de-tortura-em-grajau-e-transferida-para-hospital-em-sao-luis.ghtml",
-     "summary": "Polícia resgata menina de 4 anos com sinais de tortura no MA; mãe é presa A criança de 4 anos, resgatada com sinais de tortura em Grajaú, a 580 km de São Luís, foi transferida para a capital maranhense no fim da tarde…",
-     "published": "2026-11-28T23:30+00:00",
-     "image": "https://s2-g1.glbimg.com/AXq-pMl1SRbLIbwkzQ1xfnDuJEc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/uiMkjETg2geRb9mMBGDw/design-sem-nome-84-.png"
+     "title": "Profundidade e água escura: guarda-vidas alerta para riscos de pular de píer da Praia da Bica após adolescentes se afogarem",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/29/riscos-pier-da-praia-da-bica.ghtml",
+     "summary": "Corpo de adolescente morto afogado ao pular de píer na Praia da Bica é identificado O deque da Praia da Bica, na Ilha do Governador, Zona Norte do Rio, é usado por crianças e adolescentes para mergulhos no mar. Mas o…",
+     "published": "2026-11-29T07:02+00:00",
+     "image": "https://s2-g1.glbimg.com/Det8sWq6CU1CH1S6Ty7DH6v3Le4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/0/dK7FX5RKytmN9xgh7dNw/28bica1.jpeg"
     },
     {
-     "title": "Filhotinho de capivara é resgatado após entrar em residência em Arraial do Cabo",
-     "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/11/28/filhotinho-de-capivara-e-resgatado-apos-entrar-em-residencia-em-arraial-do-cabo.ghtml",
-     "summary": "Filhote de capivara é resgatado dentro de casa em Arraial do Cabo Um filhote de capivara foi resgatado após entrar em uma residência no distrito de Monte Alto, em Arraial do Cabo, na Região dos Lagos do Rio. Segundo a…",
-     "published": "2026-11-28T23:27+00:00",
-     "image": "https://s2-g1.glbimg.com/n0CwCPsEvpApU7v70xQwfYIDxKw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/57zLBPSOSz7hlTV9A1lA/capivara-arraial.png"
+     "title": "Árvore de crochê e boneco de neve com caixotes: Moradores fazem decoração de Natal com materiais recicláveis em Pitangueiras, SP",
+     "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/29/arvore-de-croche-e-boneco-de-neve-com-caixotes-moradores-fazem-decoracao-de-natal-com-materiais-reciclaveis-em-pitangueiras-sp.ghtml",
+     "summary": "Projeto faz decoração de Natal com materiais recicláveis em Pitangueiras, SP Um projeto em Pitangueiras (SP) promete dar um toque diferente à decoração de Natal da cidade. É que um grupo de comerciantes e artesãos se…",
+     "published": "2026-11-29T07:01+00:00",
+     "image": "https://s2-g1.glbimg.com/wmLkMx34zQMHPBzdhcRYvcMBh-Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/k/UxlfGnRoqbjmzwDGNVXA/molduras-g1-rp-39-.png"
     },
     {
-     "title": "VÍDEOS: EPTV 2 Sul de Minas de sábado, 28 de novembro de 2026",
-     "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/11/28/videos-eptv-2-sul-de-minas-de-sabado-28-de-novembro-de-2026.ghtml",
-     "summary": "",
-     "published": "2026-11-28T23:24+00:00",
-     "image": "https://s2-g1.glbimg.com/jv_2gXx8xANEiiHIn6GoyVomsrw=/s01.video.glbimg.com/deo/vi/34/10/15291034"
+     "title": "Alagoano de 8 anos tem superdotação reconhecida, toca piano desde os 5 e é campeão de xadrez",
+     "link": "https://g1.globo.com/al/alagoas/noticia/2026/11/29/alagoano-de-8-anos-tem-superdotacao-reconhecida-toca-piano-desde-os-5-e-e-campeao-de-xadrez.ghtml",
+     "summary": "Alagoano de 8 anos superdotado toca piano desde os 5 e é campeão de xadrez sub-8 Estudo, música, amigos e brincadeiras fazem parte da infância, uma fase de descobertas e aprendizado. Mas o que acontece quando uma…",
+     "published": "2026-11-29T07:01+00:00",
+     "image": "https://s2-g1.glbimg.com/HcvPaT-HR3kPimCaNFrcJVerkuw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/l/umHrETRNKYSYfh4RrcoA/joaquim-torres-dantas-alagoano-superdotado-com-131-de-qi.jpg"
     },
     {
-     "title": "Criança de 5 anos desaparece após ser arrastada por enxurrada para galeria pluvial no interior de SP",
-     "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/28/crianca-desaparece-apos-ser-arrastada-por-enxurrada-para-galeria-pluvial-no-interior-de-sp.ghtml",
-     "summary": "Criança de 5 anos desaparece após ser levada por enxurrada durante temporal em Guararapes Uma criança de 5 anos desapareceu na tarde deste sábado (28) após ser arrastada pela força de uma enxurrada para o interior de…",
-     "published": "2026-11-28T23:20+00:00",
-     "image": "https://s2-g1.glbimg.com/gLQ96VU0wglUFeOebIWb51J6ioM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/6/JdBTs9QfilA3U1pQwBbw/g1-29-.jpg"
+     "title": "Cenipa investiga proximidade entre avião da Azul que decolou de Viracopos e outras duas aeronaves",
+     "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/29/cenipa-investiga-proximidade-entre-aviao-da-azul-que-decolou-de-viracopos-e-outras-duas-aeronaves.ghtml",
+     "summary": "Cenipa apura proximidade entre avião da Azul que saiu de Viracopos e outras aeronaves O Centro de Investigação e Prevenção de Acidentes Aeronáuticos (Cenipa) investiga um incidente de proximidade entre um avião da Azul…",
+     "published": "2026-11-29T07:01+00:00",
+     "image": "https://s2-g1.glbimg.com/R2eJ4PPm2Ty_emRYpRW3ngosaLA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/f/ipxe4VSdyCkK6WPi9Neg/incidente-aviao.jpg"
     },
     {
-     "title": "VÍDEO: Motorista é preso suspeito de embriaguez ao volante após prensar jovem contra veículo e andar sobre duas rodas no Paraná",
-     "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/28/motorista-preso-embriaguez-cascavel-parana-prensa-jovem-ferido.ghtml",
-     "summary": "Motorista é preso por embriaguez após prensar jovem contra carro estacionado, no PR Um homem, de 54 anos, foi preso suspeito de embriaguez ao volante após uma colisão de trânsito registrada na Avenida Expresso Norte, em…",
-     "published": "2026-11-28T23:19+00:00",
-     "image": "https://s2-g1.glbimg.com/C168fNOKMPiulDR58gKXyq2Rzes=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/G/dlNwAdRWaWT8PCDfNdEQ/acidente-cascavel-motorista-preso-embriagado.jpg"
+     "title": "Pé-de-Meia Universitário: quando começa a ser pago? Qual o valor? Quem terá direito a ele? Tire dúvidas",
+     "link": "https://g1.globo.com/educacao/noticia/2026/11/29/pe-de-meia-universitario-quando-comeca-a-ser-pago-qual-o-valor-quem-tera-direito-a-ele-tire-duvidas.ghtml",
+     "summary": "Pé-de-Meia será estendido para alunos do ensino superior Divulgação/MEC O ministro da Educação, Leonardo Barchini, anunciou neste sábado (28) detalhes do Pé-de-Meia Universitário, programa a ser lançado pelo governo…",
+     "published": "2026-11-29T07:01+00:00",
+     "image": "https://s2-g1.glbimg.com/hevGr5p8O74qqihCCWPqTXjP81g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/X/wtpawBQCqRshNAFBKgIw/55677007514-1efdff5fae-o.jpg"
     },
     {
-     "title": "Assista aos telejornais da TV Bahia",
-     "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-     "summary": "",
-     "published": "2026-11-28T23:17+00:00",
+     "title": "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
+     "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
+     "summary": "Mel de aroeira é estudado por potencial contra bactéria ligada ao câncer de estômago O mel de aroeira pode custar até 60% mais do que outros tipos de mel. A diferença de preço tem uma explicação: o produto tem diversos…",
+     "published": "2026-11-29T07:01+00:00",
      "image": ""
     },
     {
-     "title": "VÍDEOS: GR2 de sábado, 28 de novembro de 2026",
-     "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-sabado-28-de-novembro-de-2026.ghtml",
-     "summary": "Confira os vídeos do telejornal com as notícias do Sertão de Pernambuco.",
-     "published": "2026-11-28T23:16+00:00",
-     "image": "https://s2-g1.glbimg.com/Ml9RGs8kceQEq7Q98pbvOfLCzdA=/s01.video.glbimg.com/deo/vi/49/09/15290949"
+     "title": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
+     "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+     "summary": "Luiz Carlos Trabuco durante o Fórum Econômico Mundial em São Paulo Paulo Whitaker/Reuters A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda causou euforia no mercado financeiro. O Ibovespa, principal índice da…",
+     "published": "2026-11-29T07:01+00:00",
+     "image": "https://s2-g1.glbimg.com/8Hpt5t9j_HROFFUucUfw65_ihXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/l/Q/Xui6KvR8u3a9CnM3VRcQ/2018-03-14t140319z-1282850438-rc18e918e880-rtrmadp-3-brazil-wef.jpg"
     }
    ]
   },
@@ -1318,6 +1328,48 @@
    "region": "brasil",
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
+    {
+     "title": "Diferenças ideológicas não afetam as relações entre Chile e Brasil, diz ministro de Kast",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/diferencas-ideologicas-nao-afetam-as-relacoes-entre-chile-e-brasil-diz-ministro-de-kast.shtml",
+     "summary": "O ministro da Defesa do Chile , Fernando Barros Tocornal, 69, afirma que as diferenças ideológicas entre os governos de José Antonio Kast e de Luiz Inácio Lula da Silva (PT) em nada afetam as relações entre Brasil e…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/na-espanha-ultradireita-avanca-entre-jovens-saudosos-da-ditadura-que-nao-viveram.shtml",
+     "summary": "A Espanha chega às urnas neste domingo (29) em cenário semelhante ao vivido pelo Brasil nas eleições de segundo turno deste ano. Sondagens diversas indicam que o PSOE (Partido Socialista Operário Espanhol), hoje à…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Cano rompe e alaga área do Universal Studios Hollywood em meio a tremores na região de Los Angeles; veja video",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/cano-rompe-e-alaga-area-do-universal-studios-hollywood-em-meio-a-tremores-na-regiao-de-los-angeles-veja-video.shtml",
+     "summary": "O rompimento de uma tubulação alagou parte do parque Universal Studios Hollywood , na região de Los Angeles , na tarde deste sábado (28). A água invadiu a montanha-russa Revenge of the Mummy, e o entorno foi isolado…",
+     "published": "2026-11-29T06:11+00:00",
+     "image": ""
+    },
+    {
+     "title": "Espanha vai às urnas com direita à frente, esquerda buscando virada e ultradireita à espreita",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/espanha-vai-as-urnas-com-direita-a-frente-esquerda-buscando-virada-e-ultradireita-a-espreita.shtml",
+     "summary": "Um tinha bigode tipo mosca, testa calva e voz aguda de sopranista. O outro tem cabelo grisalho, barba desenhada e a prosódia veloz de uma metralhadora de alta frequência. Políticos do extremo do espectro político não…",
+     "published": "2026-11-29T02:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Produções sobre Melania revelam mais sobre relação de Bezos com Trump do que sobre a primeira-dama",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/producoes-sobre-melania-revelam-mais-sobre-relacao-de-bezos-com-trump-do-que-sobre-a-primeira-dama.shtml",
+     "summary": "Melania Trump sai de casa e entra em um carro preto. Sai de um avião e entra em outro carro. Deixa a Trump Tower e... outro carro preto. Escoltada por agentes do Serviço Secreto, com os cabelos sempre esvoaçantes e…",
+     "published": "2026-11-29T02:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Muçulmanos vão ultrapassar cristãos no mundo até 2035, diz estudo",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/muculmanos-vao-ultrapassar-cristaos-no-mundo-ate-2035-diz-estudo.shtml",
+     "summary": "Os muçulmanos deverão superar os cristãos e se tornar o maior grupo religioso do mundo até 2035, de acordo com estudo divulgado neste mês pelo instituto Pew Research Center . Embora as duas religiões continuem crescendo…",
+     "published": "2026-11-29T02:00+00:00",
+     "image": ""
+    },
     {
      "title": "Netanyahu diz que aceita abrir mão de ser premiê por acordo com Eisenkot",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml",
@@ -1331,48 +1383,6 @@
      "summary": "O presidente da Argentina , Javier Milei , afirmou não ter interesse em ser convidado para a posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro, em Brasília. A íntegra da entrevista, concedida…",
      "published": "2026-11-28T21:16+00:00",
      "image": ""
-    },
-    {
-     "title": "Terremoto de magnitude 5 atinge a costa de Los Angeles",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/terremoto-de-magnitude-5-atinge-a-costa-de-los-angeles.shtml",
-     "summary": "Um terremoto de magnitude 5 atingiu o mar perto da costa de Los Angeles , nos Estados Unidos , na manhã deste sábado (28). Segundo o jornal americano The New York Times , que cita dados do Serviço Geológico dos EUA…",
-     "published": "2026-11-28T19:06+00:00",
-     "image": ""
-    },
-    {
-     "title": "Pela 1ª vez, desfile do Dia de Ação de Graças de Nova York ocorre fora da data",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/pela-1a-vez-desfile-do-dia-de-acao-de-gracas-de-nova-york-ocorre-fora-da-data.shtml",
-     "summary": "Adiado por causa de ventos fortes , o desfile de feriado de Ação de Graças da Macy's ocorreu neste sábado (28) em Nova York , pela primeira vez fora da data oficial. Leia mais (11/28/2026 - 13h56)",
-     "published": "2026-11-28T16:56+00:00",
-     "image": ""
-    },
-    {
-     "title": "Rússia de Putin apaga memória dos gulags e reabilita imagem de Stálin",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/russia-de-putin-apaga-memoria-dos-gulags-e-reabilita-imagem-de-stalin.shtml",
-     "summary": "Mikhail R. Smiriaka viveu a vida inteira em um posto avançado desolado no Ártico russo porque, oito décadas atrás, seu avô foi tachado de \"inimigo do povo\" e levado para trabalhos forçados no gulag [sistema de campos de…",
-     "published": "2026-11-28T16:30+00:00",
-     "image": ""
-    },
-    {
-     "title": "Espriella transforma resgate de reféns em espetáculo pessoal",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/11/espriella-transforma-resgate-de-refens-em-espetaculo-pessoal.shtml",
-     "summary": "Há dez anos, Cartagena oferecia ao mundo uma das imagens mais esperançosas da história recente da América Latina . Vestidos de branco, o então presidente colombiano Juan Manuel Santos e o comandante das Farc , Rodrigo…",
-     "published": "2026-11-28T15:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Desfigurada aos 15 anos: as vidas devastadas por uma década de conflito em Camarões",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/desfigurada-aos-15-anos-as-vidas-devastadas-por-uma-decada-de-conflito-em-camaroes.shtml",
-     "summary": "Median Bah tinha apenas 15 anos quando sua vida mudou para sempre. Leia mais (11/28/2026 - 11h01)",
-     "published": "2026-11-28T14:01+00:00",
-     "image": ""
-    },
-    {
-     "title": "Explosão perto de escola mata 7 estudantes e fere cerca de 100 no Afeganistão",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/explosao-perto-de-escola-mata-7-estudantes-e-fere-cerca-de-100-no-afeganistao.shtml",
-     "summary": "Uma explosão perto de uma escola na província de Kunar, no nordeste do Afeganistão , matou sete estudantes e deixou cerca de 100 feridos neste sábado (28), informou um porta-voz do Ministério do Interior do Talibã. Leia…",
-     "published": "2026-11-28T11:32+00:00",
-     "image": ""
     }
    ]
   },
@@ -1384,60 +1394,60 @@
    "url": "https://www.japantimes.co.jp/feed/",
    "items": [
     {
-     "title": "Earthquake and multiple aftershocks rattle Los Angeles",
-     "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
-     "summary": "The quake triggered car alarms, shattered windows at the airport and sent smoke billowing from a refinery as automated safety procedures activated.",
-     "published": "2026-11-28T23:18+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576453.jpg"
+     "title": "South Koreans flock to Japan to buy Mounjaro with easing of import ban",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
+     "summary": "The move has fueled a surge in what South Korean media are calling \"medical shopping trips\" to Japan, where the drug is reportedly available at lower prices.",
+     "published": "2026-11-29T06:54+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576475.jpg"
     },
     {
-     "title": "For Kamikawa Taisetsu, sake and community go hand in hand",
-     "link": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/kamikawa-taisetsu-sake-hokkaido-traditional-kioke-brewing/",
-     "summary": "While sake production is declining in other parts of Japan, the group has opened their fourth brewery in less than a decade.",
-     "published": "2026-11-28T23:05+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/575883.jpg"
+     "title": "Spain’s plans to host 2030 World Cup final faces unexpected challenge from Morocco",
+     "link": "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
+     "summary": "The race has become entangled with both FIFA President Gianni Infantino's fight for survival and frictions between Spain and Morocco over migration.",
+     "published": "2026-11-29T06:49+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576439.jpg"
     },
     {
-     "title": "A holiday from hell unspools in ‘The Day After Sunday’",
-     "link": "https://www.japantimes.co.jp/culture/2026/11/29/film/the-day-after-sunday/",
-     "summary": "Directed by Takuya Kato, \"The Day After Sunday\" centers on an unhappy couple and seethes with quiet emotional intensity.",
-     "published": "2026-11-28T23:00+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/575720.jpg"
+     "title": "South Korea spy agency denies offering China intel on Taiwan",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
+     "summary": "Media reports said Seoul had also offered to halt its counterintelligence activities against China to secure the informant's release.",
+     "published": "2026-11-29T06:27+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576545.jpg"
     },
     {
-     "title": "New coffee, old buildings in this underexplored Kyoto corner",
-     "link": "https://www.japantimes.co.jp/life/2026/11/29/food-drink/coffee-kyoto-tofukuji-machiya-kominka/",
-     "summary": "Outside of autumn foliage season, there's another reason to visit Tofukuji: a spate of great coffee in unhurried surroundings.",
-     "published": "2026-11-28T23:00+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576087.jpg"
+     "title": "Philippines challenges Chinese vessel over ‘illegal’ survey off northern province",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/",
+     "summary": "China is \"becoming emboldened\" in conducting illegal marine scientific research in Philippine waters, the Philippine Coast Guard said.",
+     "published": "2026-11-29T06:26+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576539.jpg"
     },
     {
-     "title": "Taiwan’s ruling party flips key city in decade-best local vote",
-     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/taiwan-dpp-local-elections/",
-     "summary": "The DPP's welcome boost ahead of the 2028 presidential race came even as it failed to break the opposition Kuomintang's grip on Taipei.",
-     "published": "2026-11-28T22:09+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576449.jpg"
+     "title": "No. 1 Elena Rybakina sets sights on first French Open title after landmark season",
+     "link": "https://www.japantimes.co.jp/sports/2026/11/29/tennis/elena-rybakina-french-open-goals/",
+     "summary": "The 27-year-old enjoyed a stellar 2026 campaign, winning the Australian Open and U.S. Open to take her Grand Slam tally to three.",
+     "published": "2026-11-29T06:02+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576528.jpg"
     },
     {
-     "title": "How spy drama ‘Vivant’ set off a furor — and a fervor",
-     "link": "https://www.japantimes.co.jp/culture/2026/11/28/tv-streaming/vivant-season-2-controversies/",
-     "summary": "The second season of the hit spy thriller from TBS proves the whole isn't always greater than the sum of its parts.",
-     "published": "2026-11-28T08:00+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576297.jpg"
+     "title": "For Takaichi, controversy lingers despite defeat of minister’s censure motion",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/japan-controversy-censure-motion-defeat/",
+     "summary": "Clashes in parliament are expected with just two weeks left to handle key bills, including a consumption tax cut for food and nonalcoholic beverages.",
+     "published": "2026-11-29T05:48+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576498.jpg"
     },
     {
-     "title": "Number of births in Japan rises for the first time in 11 years",
-     "link": "https://www.japantimes.co.jp/news/2026/11/28/japan/society/japan-births-rise/",
-     "summary": "The rise may have reflected an increase in the number of marriages in 2024 after years of decline during the COVID-19 pandemic.",
-     "published": "2026-11-28T06:22+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/thumbs/400x400/576447.jpg"
+     "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+     "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+     "summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
+     "published": "2026-11-29T05:31+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576519.jpg"
     },
     {
-     "title": "WWE star Bronson Reed dies at 38",
-     "link": "https://www.japantimes.co.jp/sports/2026/11/28/more-sports/bronson-reed-wwe-wrestling/",
-     "summary": "The company paid tribute to Reed, calling him a \"larger-than-life figure in WWE.\"",
-     "published": "2026-11-28T06:21+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/thumbs/400x400/576446.jpg"
+     "title": "Unity to be tested at ICC assembly after U.S. sanctions",
+     "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/unity-tested-icc-assembly/",
+     "summary": "On the first day of the meeting in The Hague ICC President Tomoko Akane plans to call on member states and regions to support the organization.",
+     "published": "2026-11-29T03:07+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576497.jpg"
     }
    ]
   },
@@ -1449,60 +1459,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "NY man alleged brother used a fraudulent deed to take mother's home; court dismisses his claims",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-man-alleged-his-brother-took-their-mothers-queens-property-through-a-fraudulent-deed-but-a-november-25-appeals-court-said-he-could-not-sue-the-lawyers-because-he-was-not-authorised-to-represent-her-estate/articleshow/136219961.cms",
-     "summary": "A New York appellate court dismissed a case regarding a property deed involving James Guy and his brother. James Guy claimed his brother fraudulently obtained their mother's property deed with legal assistance before…",
-     "published": "2026-11-28T22:26+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136220019,imgsize-1101034.cms"
+     "title": "Bangladesh's Awami League calls two-day lockdown amid tensions over Hasina's return",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladeshs-awami-league-calls-two-day-lockdown-amid-tensions-over-sheikh-hasinas-return/articleshow/136261283.cms",
+     "summary": "Bangladesh's Awami League has begun a two-day nationwide lockdown due to rising political tensions. Authorities are concerned about the planned return of former Prime Minister Sheikh Hasina next month. Major cities are…",
+     "published": "2026-11-29T07:07+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136261794,imgsize-1098598.cms"
     },
     {
-     "title": "Spanish researcher captures 7 elusive 2-kg wild cats in Costa Rica",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-spanish-phd-student-spent-years-in-costa-ricas-cloud-forests-and-became-the-first-person-to-catch-and-gps-collar-wild-clouded-tiger-cats-trapping-seven-of-the-2-kg-cats-that-experts-say-are-rarely-caught/articleshow/136218342.cms",
-     "summary": "Spanish researcher Amaia Autor became the first to capture and GPS-track wild clouded oncillas in Costa Rica, successfully trapping seven of the elusive 2-kg cats. Her research is providing new information about their…",
-     "published": "2026-11-28T22:23+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136219213,imgsize-150766.cms"
+     "title": "North Carolina woman says AI chatbot promised more time to pay $4,000 rent",
+     "link": "https://timesofindia.indiatimes.com/world/us/north-carolina-woman-says-landlords-ai-chatbot-promised-her-more-time-to-pay-nearly-4000-in-overdue-rent-days-later-she-received-an-eviction-notice/articleshow/136220207.cms",
+     "summary": "",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136220439,imgsize-2022530.cms"
     },
     {
-     "title": "Restored 1915 Victorian railway cottage listed for $369,000 after $65,000 purchase",
-     "link": "https://timesofindia.indiatimes.com/world/us/the-owners-of-a-1915-weatherboard-railway-cottage-in-country-victoria-bought-it-for-65000-in-2020-restored-it-keeping-its-high-ceilings-and-timber-walls-and-have-now-listed-it-for-369000/articleshow/136221578.cms",
-     "summary": "A charming weatherboard railway cottage in Cohuna, which dates back a century, has undergone a stunning restoration and is now listed for sale. The current owners bought it in August 2020 for just $65,000 and made…",
-     "published": "2026-11-28T22:19+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136221866,imgsize-134968.cms"
+     "title": "Taiwan referendum backs return to nuclear power, overturns decades-old energy policy",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms",
+     "summary": "",
+     "published": "2026-11-29T06:54+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136261642,imgsize-61418.cms"
     },
     {
-     "title": "Australian lawyer fired after saving A$33,000 deposit wins nearly A$50,000 unfair dismissal payout",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/an-australian-lawyer-helped-save-a-clients-a33000-home-deposit-but-months-later-her-boss-fired-her-and-threatened-to-call-police-a-tribunal-ordered-nearly-a50000-in-compensation-and-superannuation/articleshow/136231996.cms",
-     "summary": "In a significant ruling, the Fair Work Commission found that Ms V, an Australian lawyer, was wrongfully dismissed after retrieving a client's deposit. Mr A, the law firm's principal, terminated her employment without…",
-     "published": "2026-11-28T21:27+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136232087,imgsize-1297882.cms"
+     "title": "UK files reveal Mandelson's links with lobbying firm during ambassador role",
+     "link": "https://timesofindia.indiatimes.com/world/uk/newly-released-uk-government-files-reveal-peter-mandelson-sought-advice-from-his-own-lobbying-firm-on-a-speech-about-china-and-the-us-while-he-still-held-shares-in-the-company/articleshow/136223583.cms",
+     "summary": "Newly released UK government files reveal that Peter Mandelson sought advice from his former lobbying firm, Global Counsel, while preparing a speech on China and the US. He also tried to involve the firm in a proposed…",
+     "published": "2026-11-29T06:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136224571,imgsize-53262.cms"
     },
     {
-     "title": "Pittsburgh's historic Wabash Tunnel to close after 122 years as $43 million repair cost proves too high",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-railway-tunnel-built-through-pittsburghs-mount-washington-in-1903-lay-unused-for-decades-before-reopening-to-cars-in-2004-an-estimated-43-million-repair-bill-is-now-set-to-close-it-for-good/articleshow/136218766.cms",
-     "summary": "The Wabash Tunnel, built in 1903 for the Wabash-Pittsburgh Terminal Railroad, is set to close permanently on December 1, 2026. With rehabilitation costs projected at $43 million, Pittsburgh Regional Transit has deemed…",
-     "published": "2026-11-28T21:23+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136219038,imgsize-1128730.cms"
+     "title": "New Hampshire couple fined $18,425 after goats and sheep wreck neighbour’s garden",
+     "link": "https://timesofindia.indiatimes.com/world/us/new-hampshire-couple-ordered-to-pay-neighbour-18425-after-four-goats-and-six-sheep-repeatedly-escaped-destroyed-trees-and-damaged-her-garden/articleshow/136223777.cms",
+     "summary": "",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136223857,imgsize-334920.cms"
     },
     {
-     "title": "Two Calf Births: Ohio centre welcomes two rhino calves; one is first sixth-generation born outside Africa",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/two-southern-white-rhino-calves-born-two-days-apart-at-an-ohio-conservation-center-include-the-first-sixth-generation-calf-of-the-species-born-outside-africa-a-milestone-in-an-ongoing-breeding-program/articleshow/136223978.cms",
-     "summary": "In a remarkable conservation milestone, The Wilds in Ohio welcomed two southern white rhinoceros calves. The first, a male, was born to Scout, marking a significant sixth generation born outside of Africa. Just two days…",
-     "published": "2026-11-28T21:18+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136224072,imgsize-252134.cms"
+     "title": "Indian-origin man faces murder charge after Somali-American Uber driver dies in US",
+     "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-faces-murder-charge-after-somali-american-uber-driver-dies-in-us/articleshow/136260524.cms",
+     "summary": "",
+     "published": "2026-11-29T05:47+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136260580,imgsize-77830.cms"
     },
     {
-     "title": "Brooklyn man’s $1.275m property transfer to father for $10 voided by court",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-brooklyn-man-bought-a-1-275-million-property-in-2017-then-deeded-it-to-his-father-for-a-stated-10-after-a-454430-debt-award-a-new-york-appeals-court-has-upheld-the-decision-to-void-that-transfer/articleshow/136232599.cms",
-     "summary": "Michael Nussen transferred his Brooklyn property to William Nussen for $10 following a financial dispute. This led to a significant court ruling regarding the fraudulent nature of the transfer. The court found no fair…",
-     "published": "2026-11-28T20:28+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136232890,imgsize-2068874.cms"
+     "title": "Louisiana couple transfer land to avoid foreclosure, but court upholds $78,717 debt claim",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-couple-transferred-several-plots-to-a-credit-union-in-2017-rather-than-face-foreclosure-but-the-lender-sold-the-land-and-sued-for-the-remaining-debt-an-appeals-court-upheld-a-78717-judgment-against-them/articleshow/136240972.cms",
+     "summary": "A Louisiana couple who transferred several plots to a credit union to avoid foreclosure still owed money after the lender sold the land. They challenged a $78,717.63 debt judgment, arguing that the lender had missed the…",
+     "published": "2026-11-29T05:35+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136241217,imgsize-160402.cms"
     },
     {
-     "title": "Built in 1908 and later left vacant, Ohio's Lima Memorial Hall has won a $4.15 million cleanup grant, advancing plans to turn the historic landmark and nearby properties into a veterans museum, event space and hotel",
-     "link": "https://timesofindia.indiatimes.com/world/us/ohios-lima-memorial-hall-to-reopen-as-veterans-museum-and-boutique-hotel-after-415-million-cleanup-grant/articleshow/136244104.cms",
-     "summary": "Lima Memorial Hall, built in 1908, has received a state cleanup grant to prepare for redevelopment. The project aims to transform the historic site into a veterans museum and an event space. Extensive cleanup work…",
-     "published": "2026-11-28T20:20+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136244104,imgsize-137654.cms"
+     "title": "Ukraine restricts media coverage of Russian strikes on critical infra ahead of winter",
+     "link": "https://timesofindia.indiatimes.com/world/europe/ukraine-restricts-media-coverage-of-russian-strikes-on-critical-infrastructure-ahead-of-winter/articleshow/136259941.cms",
+     "summary": "Ukraine has tightened wartime reporting rules to prevent media coverage of damage to critical infrastructure. These measures aim to protect information about restoration timelines, which could aid Russian military…",
+     "published": "2026-11-29T05:10+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136260022,imgsize-91458.cms"
     }
    ]
   },
@@ -1514,60 +1524,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "International court rejects Argentina’s bid to halt Falklands oil project",
-     "link": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project",
-     "summary": "Argentina vowed on Saturday to continue efforts to halt a British-Israeli oil project off the disputed Falkland Islands, after a UN-backed international court rejected its bid to temporarily block it. The case was the…",
-     "published": "2026-11-28T22:27+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/b90e35b9-cb1d-482d-9f3d-2696059b9036_ee5e2411.jpg?itok=oKZXRtBC&v=1795904872"
+     "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+     "summary": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s long-time frontman on stage, has died. He was 85. Love, who had…",
+     "published": "2026-11-29T07:07+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/9ed07228-e14f-4a70-945d-2b7a3ed1b50e_5ca08386.jpg?itok=f-tceCRZ&v=1795936045"
     },
     {
-     "title": "Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
-     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions",
-     "summary": "Hong Kong’s bond market has reached a milestone that marks a significant shift. In the first 10 months of the year, offshore yuan-denominated bonds, commonly known as dim sum bonds, accounted for 42 per cent of Hong…",
-     "published": "2026-11-28T21:30+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/3101213e-06f5-4004-b464-32cedcbf27c0_094489d9.jpg?itok=zQNvjBVn&v=1795752730"
+     "title": "Hong Kong’s Sarah Lee on sleepless nights, Olympic regrets and her new life helping others",
+     "link": "https://www.scmp.com/sport/hong-kong/article/3376166/hong-kongs-sarah-lee-sleepless-nights-olympic-regrets-and-her-new-life-helping-others",
+     "summary": "Little more than three years after retiring from a career that brought gold and glory across the world, decorated track cyclist Sarah Lee Wai-sze is now in the early stages of her second act. Gone are the punishing…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/5a735a9a-a955-45d9-bb55-1a0fb9314ae7_2d1cca1e.jpg?itok=yOmeNR_w&v=1795927553"
     },
     {
-     "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
-     "summary": "US federal regulators have seized and shut down United Fidelity Bank, saying the bank with branches in four states and the US Virgin Islands was at risk of being unable to meet depositors’ demands. The move marks the…",
-     "published": "2026-11-28T17:46+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/6ab87de2-580d-4be1-affa-5187158741fa_d3d8d01b.jpg?itok=S6eFleVS&v=1795887997"
+     "title": "‘Strategic significance’: Chinese device breaks efficiency limit for making oxygen on Mars",
+     "link": "https://www.scmp.com/news/china/science/article/3376003/strategic-significance-chinese-device-breaks-efficiency-limit-making-oxygen-mars",
+     "summary": "Chinese scientists have built a prototype oxygen maker for Mars with a dream to turn the red planet’s thin, toxic atmosphere into breathable air and rocket fuel. In lab tests, the prototype split more than half of the…",
+     "published": "2026-11-29T07:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/722e5436-131c-493f-976b-15ec82a1d0ea_bf02da5f.jpg?itok=fMCZDQMI&v=1795760934"
     },
     {
-     "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-     "link": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-     "summary": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation…",
-     "published": "2026-11-28T17:33+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/aff4e567-5377-4784-b221-739e45c62c75_71a7f2fb.jpg?itok=EzZ0CG6r&v=1795887193"
+     "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
+     "link": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
+     "summary": "Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter…",
+     "published": "2026-11-29T06:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/5b85ceda-e8d2-42b1-a4cf-de6cf53c4fd9_d31fc461.jpg?itok=RDfMvw45&v=1795757689"
     },
     {
-     "title": "Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise",
-     "link": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise",
-     "summary": "Wayne Chiang Wan-an of the Kuomintang secured a second term as Taipei mayor on Saturday, fending off an unexpectedly strong challenge from the ruling Democratic Progressive Party in Taiwan’s closely watched local…",
-     "published": "2026-11-28T16:01+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/8c293c2b-e311-437e-b00c-7de5e78a7336_50d0b557.jpg?itok=ZORfvT1p&v=1795879952"
+     "title": "AI could help detect incidents on Central Kowloon Bypass in seconds: Mable Chan",
+     "link": "https://www.scmp.com/news/hong-kong/transport/article/3376168/ai-could-help-detect-incidents-central-kowloon-bypass-seconds-mable-chan",
+     "summary": "Hong Kong’s transport chief has said that using artificial intelligence and big data in the Central Kowloon Bypass systems could cut detection and response times for certain incidents from up to a minute to within 10…",
+     "published": "2026-11-29T05:51+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/95dab323-7b9a-459a-a68e-c12f1face8aa_cb511609.jpg?itok=dpjsJQ13&v=1795930841"
     },
     {
-     "title": "Suspended lights plunge from ceiling of Hong Kong estate’s clubhouse playroom",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3376155/suspended-lights-plunge-ceiling-hong-kong-estates-clubhouse-playroom",
-     "summary": "A suspended light installation in a clubhouse playroom in northern Hong Kong plunged to the ground on Saturday afternoon, raising safety concerns among parents and other residents, the South China Morning Post has…",
-     "published": "2026-11-28T15:59+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/d80c1829-ec45-49f7-b8a0-bfa5d507f596_9b7663f5.jpg?itok=o3Nfx5vl&v=1795881394"
+     "title": "Malaysia says mastermind in air force drug-smuggling case fled during arrest",
+     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376169/malaysia-says-mastermind-air-force-drug-smuggling-case-fled-during-arrest",
+     "summary": "Malaysian police have identified the mastermind behind a drug smuggling syndicate believed to have used military assets, according to Home Minister Saifuddin Nasution Ismail. “We have identified the mastermind, but he…",
+     "published": "2026-11-29T05:47+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/73fc880b-61fe-45ea-a451-a5d15c7fd121_80257ed5.jpg?itok=QrHM30C_&v=1795931232"
     },
     {
-     "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-     "summary": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days. Videos taken by one…",
-     "published": "2026-11-28T15:25+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/a2905a61-2b00-40f7-aea7-d7880bce9c14_eee791e1.jpg?itok=JltcAF3z&v=1795879516"
+     "title": "Laos faces calls to spur reforms after exit from least developed country list",
+     "link": "https://www.scmp.com/week-asia/economics/article/3376092/laos-faces-calls-spur-reforms-after-exit-least-developed-country-list",
+     "summary": "Laos may have attained its long-standing goal of graduating from the United Nations’ least developed country (LDC) category, but still faces major challenges in implementing much-needed reforms and achieving sustainable…",
+     "published": "2026-11-29T05:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/daf640a7-673b-46ac-aefd-24d5d6e4e4a6_38a8e443.jpg?itok=eHXZgFvI&v=1795785594"
     },
     {
-     "title": "Hong Kong hygiene authorities report staff to police over alleged leave abuse",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3376151/hong-kong-hygiene-authorities-report-staff-police-over-alleged-leave-abuse",
-     "summary": "Hong Kong’s hygiene authorities have reported several of their officers to police on suspicion of fraudulently obtaining time off from duty after television footage showed staff grocery shopping and working out at a gym…",
-     "published": "2026-11-28T14:51+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/dc9774a4-52b7-4a2c-9d9c-0dc64f58b2cf_73b75b4d.jpg?itok=1mtU-YYv&v=1795877428"
+     "title": "Hong Kong to launch citywide checks after cigarettes found at Tuen Mun fire site",
+     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
+     "summary": "Hong Kong’s labour chief has expressed concerns over a fire at a Tuen Mun industrial building on Saturday after numerous cigarette butts were found at the scene, despite a ban on smoking at construction sites in July…",
+     "published": "2026-11-29T04:53+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/81385d60-1220-4f29-abf9-94cfb3cd9cd4_7b44c0e1.jpg?itok=mwJk0Rmw&v=1795926623"
     }
    ]
   },
@@ -1579,60 +1589,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "F1 drivers left sheepish after being asked if Qatar is 'more dangerous'",
-     "link": "https://www.abc.net.au/news/2026-11-29/george-russell-and-lando-norris-qatar-fia-president/107439594",
-     "summary": "Formula 1 drivers George Russell and Lando Norris have been caught in an awkward moment with the president of motorsport's governing body, after being asked if Qatar is \"more dangerous\" than other venues.",
-     "published": "2026-11-28T23:36+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/af2ec655577b934d7dfdf816830c8119?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485"
+     "title": "Police investigate unexplained death in western suburbs",
+     "link": "https://www.abc.net.au/news/2026-11-29/police-investigate-western-suburbs-death-/107439768",
+     "summary": "SA Police have cordoned off a home along a busy western suburbs road, following the death of an occupant on Saturday night.",
+     "published": "2026-11-29T06:36+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/08993acdae358dc1f3158a749a6e1024?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
     },
     {
-     "title": "Increased appetite for WA garlic drives farm growth",
-     "link": "https://www.abc.net.au/news/2026-11-29/increased-demand-for-wa-garlic-drives-farm-growth/107401148",
-     "summary": "Australia's garlic industry is slowly expanding as consumers and chefs realise the value of buying and eating locally grown produce.",
-     "published": "2026-11-28T23:32+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/9ee448dfb4dd7256582fff201c8fa36f?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "Patients of 'invisible' illness call for treatments to be subsidised",
+     "link": "https://www.abc.net.au/news/2026-11-29/calls-for-disease-treatment-to-be-added-to-pbs/107415732",
+     "summary": "A Victorian firefighter has struggled so much with the cost of Sjögren's disease that he has considered selling the family home.",
+     "published": "2026-11-29T06:13+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/5421b81be7f66ba85bccb2416b8b5509?impolicy=wcms_crop_resize&cropH=2810&cropW=4995&xPos=0&yPos=64&width=862&height=485"
     },
     {
-     "title": "The $48m project helping hundreds of farmers fight riverbank erosion",
-     "link": "https://www.abc.net.au/news/2026-11-29/hopes-riverbank-restoration-work-mitigate-future-flood-erosion/107364868",
-     "summary": "About 800 landholders have joined a disaster recover project using natural materials to help shore up riverbanks against future floods.",
-     "published": "2026-11-28T23:07+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/b96c35b096708d7999394a3235dc1805?impolicy=wcms_crop_resize&cropH=599&cropW=1064&xPos=0&yPos=95&width=862&height=485"
+     "title": "New Adelaide pit building to cost $36 million",
+     "link": "https://www.abc.net.au/news/2026-11-29/new-adelaide-pit-building-to-cost-36-million/107440072",
+     "summary": "A new temporary pit building for Adelaide's parklands race track has been announced, ahead of preparatory works for the new circuit beginning in December.",
+     "published": "2026-11-29T05:57+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b0706d19f4475d013e3aadb56f51cc3b?impolicy=wcms_crop_resize&cropH=2812&cropW=4999&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Roosters will travel to England for World Club Challenge",
-     "link": "https://www.abc.net.au/news/2026-11-29/roosters-will-travel-to-england-for-world-club-challenge/107439476",
-     "summary": "The Sydney Roosters will attempt to end Australia's recent surprising drought in the World Club Challenge when the NRL champs travel to England next year in a bid to down Super League winners Wakefield Trinity.",
-     "published": "2026-11-28T23:05+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/2569be23a513ddb8efaa102e291e6b66?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
+     "title": "Boomers coach makes Aussie NBA history after Wizards announce switch",
+     "link": "https://www.abc.net.au/news/2026-11-29/nba-washington-wizards-adam-caporn-interim-head-coach/107440160",
+     "summary": "A post-game sacking in the NBA opens the door for Boomers coach Adam Caporn to take charge of the Washington Wizards.",
+     "published": "2026-11-29T05:39+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/5f1727929df8893a2b1ba610953786fc?impolicy=wcms_crop_resize&cropH=2692&cropW=4785&xPos=0&yPos=147&width=862&height=485"
     },
     {
-     "title": "Why Annie would choose her great love Hobbo 'every single time'",
-     "link": "https://www.abc.net.au/news/2026-11-29/love-story-annie-and-hobbo-mnd/107424090",
-     "summary": "When Annie Hobden's husband was diagnosed with motor neurone disease, his devotion, fortitude and courage got the family through their darkest days.",
-     "published": "2026-11-28T23:00+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/473a47cd57dce2caea202827c2003e24?impolicy=wcms_crop_resize&cropH=576&cropW=1024&xPos=0&yPos=271&width=862&height=485"
+     "title": "Nhulunbuy revheads spread Christmas cheer in unique way",
+     "link": "https://www.abc.net.au/news/2026-11-29/nhulunbuy-annual-christmas-toy-run-fundraiser-/107438402",
+     "summary": "Revheads in the remote NT town bring Christmas cheer to the local community, raising money for schools and a women's shelter.",
+     "published": "2026-11-29T05:01+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b02c57a2450ff768ed8535d4aa71b235?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=148&width=862&height=485"
     },
     {
-     "title": "Tasmanians dealing with too much rain, or not enough",
-     "link": "https://www.abc.net.au/news/2026-11-29/tasmania-flood-risk-flinders-island-bushfire-ongoing/107439490",
-     "summary": "You could be subject to a flood watch or bushfire advice, depending on where you are in Tasmania.",
-     "published": "2026-11-28T22:41+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/e39683d4044ece7610c0ee2a0de104fd?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=90&width=862&height=485"
+     "title": "Teenager drowns in Loddon River after heavy rain across Victoria",
+     "link": "https://www.abc.net.au/news/2026-11-29/warrnambool-teenager-drowning-loddon-river-bridgewater/107439888",
+     "summary": "Search and rescue divers recovered the body of a teenager who entered the river with four others on Saturday afternoon.",
+     "published": "2026-11-29T03:37+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/9bb427c68ac3349831220094530944f4?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=756&width=862&height=485"
     },
     {
-     "title": "Sydney council digs up the kerb in push to cool its streets",
-     "link": "https://www.abc.net.au/news/2026-11-29/city-of-sydney-council-digs-up-car-parking-for-street-trees/107430594",
-     "summary": "Kerbside parking spaces are set to be ripped up across Sydney’s inner city and replaced with trees in a bid to shade and cool its streets and improve public health.",
-     "published": "2026-11-28T22:33+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/934c09d2df4285fe0a8dfc4acc36239b?impolicy=wcms_crop_resize&cropH=1701&cropW=3024&xPos=0&yPos=1804&width=862&height=485"
+     "title": "Jess Wilson has already scaled mountains. Now, the hard part starts",
+     "link": "https://www.abc.net.au/news/2026-11-29/victorian-election-result-analysis-richard-willingham/107439754",
+     "summary": "The Victorian Liberal leader has led with an internal authority and decisiveness that her predecessors were unable to do.",
+     "published": "2026-11-29T03:31+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/4df97fd93cce031b2210b441c288e751?impolicy=wcms_crop_resize&cropH=1687&cropW=2999&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Israel PM Netanyahu makes unity appeal to rival Eisenkot",
-     "link": "https://www.abc.net.au/news/2026-11-29/netanyahu-eisenkot-israel-election-coalition/107439480",
-     "summary": "The announcement is the latest sign that Mr Eisenkot may be close to forming an opposition-backed coalition intent on ousting Mr Netanyahu.",
-     "published": "2026-11-28T22:07+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/e366289612c7843399c31f58eb06ce98?impolicy=wcms_crop_resize&cropH=1558&cropW=2770&xPos=0&yPos=103&width=862&height=485"
+     "title": "WA's quarantine camp to become minimum-security jail",
+     "link": "https://www.abc.net.au/news/2026-11-29/wa-bullsbrook-quarantine-facility-prison/107439780",
+     "summary": "The 500-bed Bullsbrook facility was used for the hantavirus-hit cruise ship passengers earlier this year but has largely sat dormant since it was built during the COVID era.",
+     "published": "2026-11-29T03:21+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/27f7f2e7bd595f2c279b4bd5311c3642?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=180&width=862&height=485"
     }
    ]
   },
@@ -1644,59 +1654,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-     "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-     "published": "2026-11-28T22:52+00:00",
+     "title": "Journalism is quietly stifled across Latin America",
+     "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+     "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+     "published": "2026-11-29T06:41+00:00",
      "image": ""
     },
     {
-     "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-     "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-     "published": "2026-11-28T22:01+00:00",
+     "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+     "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+     "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+     "published": "2026-11-29T05:44+00:00",
      "image": ""
     },
     {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-     "published": "2026-11-28T22:00+00:00",
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+     "published": "2026-11-29T04:50+00:00",
      "image": ""
     },
     {
-     "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-     "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-     "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-     "published": "2026-11-28T21:34+00:00",
+     "title": "Eight European countries call on Palestinian Authority to hold elections",
+     "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+     "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+     "published": "2026-11-29T04:40+00:00",
      "image": ""
     },
     {
-     "title": "Will Spain vote in the right wing for the first time in 50 years?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-     "published": "2026-11-28T20:47+00:00",
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+     "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+     "published": "2026-11-29T04:14+00:00",
      "image": ""
     },
     {
-     "title": "Afghan school rocked by deadly blast",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-     "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-     "published": "2026-11-28T20:41+00:00",
+     "title": "Domestic abuse survivors find strength through boxing",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+     "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+     "published": "2026-11-29T03:29+00:00",
      "image": ""
     },
     {
-     "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-     "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-     "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
-     "published": "2026-11-28T19:17+00:00",
+     "title": "Netanyahu proposes rotational govt as he fights for survival",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+     "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+     "published": "2026-11-29T03:07+00:00",
      "image": ""
     },
     {
-     "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-     "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-     "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-     "published": "2026-11-28T18:48+00:00",
+     "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+     "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+     "published": "2026-11-29T03:03+00:00",
      "image": ""
     }
    ]
