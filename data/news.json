@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:49+00:00",
+ "updated": "2026-11-30T00:13+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -32,8 +32,112 @@
  ],
  "trending": [
   {
+   "topic": "Espanha",
+   "sources": 12,
+   "examples": [
+    {
+     "title": "Triumph of the right in Spain will send shockwaves across Europe",
+     "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Voters in Spain cast ballots in hotly contested elections",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+     "source": "NPR"
+    },
+    {
+     "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+     "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+     "source": "France 24"
+    },
+    {
+     "title": "España gira a la derecha",
+     "link": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
+     "source": "La Vanguardia"
+    }
+   ]
+  },
+  {
+   "topic": "Spain",
+   "sources": 8,
+   "examples": [
+    {
+     "title": "Why Spain's election is so important",
+     "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Why Spain's upcoming election matters to the world",
+     "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+     "source": "NPR"
+    },
+    {
+     "title": "Spain's conservatives and far-right win general election",
+     "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    }
+   ]
+  },
+  {
+   "topic": "Saudi",
+   "sources": 7,
+   "examples": [
+    {
+     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+     "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+     "source": "NPR"
+    },
+    {
+     "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+     "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+     "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Sánchez",
+   "sources": 7,
+   "examples": [
+    {
+     "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Sánchez no aclara su futuro pero marca el rumbo al PSOE: “No vamos a dejar pasar ni una”",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/sanchez-no-aclara-su-futuro-pero-marca-el-rumbo-al-psoe-no-vamos-a-dejar-pasar-ni-una.html",
+     "source": "El País"
+    },
+    {
+     "title": "Sánchez transmite ánimo al PSOE: “Este final será un nuevo principio”",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696475/sanchez-transmite-animo-psoe-derrota-electoral-final-sera-nuevo-principio.html",
+     "source": "La Vanguardia"
+    },
+    {
+     "title": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
+     "link": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
+     "source": "elDiario.es"
+    }
+   ]
+  },
+  {
    "topic": "Israel",
-   "sources": 10,
+   "sources": 6,
    "examples": [
     {
      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
@@ -51,41 +155,41 @@
      "source": "Deutsche Welle"
     },
     {
-     "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-     "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
+     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
      "source": "France 24"
     }
    ]
   },
   {
-   "topic": "Espanha",
-   "sources": 8,
+   "topic": "Pedro",
+   "sources": 5,
    "examples": [
     {
-     "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
-     "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-     "source": "The Guardian"
+     "title": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+     "source": "Le Monde"
     },
     {
-     "title": "Spain elections: Voters come out in historic numbers, as right-wing bloc eyes victory",
-     "link": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
-     "link": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
-     "source": "France 24"
-    },
-    {
-     "title": "Italia - España en directo, la final de la Copa Davis en vivo | Alcaraz se mide en el segundo partido ante Cobolli",
-     "link": "https://elpais.com/deportes/tenis/2026-11-29/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo.html",
+     "title": "Perfil | Pedro Sánchez, el penúltimo baile del jugador eterno",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
      "source": "El País"
+    },
+    {
+     "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Spain PM Pedro Sánchez concedes defeat as right-wing parties head for majority",
+     "link": "https://timesofindia.indiatimes.com/world/europe/spain-pm-pedro-snchez-concedes-defeat-as-right-wing-parties-head-for-majority/articleshow/136277746.cms",
+     "source": "Times of India"
     }
    ]
   },
   {
    "topic": "Arabia",
-   "sources": 7,
+   "sources": 4,
    "examples": [
     {
      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -98,247 +202,133 @@
      "source": "Deutsche Welle"
     },
     {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-     "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-     "source": "France 24"
-    },
-    {
      "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
      "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
      "source": "Euronews"
+    },
+    {
+     "title": "Oil-rich Saudi Arabia bets on futuristic luxury cars to build an EV industry",
+     "link": "https://www.latimes.com/world-nation/story/2026-11-28/oil-rich-saudi-arabia-bets-on-futuristic-luxury-cars-to-build-ev-industry",
+     "source": "Los Angeles Times"
     }
    ]
   },
   {
-   "topic": "Saudi",
-   "sources": 7,
+   "topic": "Europa",
+   "sources": 4,
    "examples": [
     {
-     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-     "source": "NPR"
+     "title": "Triumph of the right in Spain will send shockwaves across Europe",
+     "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+     "source": "The Guardian"
     },
     {
-     "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
-     "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
+     "title": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
+     "link": "https://www.eldiario.es/politica/fracasos-29n-democracia-21-iustitia-europa-pasando-irene-montero-alvise-perez_1_13698119.html",
+     "source": "elDiario.es"
     },
     {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-     "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-     "source": "France 24"
-    },
-    {
-     "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-     "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-     "source": "Euronews"
-    }
-   ]
-  },
-  {
-   "topic": "Netanyahu",
-   "sources": 6,
-   "examples": [
-    {
-     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-     "source": "NPR"
-    },
-    {
-     "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
-     "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel",
-     "link": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
-     "source": "El País"
-    },
-    {
-     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "topic": "Pakistan",
-   "sources": 5,
-   "examples": [
-    {
-     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-     "source": "NPR"
-    },
-    {
-     "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
-     "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-     "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-     "source": "France 24"
-    },
-    {
-     "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-     "link": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-     "source": "Euronews"
-    }
-   ]
-  },
-  {
-   "topic": "Spain",
-   "sources": 5,
-   "examples": [
-    {
-     "title": "Why Spain's election is so important",
-     "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Why Spain's upcoming election matters to the world",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-     "source": "NPR"
-    },
-    {
-     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Spain’s plans to host 2030 World Cup final faces unexpected challenge from Morocco",
-     "link": "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
+     "title": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated",
+     "link": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
      "source": "The Japan Times"
+    },
+    {
+     "title": "Will China lose a key European backer as Spain swings to the right?",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376216/will-china-lose-key-european-backer-spain-swings-right",
+     "source": "South China Morning Post"
     }
    ]
   },
   {
-   "topic": "Eisenkot",
+   "topic": "Gaza",
    "sources": 4,
    "examples": [
     {
-     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-     "source": "NPR"
+     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "source": "France 24"
     },
     {
-     "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
-     "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
+     "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+     "source": "Le Monde"
     },
     {
-     "title": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel",
-     "link": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
-     "source": "El País"
+     "title": "In war-torn Gaza, a 3-year-old boy learns to walk again",
+     "link": "https://www.latimes.com/world-nation/story/2026-11-29/in-fg-gaza-artificial-limbs",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "Eisenkot esfria perspectiva de governo com Netanyahu após reunião",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/eisenkot-esfria-perspectiva-de-governo-com-netanyahu-apos-reuniao.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Love",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "The Beach Boys co-founder Mike Love dies aged 85",
-     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-     "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-     "source": "Euronews"
-    },
-    {
-     "title": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
-     "link": "https://www.eldiario.es/cultura/muere-85-anos-mike-love-cofundador-the-beach-boys_1_13703031.html",
-     "source": "elDiario.es"
-    },
-    {
-     "title": "Mike Love, whose voice helped define the sound of summer, dies at 85",
-     "link": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
-     "source": "ABC News"
-    }
-   ]
-  },
-  {
-   "topic": "Madrid",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Deportivo - Barcelona en directo | El Barcelona golea al Deportivo y aleja al Madrid a seis puntos",
-     "link": "https://elpais.com/deportes/futbol/2026-11-29/deportivo-barcelona-en-directo-el-partido-de-la-liga-en-vivo.html",
-     "source": "El País"
-    },
-    {
-     "title": "El Barça apabulla al Dépor y aprovecha el tropiezo del Madrid",
-     "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261129/11696337/resumen-deportivo-barcelona-laliga-raphinha.html",
-     "source": "La Vanguardia"
-    },
-    {
-     "title": "Del voto por la vivienda a la defensa de los valores cristianos: así se vota en un barrio pobre y otro rico de Madrid",
-     "link": "https://www.eldiario.es/madrid/voto-vivienda-defensa-valores-cristianos-vota-barrio-pobre-rico-madrid_1_13703002.html",
-     "source": "elDiario.es"
-    },
-    {
-     "title": "What voters in Madrid say they want from Spain’s election",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+     "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+     "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ]
   },
   {
-   "topic": "Mike",
+   "topic": "Sanchez",
    "sources": 4,
    "examples": [
     {
-     "title": "The Beach Boys co-founder Mike Love dies aged 85",
-     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
+     "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+     "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+     "source": "France 24"
     },
     {
-     "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-     "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-     "source": "Euronews"
+     "title": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+     "source": "Le Monde"
     },
     {
-     "title": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
-     "link": "https://www.eldiario.es/cultura/muere-85-anos-mike-love-cofundador-the-beach-boys_1_13703031.html",
-     "source": "elDiario.es"
+     "title": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated",
+     "link": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
+     "source": "The Japan Times"
     },
     {
-     "title": "Mike Love, whose voice helped define the sound of summer, dies at 85",
-     "link": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
-     "source": "ABC News"
+     "title": "Pedro Sanchez concedes defeat in Spanish election",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "topic": "Taiwan",
-   "sources": 4,
+   "topic": "California",
+   "sources": 3,
    "examples": [
     {
-     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
+     "title": "Ballot measure spending tops $1 billion in California November election",
+     "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-     "source": "NPR"
+     "title": "Un distrito escolar de California demandó a Meta, Snap, TikTok y Google con una ley contra la mafia",
+     "link": "https://www.infobae.com/tecno/2026/11/30/un-distrito-escolar-de-california-demando-a-meta-snap-tiktok-y-google-con-una-ley-contra-la-mafia/",
+     "source": "Infobae"
     },
     {
-     "title": "South Korea spy agency denies offering China intel on Taiwan",
-     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
-     "source": "The Japan Times"
+     "title": "A quarter-sized California trapdoor spider named after Stephen Colbert",
+     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-quarter-sized-california-trapdoor-spider-named-after-stephen-colbert-who-demanded-on-air-that-a-scientist-name-one-after-him-turns-out-to-have-a-genome-about-50-larger-than-a-humans-with-52-chromosomes/articleshow/136254896.cms",
+     "source": "Times of India"
+    }
+   ]
+  },
+  {
+   "topic": "Duterte",
+   "sources": 3,
+   "examples": [
+    {
+     "title": "Duterte on ICC trial over Philippines drug war killings",
+     "link": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+     "source": "Euronews"
     },
     {
-     "title": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
-     "link": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
+     "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "What’s at stake for Philippines as Duterte goes on drug war trial at ICC",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc",
      "source": "South China Morning Post"
     }
    ]
@@ -353,6 +343,20 @@
    "region": "mundo",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
+    {
+     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+     "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+     "published": "2026-11-29T21:25+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+    },
+    {
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+     "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+     "published": "2026-11-29T21:00+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
+    },
     {
      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -384,7 +388,7 @@
     {
      "title": "Why Spain's election is so important",
      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-     "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+     "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
      "published": "2026-11-29T08:41+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
     },
@@ -394,20 +398,6 @@
      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
      "published": "2026-11-29T05:44+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg"
-    },
-    {
-     "title": "Google halts 'illegal construction' of Belgian AI data centre",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-     "published": "2026-11-29T02:28+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
-    },
-    {
-     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-     "published": "2026-11-29T02:17+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
     }
    ]
   },
@@ -419,60 +409,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
-     "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+     "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
+     "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+     "summary": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’ Children as young as five will be taught to create digital content and spot misinformation…",
+     "published": "2026-11-30T00:01+00:00",
+     "image": "https://i.guim.co.uk/img/media/57aaaed0c3b21961c9dfbbb59e3591c9058ecdd2/828_0_4353_3482/master/4353.jpg?width=140&quality=85&auto=format&fit=max&s=3c960aeaa0b4d130b6a3f12ea5a812cd"
+    },
+    {
+     "title": "Triumph of the right in Spain will send shockwaves across Europe",
+     "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+     "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states People across Spain turned up in record numbers to vote on Sunday, setting the stage for the far right to…",
+     "published": "2026-11-30T00:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/c559f702bb0c1ec133ccdbfe7395e2dbf80ee8a4/489_11_3129_2503/master/3129.jpg?width=140&quality=85&auto=format&fit=max&s=8e1faadd8f10836f3559d33a2b4fd228"
+    },
+    {
+     "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+     "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat counts Get our daily political email , free…",
+     "published": "2026-11-29T23:57+00:00",
+     "image": "https://i.guim.co.uk/img/media/e6133683dba49f66964db1f640945790d3652184/1023_1169_3004_2405/master/3004.jpg?width=140&quality=85&auto=format&fit=max&s=48b235f32fbba7e0ea115e1a29bb14bc"
+    },
+    {
+     "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
      "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-     "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters…",
-     "published": "2026-11-29T17:34+00:00",
-     "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391"
+     "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I…",
+     "published": "2026-11-29T23:47+00:00",
+     "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
     },
     {
-     "title": "Thames Water creditors to offer UK government ‘golden share‘ in rescue proposal",
-     "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-     "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected to offer the UK government a “golden…",
-     "published": "2026-11-29T17:18+00:00",
-     "image": "https://i.guim.co.uk/img/media/21fce2ff8fcee152f048c7ddf272026d6d77b512/417_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61a70bed03be4fd596cb649e1d3912ec"
+     "title": "Spanish general election 2026: live results",
+     "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+     "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament…",
+     "published": "2026-11-29T22:19+00:00",
+     "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=062b518bf8984d93d71b9e3d9d8ab65a"
     },
     {
-     "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
-     "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-     "summary": "Farmers are calling for review of any more returns of the rodent to the wild due to cases of bovine tuberculosis The release of wild beavers in England may be under threat after two were found dead with bovine…",
-     "published": "2026-11-29T17:04+00:00",
-     "image": "https://i.guim.co.uk/img/media/b523449e84add986702e527aa13040a57af57471/1478_696_1891_1513/master/1891.jpg?width=140&quality=85&auto=format&fit=max&s=94982536c0e49d4ed6a9bb2d38d333ca"
+     "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+     "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco The far right looks set to enter a Spanish government for the first time since the end…",
+     "published": "2026-11-29T21:49+00:00",
+     "image": "https://i.guim.co.uk/img/media/f8e5f376ba2de951c645c78dbd9b006f646982a1/55_0_4988_3991/master/4988.jpg?width=140&quality=85&auto=format&fit=max&s=5f79412d4dfa737ff20896bbdf9dfd61"
     },
     {
-     "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-     "link": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
-     "summary": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an east London family home. Milon Matubber…",
-     "published": "2026-11-29T16:50+00:00",
-     "image": "https://i.guim.co.uk/img/media/4015e62194e8668b8914fb74182cf0b143e0ab24/967_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1a04cfbf1f9333e609ceda4e03e1b86e"
+     "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+     "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+     "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four…",
+     "published": "2026-11-29T20:53+00:00",
+     "image": "https://i.guim.co.uk/img/media/044ac3b9da8e75923b106d83554d7b303ae462eb/375_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=40fa880987251a118335c7e6c4cf1727"
     },
     {
-     "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-     "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-     "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced…",
-     "published": "2026-11-29T16:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/a279bacb0acba91b9799d336d4e55cc473e6a803/317_0_2858_2287/master/2858.jpg?width=140&quality=85&auto=format&fit=max&s=f320372b632fc69af3f97c49ebba55c5"
-    },
-    {
-     "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-     "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-     "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest…",
-     "published": "2026-11-29T15:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32"
-    },
-    {
-     "title": "Police called to Manchester United’s training ground after fan protest",
-     "link": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
-     "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests…",
-     "published": "2026-11-29T15:20+00:00",
-     "image": "https://i.guim.co.uk/img/media/3623a94dcea17a2f19594d0045bf89b9d7fdbcbf/295_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=37b58615e20794bd930d934d49d6ea1f"
-    },
-    {
-     "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-     "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
-     "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of…",
-     "published": "2026-11-29T15:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ea1cb2cc207e7effa9c0449a03a01db"
+     "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+     "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+     "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when it will be introduced Downing Street has said it will bring forward legislation to strip Peter…",
+     "published": "2026-11-29T19:25+00:00",
+     "image": "https://i.guim.co.uk/img/media/de8fee41d0c0d6dc3756805716cd316e9bc2b4df/204_19_1626_1301/master/1626.jpg?width=140&quality=85&auto=format&fit=max&s=b63c0a2874f7d254f8edfeaaa618f416"
     }
    ]
   },
@@ -483,6 +473,27 @@
    "region": "mundo",
    "url": "https://feeds.npr.org/1004/rss.xml",
    "items": [
+    {
+     "title": "Voters in Spain cast ballots in hotly contested elections",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+     "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+     "published": "2026-11-29T22:23+00:00",
+     "image": ""
+    },
+    {
+     "title": "Communities say race for Congo's cobalt is poisoning their lives",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+     "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+     "published": "2026-11-29T22:20+00:00",
+     "image": ""
+    },
+    {
+     "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+     "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+     "published": "2026-11-29T22:20+00:00",
+     "image": ""
+    },
     {
      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
@@ -517,27 +528,6 @@
      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
      "published": "2026-11-28T22:24+00:00",
      "image": ""
-    },
-    {
-     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-     "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-     "published": "2026-11-28T11:32+00:00",
-     "image": ""
-    },
-    {
-     "title": "Sudan's lost generation: War is stealing the childhood of millions",
-     "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-     "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-     "published": "2026-11-27T22:54+00:00",
-     "image": ""
-    },
-    {
-     "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-     "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-     "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-     "published": "2026-11-27T11:49+00:00",
-     "image": ""
     }
    ]
   },
@@ -548,6 +538,27 @@
    "region": "europa",
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
+    {
+     "title": "Spain's conservatives and far-right win general election",
+     "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership.",
+     "published": "2026-11-29T23:16+00:00",
+     "image": ""
+    },
+    {
+     "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+     "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+     "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
+     "published": "2026-11-29T20:33+00:00",
+     "image": ""
+    },
+    {
+     "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+     "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf",
+     "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+     "published": "2026-11-29T19:14+00:00",
+     "image": ""
+    },
     {
      "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
      "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf",
@@ -582,27 +593,6 @@
      "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones.",
      "published": "2026-11-29T09:32+00:00",
      "image": ""
-    },
-    {
-     "title": "Germany news: Christmas tree fires prompt safety warning",
-     "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-rdf",
-     "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions. Follow DW for the latest.",
-     "published": "2026-11-29T08:34+00:00",
-     "image": ""
-    },
-    {
-     "title": "Spain elections: Voters come out in historic numbers, as right-wing bloc eyes victory",
-     "link": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
-     "summary": "Voter turnout shortly before polls closed reached 68%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership.",
-     "published": "2026-11-29T07:59+00:00",
-     "image": ""
-    },
-    {
-     "title": "India, Denmark adopt five-year action plan to boost ties",
-     "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-rdf",
-     "summary": "India and Denmark have hailed the Green Strategic Partnership between them and are looking to elevate it. DW has the latest.",
-     "published": "2026-11-29T06:15+00:00",
-     "image": ""
     }
    ]
   },
@@ -614,60 +604,60 @@
    "url": "https://www.france24.com/en/rss",
    "items": [
     {
-     "title": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-     "link": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
-     "summary": "In Damascus, Syria, art rises from the ruins of war — turning rubble into a symbol of hope.",
-     "published": "2026-11-29T17:43+00:00",
-     "image": "https://s.france24.com/media/display/ad2f9530-ec19-11f1-89d3-174dac1c1bf0/w:1024/p:16x9/EN-20261129-171118-171258-CS.jpg"
+     "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+     "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+     "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challenge from the right and far right. Pedro…",
+     "published": "2026-11-30T00:02+00:00",
+     "image": "https://s.france24.com/media/display/2bbc7bf2-ec51-11f1-a111-77d069279b82/w:1024/p:16x9/AP26331828563546.jpg"
     },
     {
-     "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
-     "link": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
-     "summary": "Sarah Morris is live from Salamanca, Spain.",
-     "published": "2026-11-29T17:36+00:00",
-     "image": "https://s.france24.com/media/display/6103cdba-ec1a-11f1-9aa1-81bc2b1dcd65/w:1024/p:16x9/EN-20261129-180330-180632-CS.jpg"
-    },
-    {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-     "link": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-     "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels.",
-     "published": "2026-11-29T17:34+00:00",
-     "image": "https://s.france24.com/media/display/85e46f50-ec19-11f1-ad48-f9cf020caef6/w:1024/p:16x9/EN-20261129-170914-171056-CS.jpg"
-    },
-    {
-     "title": "Spain votes en masse as right eyes end of the Sanchez era",
-     "link": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
-     "summary": "Oscar Martinez Tapla, political scientist currently serving as Academic Director of the Bachelor in Political Science IE University, is our guest.",
-     "published": "2026-11-29T17:32+00:00",
-     "image": "https://s.france24.com/media/display/7af53da4-ec19-11f1-ab87-81bc2b1dcd65/w:1024/p:16x9/EN-20261129-180640-181825-CS.jpg"
-    },
-    {
-     "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-     "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-     "summary": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli soldier as “historic”. In May, a new law…",
-     "published": "2026-11-29T16:46+00:00",
-     "image": "https://s.france24.com/media/display/ee8249f4-ec11-11f1-af10-1991d4929b54/w:1024/p:16x9/AP26089724791501-1.jpg"
-    },
-    {
-     "title": "Spain election live: Turnout hits record high in pivotal vote as far right eyes power",
+     "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
      "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-     "summary": "Spanish voters deliver their verdict on Prime Minister Pedro Sanchez on Sunday in a general election that could topple one of Europe’s last left-wing leaders and usher in Spain’s first government of the right and the…",
-     "published": "2026-11-29T16:40+00:00",
-     "image": "https://s.france24.com/media/display/93324898-ec10-11f1-9b30-81bc2b1dcd65/w:1024/p:16x9/AP26333294092327.jpg"
+     "summary": "",
+     "published": "2026-11-29T21:34+00:00",
+     "image": ""
     },
     {
-     "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
-     "link": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
-     "summary": "The Greek island of Crete was hit by an enormous influx of migrants over the weekend as the coast guard rescued some 1,000 people in boats out at sea and around 700 more managed to reach the island on their own…",
-     "published": "2026-11-29T15:51+00:00",
-     "image": "https://s.france24.com/media/display/6dd32e8a-ec08-11f1-bf5d-1991d4929b54/w:1024/p:16x9/2026-11-29T114154Z-892825875-RC2MXOAQEIHK-RTRMADP-3-MIGRATION-GREECE.jpg"
+     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire…",
+     "published": "2026-11-29T21:15+00:00",
+     "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
     },
     {
-     "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-     "link": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-     "summary": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone…",
-     "published": "2026-11-29T15:10+00:00",
-     "image": "https://s.france24.com/media/display/fe274e0c-ec04-11f1-a5da-77d069279b82/w:1024/p:16x9/AP26333375040429.jpg"
+     "title": "Sweden’s outgoing PM moves closer to securing second term",
+     "link": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+     "summary": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker party. Lawmakers will vote on the…",
+     "published": "2026-11-29T20:50+00:00",
+     "image": "https://s.france24.com/media/display/96c15ede-ec35-11f1-a80d-77d069279b82/w:1024/p:16x9/2026-11-27T154124Z-306133443-RC2K3OAFGLWC-RTRMADP-3-SWEDEN-ELECTION.jpg"
+    },
+    {
+     "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+     "link": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+     "summary": "Armen Georgian gives us his analysis.",
+     "published": "2026-11-29T20:27+00:00",
+     "image": "https://s.france24.com/media/display/e494c464-ec32-11f1-a29f-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T200515Z-880129382-RC2VXOAODDRH-RTRMADP-3-SPAIN-ELECTION.jpg"
+    },
+    {
+     "title": "Spain vote count under way in election that could see right unseat Sanchez",
+     "link": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+     "summary": "Sarah Morris is live from Madrid.",
+     "published": "2026-11-29T20:23+00:00",
+     "image": "https://s.france24.com/media/display/193cfe30-ec32-11f1-8df8-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T194942Z-1847615930-RC2VXOAYAGNT-RTRMADP-3-SPAIN-ELECTION.jpg"
+    },
+    {
+     "title": "Estonia - Closing the Russian Border: Fair or Folly?",
+     "link": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+     "summary": "Reports of chaotic scenes at the Russian border with Estonia, as queues of people line up to leave before the Tallinn closes the border in 72 hours. Estonia triggered the move after suspected Russian sabatage acts…",
+     "published": "2026-11-29T20:20+00:00",
+     "image": "https://s.france24.com/media/display/fc3b2344-ec30-11f1-bbc1-77d069279b82/w:1024/p:16x9/4700575-Estonia-Russia-Border-Closure-0-1080i50ESSENCE-ccd7-FF.png"
+    },
+    {
+     "title": "Spain holds breath as polls close in vote on Sanchez era",
+     "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+     "summary": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations…",
+     "published": "2026-11-29T20:01+00:00",
+     "image": "https://s.france24.com/media/display/ae2f4b78-ec33-11f1-b04c-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T191022Z-1421295196-RC2VXOAZG3HN-RTRMADP-3-SPAIN-ELECTION.jpg"
     }
    ]
   },
@@ -679,60 +669,60 @@
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
     {
-     "title": "EN DIRECT, élections en Espagne : une participation record à 18 heures, à 67,71 %",
-     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-une-participation-record-a-18-heures-a-67-71_6816331_3210.html",
-     "summary": "Ce taux s’inscrit à près de 15 points de plus à la même heure que lors du précédent scrutin, en 2023, et plus de 4 points au-dessus du précédent record, établi en 1996.",
-     "published": "2026-11-29T17:19+00:00",
-     "image": "https://img.lemde.fr/2026/11/29/470/0/5635/2817/644/322/60/0/9f055b2_ftp-1-pywoqvfz1cic-2026-11-29t134315z-539554458-rc2pxoao8tgz-rtrmadp-3-spain-election.JPG"
+     "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+     "summary": "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023. Il n’était…",
+     "published": "2026-11-29T21:23+00:00",
+     "image": "https://img.lemde.fr/2026/11/29/291/0/3490/1745/644/322/60/0/6e7421b_ftp-1-lvzqnll3kvv5-afp-d8y84b8.jpg"
     },
     {
-     "title": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
-     "summary": "Alors que débute devant la Cour pénale internationale, lundi 30 novembre, le procès historique de l’ancien président Rodrigo Duterte, les familles des victimes de son impitoyable lutte contre la drogue, vulnérables et…",
-     "published": "2026-11-29T17:00+00:00",
-     "image": "https://img.lemde.fr/2026/11/26/688/0/8256/4128/644/322/60/0/aa5af50_ftp-1-zvg8gp395sb0-afp-d8n89a9.jpg"
+     "title": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+     "summary": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste obtiendrait quant à lui 116…",
+     "published": "2026-11-29T20:56+00:00",
+     "image": "https://img.lemde.fr/2026/11/29/1268/0/7592/3796/644/322/60/0/83a00f6_ftp-1-7vo3u23nwfd7-afp-d8zc7ax.jpg"
     },
     {
-     "title": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-d-un-site-archeologique_6816369_3210.html",
-     "summary": "Les personnes arrêtées participaient à une course dans le désert chilien et ont pénétré illégalement sur la colline sacrée du Géant de Tarapaca, lundi 23 novembre, selon la police.",
-     "published": "2026-11-29T16:58+00:00",
-     "image": "https://img.lemde.fr/2026/11/29/312/0/3743/1871/644/322/60/0/a8d3a88_upload-1-rc6fu6prmgqx-afp-20230724-aa-24072023-1283567-v1-highres-giantofatacamageoglyphinchile.jpg"
+     "title": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
+     "summary": "Les propos de Mansour Abbas, qui dirige le parti islamiste modéré RAAM pourraient lever un obstacle à la participation de son parti à une coalition gouvernementale menée par le centriste Gadi Eisenkot, rival du premier…",
+     "published": "2026-11-29T20:33+00:00",
+     "image": "https://img.lemde.fr/2026/11/16/474/0/5694/2847/644/322/60/0/8a0616a_ftp-1-xuhammmrnori-2026-11-16t143408z-831067712-rc21poano0i3-rtrmadp-3-israel-politics.JPG"
     },
     {
-     "title": "L’Autorité palestinienne se dit prête à avancer les prochaines élections au premier semestre de 2027 si les « obstacles à leur organisation » sont levés",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/l-autorite-palestinienne-se-dit-prete-a-avancer-les-prochaines-elections-au-premier-semestre-de-2027-si-les-obstacles-a-leur-organisation-sont-leves_6816367_3210.html",
-     "summary": "Huit pays, dont la France, ont plaidé samedi pour avancer la tenue des scrutins, repoussée à septembre prochain par le président, Mahmoud Abbas, jugeant « le renouvellement démocratique palestinien indissociable de la…",
-     "published": "2026-11-29T16:34+00:00",
-     "image": "https://img.lemde.fr/2026/11/02/458/0/5500/2750/644/322/60/0/a42f5c2_ftp-1-awti2zok25nf-2026-11-02t134113z-786731318-rc2pfoaztx4r-rtrmadp-3-israel-palestinians-abbas.JPG"
+     "title": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
+     "summary": "La coalition a annoncé avoir intercepté trois missiles de croisière et un drone du mouvement pro-iranien visant l’ouest du royaume, ciblé régulièrement depuis la reprise du conflit au Yémen cet été.",
+     "published": "2026-11-29T20:24+00:00",
+     "image": "https://img.lemde.fr/2026/11/29/60/0/1920/960/644/322/60/0/a0217af_ftp-1-sujqhjgqsxoy-2026-11-29t004737z-306157597-rc2bxoarj2ui-rtrmadp-3-iran-crisis-saudi-yemen-houthis.JPG"
     },
     {
-     "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
-     "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
-     "summary": "L’état-major de l’armée ukrainienne a rapporté avoir frappé trois camions-citernes transportant du carburant vers le front, dans l’oblast de Briansk, ainsi que des entrepôts de matériel dans les oblasts de Donetsk et…",
-     "published": "2026-11-29T16:05+00:00",
-     "image": "https://img.lemde.fr/2026/11/28/191/0/2300/1150/644/322/60/0/4f82d71_ftp-1-etzyc2bz8xzz-2026-11-28t135131z-1379606820-rc21xoaldpb7-rtrmadp-3-ukraine-crisis-holodomor.JPG"
+     "title": "Au large de la Mauritanie, plus de 3 000 migrants secourus au cours des dix derniers jours",
+     "link": "https://www.lemonde.fr/afrique/article/2026/11/29/au-large-de-la-mauritanie-plus-de-3-000-migrants-secourus-au-cours-des-dix-derniers-jours_6816385_3212.html",
+     "summary": "Des milliers de personnes sont mortes ou ont disparu en tentant de rejoindre l’Europe par la mer ces dernières années. Mais le phénomène s’est amplifié ces derniers mois, avec un nombre de départs en forte augmentation…",
+     "published": "2026-11-29T20:11+00:00",
+     "image": "https://img.lemde.fr/2026/07/21/278/0/6480/3240/644/322/60/0/bbaf575_upload-1-wbnnplm6s6bu-000-36g837n.jpg"
     },
     {
-     "title": "En Turquie, des milliers de personnes manifestent à Istanbul pour dénoncer la pauvreté et la corruption",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/en-turquie-des-milliers-de-personnes-manifestent-a-istanbul-pour-denoncer-la-pauvrete-et-la-corruption_6816362_3210.html",
-     "summary": "Le gouvernement et le parti islamo-conservateur au pouvoir (AKP) sont fragilisés par un vaste scandale boursier qui a relancé le débat sur l’impunité des élites. Le pouvoir se voit aussi reprocher une inflation autour…",
-     "published": "2026-11-29T16:02+00:00",
-     "image": "https://img.lemde.fr/2026/11/22/408/0/4454/2227/644/322/60/0/16c2c06_ftp-1-tbgt3ovpuaem-afp-d8aw9cq.jpg"
+     "title": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+     "summary": "« Soyons clairs : nous ne disposons d’aucune preuve, ni en interne ni provenant du Pentagone, indiquant que Starlink ait été utilisé par des forces iraniennes », a réagi l’entreprise sur X.",
+     "published": "2026-11-29T19:08+00:00",
+     "image": "https://img.lemde.fr/2026/10/27/292/0/3500/1750/644/322/60/0/abb5f75_ftp-1-4v6ir02kuzqy-2026-10-27t100017z-1086144442-rc2srlaw086n-rtrmadp-3-israel-cyber-discovertech-starlink.JPG"
     },
     {
-     "title": "Royaume-Uni : la future reine, en rémission de cancer, expose ses fragilités comme rarement chez les « Royals »",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/royaume-uni-la-future-reine-en-remission-de-cancer-expose-ses-fragilites-comme-rarement-chez-les-royals_6816360_3210.html",
-     "summary": "Katherine, princesse de Galles, se livre sur son combat contre la maladie dans un documentaire, diffusé sur la BBC à partir de dimanche 29 novembre. Un rare exercice de franchise, pour une future reine très populaire…",
-     "published": "2026-11-29T16:00+00:00",
-     "image": "https://img.lemde.fr/2026/11/26/2245/0/5371/2685/644/322/60/0/7f5cadc_ftp-1-r63unwrvnnw4-2026-11-26t154622z-527997136-rc2rvoae9bcd-rtrmadp-3-britain-royals-kate.JPG"
+     "title": "Elections législatives en Espagne : le projet du parti Vox, entre « remigration », priorité nationale et déréglementation",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
+     "summary": "Déjà membre de quatre gouvernements régionaux aux côtés des conservateurs du Parti populaire, la formation d’extrême droite menée par Santiago Abascal espère sceller une alliance similaire à l’échelle nationale, à la…",
+     "published": "2026-11-29T19:00+00:00",
+     "image": "https://img.lemde.fr/2026/11/27/369/0/4590/2295/644/322/60/0/017814b_ftp-1-irvdm18oliph-afp-d8vb76p.jpg"
     },
     {
-     "title": "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
-     "link": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html",
-     "summary": "Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite.",
-     "published": "2026-11-29T15:30+00:00",
-     "image": "https://img.lemde.fr/2026/09/22/962/0/5760/2880/644/322/60/0/66e4d79_upload-1-8sxxdof2x7kv-lgeai-funerailles-colon-41.jpg"
+     "title": "En Israël, une enquête sur l’utilisation par l’armée de Palestiniens comme boucliers humains suscite des réactions hostiles",
+     "link": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-une-enquete-sur-l-utilisation-de-palestiniens-comme-boucliers-humains-suscite-des-reactions-hostiles_6816377_3210.html",
+     "summary": "Diffusé sur la télévision publique israélienne malgré les tentatives de censure, un documentaire révèle l’ampleur du « protocole moustique » au sein de l’armée. Des Palestiniens soumis à cette pratique consistant à être…",
+     "published": "2026-11-29T18:30+00:00",
+     "image": "https://img.lemde.fr/2026/11/19/504/0/6080/3040/644/322/60/0/5d7b189_ftp-1-v6nf3jgct7bc-2026-11-19t165840z-1981816600-rc21roala5yw-rtrmadp-3-israel-palestinians-gaza.JPG"
     }
    ]
   },
@@ -743,6 +733,27 @@
    "region": "europa",
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
+    {
+     "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+     "link": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+     "summary": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama.",
+     "published": "2026-11-29T21:18+00:00",
+     "image": ""
+    },
+    {
+     "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
+     "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
+     "summary": "Two people were killed and eight others injured in overnight Russian attacks on Ukraine’s Zaporizhzhia and Odesa regions. Among the injured was a 14-year-old girl rescued from the rubble in Zaporizhzhia, whose mother…",
+     "published": "2026-11-29T20:19+00:00",
+     "image": ""
+    },
+    {
+     "title": "Duterte on ICC trial over Philippines drug war killings",
+     "link": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+     "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against…",
+     "published": "2026-11-29T19:40+00:00",
+     "image": ""
+    },
     {
      "title": "Latest news bulletin | November 29th, 2026 – Evening",
      "link": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
@@ -777,27 +788,6 @@
      "summary": "The world's youngest country, plagued by corruption and instability, has extended the voter registration period for a third week, in the wake of the nation's first-ever election.",
      "published": "2026-11-29T10:44+00:00",
      "image": ""
-    },
-    {
-     "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-     "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-     "summary": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
-     "published": "2026-11-29T08:10+00:00",
-     "image": ""
-    },
-    {
-     "title": "Latest news bulletin | November 29th, 2026 – Morning",
-     "link": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-morning",
-     "summary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "published": "2026-11-29T06:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-     "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-     "summary": "Overflowing rivers have forced hundreds of people from their homes, damaged roads and disrupted preparations for Ecuador’s local elections, with forecasters warning of further heavy rainfall.",
-     "published": "2026-11-28T21:42+00:00",
-     "image": ""
     }
    ]
   },
@@ -809,60 +799,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
-     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
-     "summary": "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado. Cinco comunidades autónomas superan el 70% de participación",
-     "published": "2026-11-29T17:46+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/H63AVCX3XZELVHGKBRG356GKGM.jpg?auth=03a7fdfcc8713acd3e3e7595adfaf422b733b1aa89915d578e0dedcd2b0dba55"
-    },
-    {
-     "title": "Italia - España en directo, la final de la Copa Davis en vivo | Alcaraz se mide en el segundo partido ante Cobolli",
-     "link": "https://elpais.com/deportes/tenis/2026-11-29/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo.html",
-     "summary": "Musetti remonta a Jódar y le da el primer punto a Italia (6-7(4), 6-2 y 6-1)",
-     "published": "2026-11-29T17:45+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/J5YSNRNN6ZOK3H7QOLZVLWOSWQ.jpg?auth=4c86f96ef5c59499ec727add5af136eba2234da4441542e93d7363f48ac0f510"
-    },
-    {
-     "title": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+     "title": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
      "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-     "summary": "A las 14.00, ya había marcado el máximo en democracia | Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria” | Colau: “Las mujeres hoy no van a estar calladas” | Abascal pide a…",
-     "published": "2026-11-29T17:40+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/J3PAOZN3PZCX5JLSWCJTKZCHFY.jpg?auth=9abd6e5c9fd2a19377215e2e74c855e37bd6c02d0a45e145e2c59e158ae102f2"
+     "summary": "Pedro Sánchez: “Cuando enciendan la motosierra, nos tendrán enfrente” | Abascal: “Misión cumplida, se va Sánchez porque lo hemos echado” | Rufián: “Es una buena noche para ERC, pero una mala noche para la democracia” |…",
+     "published": "2026-11-29T23:48+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/7G3OCU5IUJEHVF62QA55CDS4VU.jpg?auth=c20806f96eafcf124b767f4d65aeaae13b27b27ccbac3691c630381bd1ab1003"
     },
     {
-     "title": "Los “grandes problemas” de Ferrari",
-     "link": "https://elpais.com/deportes/formula-1/2026-11-28/los-grandes-problemas-de-ferrari.html",
-     "summary": "La tensión entre Hamilton y Leclerc roza cotas inauditas dentro de un equipo que posee una habilidad innegable para hacerse trampas al solitario",
-     "published": "2026-11-29T17:30+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/FYIV3YCRERLQRH5TKPCWVLBUFM.jpg?auth=2d4c2b9281272da535b0fb57c52390de0beafa602ec1aa75c8a2dfe21425ff58"
+     "title": "ERC se dispara hasta los 11 diputados y Rufián pide una colaboración “más fuerte” con otras izquierdas",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/rufian-se-dispara-hasta-los-11-diputados-y-pide-una-colaboracion-mas-fuerte-de-erc-con-otras-izquierdas.html",
+     "summary": "La puesta en escena de la noche electoral muestra el distanciamiento entre el candidato y Junqueras",
+     "published": "2026-11-29T23:43+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/WF3OKETKQFDUROVQU46AXEFTAY.jpg?auth=90cf20e72809ebeaac1c02436df3c50bbd49369953e4013d47d63ab2f2602cf0"
     },
     {
-     "title": "Deportivo - Barcelona en directo | El Barcelona golea al Deportivo y aleja al Madrid a seis puntos",
-     "link": "https://elpais.com/deportes/futbol/2026-11-29/deportivo-barcelona-en-directo-el-partido-de-la-liga-en-vivo.html",
-     "summary": "Un triplete de Raphinha y los goles de Lamine y Olmo dieron los tres puntos a los azulgrana | Aubameyang marcó para el conjunto gallego",
-     "published": "2026-11-29T17:13+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/47QFUBNHF5OQ7KIUBCDUFJNPTE.jpg?auth=18b71125b72c684914a07e194d83c30c7ca360ec262be8a789a1252aa9a1e543"
+     "title": "El ‘efecto Albiol’ da al PP diputados en toda Cataluña, pero no merma el auge de Vox",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-efecto-albiol-da-al-pp-diputados-en-toda-cataluna-pero-no-merma-el-auge-de-vox.html",
+     "summary": "Los populares obtienen su tercer mejor resultado histórico con nueve diputados, son segunda fuerza en la ciudad de Barcelona y ganan en una docena de municipios",
+     "published": "2026-11-29T23:37+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/K7EG6SRDZNC7RGGJBFKU7NWCAE.jpeg?auth=72e132f40f9058eb751f53e4a6bfb05ab3cf93adaba8c3b7db01422219317f1c"
     },
     {
-     "title": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel",
-     "link": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
-     "summary": "El líder opositor se encamina a formar un Ejecutivo en minoría con apoyo externo de partidos árabes y ultraortodoxos",
-     "published": "2026-11-29T17:10+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/JYSMO73J5REC3J5GDSBLW5MI54.JPG?auth=75e2868860fd96a000f70474b6030c248cc31b471156506e31a30bf27825db2d"
+     "title": "Sánchez no aclara su futuro pero marca el rumbo al PSOE: “No vamos a dejar pasar ni una”",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/sanchez-no-aclara-su-futuro-pero-marca-el-rumbo-al-psoe-no-vamos-a-dejar-pasar-ni-una.html",
+     "summary": "El partido se queda al borde del 29% de los votos y pierde cinco escaños tras retroceder en Cataluña o Andalucía",
+     "published": "2026-11-29T23:35+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/ETMP42GK6VLGRNZOXQ7Y7EFZHU.jpg?auth=cea074f60999871bac2ebc1acf308069324c0664397ef34bc4eff6199b9dadbb"
     },
     {
-     "title": "El misterio de La Moraleja sigue sin resolverse: en busca de los votos de izquierdas en el barrio más rico de España",
-     "link": "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html",
-     "summary": "Las largas colas, la pugna entre el PP y Vox y los gestos de complicidad de una minoría de votantes del PSOE marcan la jornada electoral en el Liceo Europeo",
-     "published": "2026-11-29T16:58+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/QMLE5EUJT5CE7CSIGTDGEDJSRM.jpg?auth=86b0f81074dbb974e596af00f04b22d06dffcccfb5438aced44e077e5f290c2d"
+     "title": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
+     "summary": "El líder del PP cultivó un perfil de diálogo cuando gobernó Galicia y ha mostrado su tono más duro en la oposición",
+     "published": "2026-11-29T23:31+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/JPXC6ILXWZBDVPFFHLCVW6OILI.jpg?auth=44779c059a440946ecfc3a5c6ec1a688619c718fee35365ae82918efdea3afcf"
     },
     {
-     "title": "Las memorias mexicanas de Salman Rushdie: “Quizás Latinoamérica sea ahora el corazón de la lengua española”",
-     "link": "https://elpais.com/mexico/2026-11-29/las-memorias-mexicanas-de-salman-rushdie-quizas-latinoamerica-sea-ahora-el-corazon-de-la-lengua-espanola.html",
-     "summary": "El autor de ‘Los versos satánicos’ regresa por tercera ocasión a la Feria del Libro de Guadalajara y repasa sus anteriores viajes, su relación con Fuentes, cómo conoció a García Márquez y la efervescencia de México",
-     "published": "2026-11-29T16:43+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/JEUTN3MHJBDOJNM4AHZBC5JZEQ.jpg?auth=aff10e7ba92deefbda9149cee4ef149c6fc4fd0aa594d5f548a7e924c72488e7"
+     "title": "Perfil | Pedro Sánchez, el penúltimo baile del jugador eterno",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
+     "summary": "Sánchez lleva 12 años jugando siempre a todo o nada, desde que decidió presentarse a unas primarias en las que nadie daba un duro por él. Esta era su última aventura. O no.",
+     "published": "2026-11-29T23:26+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/3TJN3NR5TFCUXAZQIC2PUJXFAA.JPG?auth=bdce5d5119997e319480299d0615ebcced387dcd02873cd7f65e4b34aedd72d5"
+    },
+    {
+     "title": "El algoritmo deprimido del 29-N",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-algoritmo-deprimido-del-29n.html",
+     "summary": "El pesimismo se ha adueñado del corazón de X, la que se suponía la red social más ‘facha’ del planeta Tierra",
+     "published": "2026-11-29T23:25+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/E3THFW5QVJKRLCPJAKPTMLYIWE.jpg?auth=7eedf43622bf36aa24eafeddfbfcfa7e3a3b411d687ec1e82bd1b61fc6a91171"
+    },
+    {
+     "title": "Salvador Illa: “Es más necesario que nunca un Govern que defiende las políticas progresistas y el autogobierno”",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/salvador-illa-es-mas-necesario-que-nunca-un-govern-que-defiende-las-politicas-progresistas-y-el-autogobierno.html",
+     "summary": "Los socialistas ganan en Cataluña mejorando en números absolutos los resultados de 2023, pero bajan el procentaje y pasan de 19 a 15 escaños",
+     "published": "2026-11-29T23:21+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/KPJDINF6SNEUZB2CBOD75XXOKE.jpg?auth=09680364f07754c95f843e55d7c9677a002962e8932b749ff21888c6ebc0f681"
     }
    ]
   },
@@ -874,60 +864,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "Elecciones generales | Nuevo récord de participación a las 18.00 con un 68%, 15 puntos más que en el 2023",
-     "link": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
-     "summary": "El segundo avance de participación de las elecciones generales del 29-N sitúa la afluencia a las urnas en el 68% a las 18:00 horas",
-     "published": "2026-11-29T17:39+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c194bda615.jpeg"
+     "title": "10 escaños y un penalti",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696483/10-escanos-penalti.html",
+     "summary": "Antonio Vega buscó toda su vida un lugar donde respirar. Un rincón propio, lejos del ruido, donde la luz volviera a ser luz y donde cerrar los ojos fuera ver más lejos. El 29-N España ha encontrado el suyo tomando una…",
+     "published": "2026-11-29T23:41+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb7a234ce8.jpeg"
     },
     {
-     "title": "Dani Olmo: “Queríamos la portería a cero, hay que mejorar esto, pero hemos sido superiores”",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261129/11696348/reacciones-vestuario-dani-olmo-raphinha-queriamos-porteria-cero-hay-mejorar-esto-hemos-sido-superiores.html",
-     "summary": "El centrocampista, en su retorno al once titular, fue clave asistiendo a Lamine en el 0-1 y marcando el 1-2",
-     "published": "2026-11-29T17:39+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c62bc64518.r_d.2562-1362-0.jpeg"
+     "title": "El batacazo del Frente Amplio les deja con solo tres diputados catalanes",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696480/batacazo-frente-amplio-elecciones-generales-29n-tres-diputados-catalunya.html",
+     "summary": "Ernest Urtasun llama a “organizarse y movilizarse” para defender los avances sociales conseguidos por el gobierno de coalición",
+     "published": "2026-11-29T23:40+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb6a6a975a.jpeg"
     },
     {
-     "title": "Manuel Neuer dice que tiene previsto retirarse al final de esta temporada",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261129/11696344/manuel-neuer-dice-previsto-retirarse-final-temporada.html",
-     "summary": "“No creo que mi carrera vaya a seguir después del próximo verano. Por eso espero gozar al máximo el tiempo que me queda” declaró en un encuentro con un club de seguidores del Bayern Múnich",
-     "published": "2026-11-29T17:34+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c6199ad1ac.jpeg"
+     "title": "España gira a la derecha",
+     "link": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
+     "summary": "El mensaje de Feijóo de que gobernará para todos es un buen inicio",
+     "published": "2026-11-29T23:38+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     },
     {
-     "title": "Jódar se atasca en el arranque ante Musetti: Italia manda 1-0 en la final",
-     "link": "https://www.lavanguardia.com/deportes/tenis/20261129/11696302/jodar-atasca-arranque-musetti-italia-manda-1-0-final.html",
-     "summary": "El madrileño es víctima de sus dolores en el tobillo y del acierto del italiano, fino en el juego (6-7(4), 6-2 y 6-1)",
-     "published": "2026-11-29T17:29+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c60dd3d0d7.jpeg"
+     "title": "Vox es determinante en la gobernabilidad de España y marca a Feijóo",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696454/vox-logra-determinante-gobernabilidad-espana-marcar-feijoo.html",
+     "summary": "Abascal señala el mandato “inequívoco” de la ciudanía por el cambio y subraya que es gracias al crecimiento de Vox",
+     "published": "2026-11-29T23:34+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0cae758e798.r_d.1888-1087-0.jpeg"
     },
     {
-     "title": "Fracasan las negociaciones para un gobierno de unidad en Israel",
-     "link": "https://www.lavanguardia.com/internacional/20261129/11696315/fracasan-negociaciones-eisenkot-netanyahu-gobierno-unidad-israel.html",
-     "summary": "El líder de Yashar busca cerrar una coalición con ultraortodoxos y árabes mientras el partido Raam acepta declarar terrorista a Hamas",
-     "published": "2026-11-29T17:24+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c4f5eb648b.r_d.1448-742-1554.jpeg"
+     "title": "La soledad de Rufián y la tempestad que viene con la ultraderecha",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696473/rufian-comparece-solitario-elecciones-generales-tension-esquerra.html",
+     "summary": "El candidato de Esquerra comparece en solitario sin citar a la dirección del partido y augura cosas “muy bestias” con la victoria del PP y el previsible pacto con Vox",
+     "published": "2026-11-29T23:33+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0cb3d9985e1.r_d.3120-2080-719.jpeg"
     },
     {
-     "title": "El Barça apabulla al Dépor y aprovecha el tropiezo del Madrid",
-     "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261129/11696337/resumen-deportivo-barcelona-laliga-raphinha.html",
-     "summary": "Un hat-trick de Raphinha guia a los de Flick en Riazor a una nueva goleada",
-     "published": "2026-11-29T17:22+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/29/6b0c5dcc90eee.jpeg"
+     "title": "Sánchez transmite ánimo al PSOE: “Este final será un nuevo principio”",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696475/sanchez-transmite-animo-psoe-derrota-electoral-final-sera-nuevo-principio.html",
+     "summary": "La caída del presidente del Gobierno en las urnas abre la incógnita sobre su relevo en el liderazgo del partido",
+     "published": "2026-11-29T23:31+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb1a1262a8.jpeg"
     },
     {
-     "title": "La participación escala hasta el 68,15% a las 18h, 15 puntos más que en las elecciones del 2023",
-     "link": "https://www.lavanguardia.com/politica/20261129/11696327/participacion-escala-68-18h.html",
-     "summary": "Sigue aquí en directo la última hora de la jornada electoral del 29-N",
-     "published": "2026-11-29T17:06+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c42e03bb30.r_d.1942-1519-1173.jpeg"
+     "title": "El PSOE descarrila",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696469/psoe-descarrila.html",
+     "summary": "Los españoles han obedecido, quien sabe si por última vez, a Pedro Sánchez. Pidió el presidente una movilización extrema del electorado y la hubo . La Moncloa y sus altavoces engrasaron la narrativa de que si España…",
+     "published": "2026-11-29T23:17+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb1a1262a8.jpeg"
     },
     {
-     "title": "Muere un motorista de 34 años en una colisión con un coche en La Latina",
-     "link": "https://www.lavanguardia.com/local/madrid/20261129/11696323/muere-motorista-34-anos-colision-coche-latina-madrid.html",
-     "summary": "En el accidente también resultó herida una mujer de 35 años que viajaba como acompañante del motorista",
-     "published": "2026-11-29T16:39+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c5a3bf276e.r_d.443-335-5067.jpeg"
+     "title": "El trap electoral de ‘Adalargacara’",
+     "link": "https://www.lavanguardia.com/politica/20261130/11696470/trap-electoral-adalargacara.html",
+     "summary": "La cola da la vuelta a la manzana. Y en este barrio de Madrid –el de Justicia, entre Malasaña y Chamberí– las manzanas son enormes. Las puertas están a punto de abrir en la mítica sala But para el concierto de Sara Azul…",
+     "published": "2026-11-29T23:17+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/30/6b0cb08a7920c.jpeg"
     }
    ]
   },
@@ -939,60 +929,60 @@
    "url": "https://www.eldiario.es/rss/",
    "items": [
     {
-     "title": "MAPA | Consulta los datos de participación en las elecciones de 2026 a las 18.00, municipio a municipio",
-     "link": "https://www.eldiario.es/politica/mapa-consulta-datos-participacion-elecciones-2026-18-00-municipio-municipio_1_13700587.html",
-     "summary": "La participación en el segundo avance de este 29N es de 68%, casi 15 puntos más que en 2023 window.ParticipacionGeneralesConfig = { avance: \"savance\", escalas: { provincias: { difMin: -15, difMax: 15 }, municipios: {…",
-     "published": "2026-11-29T17:16+00:00",
-     "image": "https://static.eldiario.es/clip/200e4a97-458e-4062-b18a-b9f1b899c510_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
+     "link": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
+     "summary": "Alberto Núñez Feijóo será el octavo presidente desde la vuelta de la democracia gracias al crecimiento de Vox, no al de su partido. En el discurso de la victoria, dice a sus seguidores que es hora de cerrar heridas y no…",
+     "published": "2026-11-29T23:45+00:00",
+     "image": "https://static.eldiario.es/clip/e05c3ee1-fa39-4168-91a8-a58a1451d073_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "La participación en las elecciones se dispara hasta un récord histórico del 68% a las 18 horas, 15 puntos más que en 2023",
-     "link": "https://www.eldiario.es/politica/participacion-elecciones-dispara-record-historico-68-18-00-horas-15-puntos-2023_1_13702947.html",
-     "summary": "A las 18.00 horas, se disparaba más de 16 puntos en Madrid, Catalunya, Euskadi, Navarra o Aragón. Destaca el caso de Ceuta o Melilla, donde la participación crece más de 20 puntos en comparación con las elecciones de…",
-     "published": "2026-11-29T17:05+00:00",
-     "image": "https://static.eldiario.es/clip/ff2358c8-b97e-44ff-80a8-b4429181d091_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
+     "link": "https://www.eldiario.es/politica/fracasos-29n-democracia-21-iustitia-europa-pasando-irene-montero-alvise-perez_1_13698119.html",
+     "summary": "Desde los nuevos proyectos como Democracia 21 y Iustitia Europea, hasta los repetidores de Pacma y Frente Obrero, pasando por personalidades como Irene Montero, Alvise Pérez y Alberto Rodríguez: estos son los partidos y…",
+     "published": "2026-11-29T23:44+00:00",
+     "image": "https://static.eldiario.es/clip/aa65118b-eb9f-47b1-8c90-8183b8fad259_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Tapan unos carteles escolares sobre diputadas de la República de un colegio de Castellón tras las quejas de PP y Vox",
-     "link": "https://www.eldiario.es/comunitat-valenciana/politica/tapan-carteles-escolares-diputadas-republica-colegio-castellon-quejas-pp-vox_1_13703025.html",
-     "summary": "Una de las mesas electorales del l'IES la Plana decide cubrir los trabajos tras las quejas de los apoderados de PP y Vox y el revuelo generado La participación en la Comunitat Valenciana es del 50,9 % a las 14 horas…",
-     "published": "2026-11-29T15:36+00:00",
-     "image": "https://static.eldiario.es/clip/432b0ed0-7e80-47d2-98e6-9bae693e61e2_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "El PP revalida su mayoría absoluta en el Senado sin llegar a los tres quintos para controlar el Constitucional",
+     "link": "https://www.eldiario.es/politica/pp-revalida-mayoria-absoluta-senado-llegar-tres-quintos-controlar-constitucional_1_13703299.html",
+     "summary": "Los socialistas pierden 21 escaños a pesar de su candidatura unitaria con el Frente Amplio y otras candidaturas de la izquierda Los resultados del Senado en las elecciones de 2026: quién tiene la mayoría en la Cámara…",
+     "published": "2026-11-29T23:39+00:00",
+     "image": "https://static.eldiario.es/clip/d60b5e6c-ea73-4995-baf6-a339b00c1161_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
-     "link": "https://www.eldiario.es/cultura/muere-85-anos-mike-love-cofundador-the-beach-boys_1_13703031.html",
-     "summary": "La banda, que influyó en varias generaciones desde su creación en los años 60, vendió más de 100 millones de discos en todo el mundo Muere Brian Wilson de The Beach Boys a los 82 años El músico Mike Love, miembro…",
-     "published": "2026-11-29T15:33+00:00",
-     "image": "https://static.eldiario.es/clip/b85e41ad-25c2-4377-95dc-8cef57a4af0a_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Semana Santa 2027: cuándo es, fechas y cómo caen los festivos en cada comunidad",
+     "link": "https://www.eldiario.es/viajes/semana-santa-2027-fechas-caen-festivos-comunidad_1_13704127.html",
+     "summary": "El Viernes Santo será festivo en todo el país, mientras que el Jueves Santo y el Lunes de Pascua dependerán del calendario de cada territorio Cuándo es el puente de diciembre en 2026 y qué días es festivo Tras conocerse…",
+     "published": "2026-11-29T23:30+00:00",
+     "image": "https://static.eldiario.es/clip/2e56ade9-8a1c-4b25-a542-326d5a61dd4b_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Tania Sánchez, denunciada ante la JEC por llevar una sudadera en apoyo al profesorado en un colegio electoral",
-     "link": "https://www.eldiario.es/politica/tania-sanchez-denunciada-jec-vestir-sudadera-apoyo-profesorado-huelga_1_13702993.html",
-     "summary": "La exdirigente de Podemos ha ejercido como apoderada del Frente Amplio en un colegio público este domingo Impiden votar a una joven por llevar una camiseta con un lema antifascista en el centro de València Tania…",
-     "published": "2026-11-29T15:22+00:00",
-     "image": "https://static.eldiario.es/clip/a9995145-f0a7-442d-9aae-2c4b1813a739_16-9-discover-aspect-ratio_default_0_x279y87.jpg"
+     "title": "Cuándo es el puente de diciembre en 2026 y qué días es festivo",
+     "link": "https://www.eldiario.es/viajes/puente-constitucion-2026-dias-festivo_1_13704189.html",
+     "summary": "El Día de la Constitución cae en domingo y la Inmaculada Concepción en martes, por lo que algunas comunidades autónomas tienen un puente de cuatro jornadas Dónde es festivo el 3 de diciembre y en qué comunidad se podrá…",
+     "published": "2026-11-29T23:30+00:00",
+     "image": "https://static.eldiario.es/clip/11345007-5275-4a82-9b78-11bf69a37297_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Del voto por la vivienda a la defensa de los valores cristianos: así se vota en un barrio pobre y otro rico de Madrid",
-     "link": "https://www.eldiario.es/madrid/voto-vivienda-defensa-valores-cristianos-vota-barrio-pobre-rico-madrid_1_13703002.html",
-     "summary": "Entrevías y el Barrio de Salamanca representan las dos caras de una jornada electoral marcada por una alta afluencia Mapa - Consulta los datos de participación en las elecciones de 2026 a las 14.00, por municipios y…",
-     "published": "2026-11-29T15:17+00:00",
-     "image": "https://static.eldiario.es/clip/898da546-6223-4d67-af43-9d984a994fdd_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "El BNG iguala su mejor resultado histórico en el Congreso y obtiene tres escaños",
+     "link": "https://www.eldiario.es/galicia/bng-iguala-mejor-resultado-historico-congreso-obtiene-tres-escanos_1_13703840.html",
+     "summary": "El nacionalismo gallego obtiene diputados por A Coruña y Pontevedra y queda lejos de alcanzarlos en el interior de la comunidad Hemeroteca - Néstor Rego, candidato del BNG: “No damos ninguna batalla por perdida…",
+     "published": "2026-11-29T23:01+00:00",
+     "image": "https://static.eldiario.es/clip/e9e59e44-e0d5-4203-a933-2cf2426a3d1f_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Votantes noveles en unas elecciones clave: \"Para mí es obligatorio, mucha gente ha luchado para que tengamos este derecho\"",
-     "link": "https://www.eldiario.es/sociedad/votantes-noveles-elecciones-clave-obligatorio-gente-luchado-tengamos-derecho_1_13702109.html",
-     "summary": "Más de 1,5 millones de jóvenes debutan en el censo en estas elecciones generales; las encuestas avanzan que el colectivo de entre 18 y 24 años, el que menos vota históricamente, se movilizará en masa este domingo Los 10…",
-     "published": "2026-11-29T14:59+00:00",
-     "image": "https://static.eldiario.es/clip/04124ad9-7fe6-4083-a1ca-0e678462a6a4_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "EH Bildu hace de frente amplio, pulveriza récords y supera los 500.000 votos: \"Frente a su invierno, la primavera vasca\"",
+     "link": "https://www.eldiario.es/euskadi/eh-bildu-frente-amplio-pulveriza-records-supera-500-000-votos-frente-invierno-primavera-vasca_1_13703422.html",
+     "summary": "La coalición abertzale duplica al PNV en lo que considera una \"primera vuelta\" antes de las elecciones forales y municipales de 2027 Elecciones 2026 en Euskadi: el mapa de los resultados de las generales, municipio a…",
+     "published": "2026-11-29T22:59+00:00",
+     "image": "https://static.eldiario.es/clip/f03e14f1-3b15-4040-8b92-6121a71ae15f_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Vivir en una caravana y quedarse sin derecho a voto: \"Yo no existo, no estoy en ningún sitio\"",
-     "link": "https://www.eldiario.es/illes-balears/sociedad/vivir-caravana-quedarse-derecho-voto-no-existo-no-sitio_1_13694965.html",
-     "summary": "Varios caravanistas denuncian que el Ayuntamiento de Palma pone obstáculos para reconocer su situación residencial mientras otros recurren a domicilios de conocidos o siguen inscritos en direcciones en las que ya no…",
-     "published": "2026-11-29T14:14+00:00",
-     "image": "https://static.eldiario.es/clip/f7ff0e7c-f0b9-4790-9ba8-9da86bdb931f_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Abascal crece hasta los 52 escaños y será clave para gobernar junto al PP",
+     "link": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
+     "summary": "“Misión cumplida. Se va porque le hemos echado todos juntos”, dice Abascal mientras sus militantes corean “¡Pedro Sánchez, hijo de puta!” en una eufórica celebración en su sede nacional España cambia de ciclo: Feijóo…",
+     "published": "2026-11-29T22:57+00:00",
+     "image": "https://static.eldiario.es/clip/447ab824-cc46-412f-b33c-d96f7ddea3e7_16-9-discover-aspect-ratio_default_0.jpg"
     }
    ]
   },
@@ -1004,60 +994,60 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
     {
-     "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-     "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-     "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
-     "published": "2026-11-29T17:40+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg"
+     "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+     "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+     "published": "2026-11-29T23:56+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo1-vcjl/29int-spain-election-ledeall-photo1-vcjl-mediumSquareAt3X.jpg"
     },
     {
-     "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-     "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-     "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-     "published": "2026-11-29T16:45+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg"
+     "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+     "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+     "summary": "Santiago Abascal, the leader of Spain’s far-right party, during a news conference in Ceuta, Spain, in August.",
+     "published": "2026-11-29T22:57+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-abascal-VERSION-topart-ctbz/29spain-election-abascal-VERSION-topart-ctbz-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-     "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-     "published": "2026-11-29T15:47+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg"
+     "title": "Turnout reaches levels rarely seen in 50 years.",
+     "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+     "summary": "Prime Minister Pedro Sánchez had hoped high turnout would benefit his campaign. However, with the opposition framing the election as a referendum on his tenure, the turnout appeared to work against him.",
+     "published": "2026-11-29T22:29+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg"
     },
     {
-     "title": "How Demand for Gold Is Fueling Tuberculosis",
-     "link": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
-     "summary": "Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.",
-     "published": "2026-11-29T15:05+00:00",
+     "title": "Here’s the latest.",
+     "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
+     "summary": "",
+     "published": "2026-11-29T22:10+00:00",
      "image": ""
+    },
+    {
+     "title": "Saudi Warplanes and Cardamom Tea",
+     "link": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
+     "summary": "We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.",
+     "published": "2026-11-29T20:51+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/30int-theworld-yemen-01-mzwc-promo/30int-theworld-yemen-01-mzwc-promo-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
+     "published": "2026-11-29T20:30+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg"
     },
     {
      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
      "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
      "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-     "published": "2026-11-29T14:05+00:00",
+     "published": "2026-11-29T19:23+00:00",
      "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-     "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-     "published": "2026-11-29T13:33+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-     "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-     "summary": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
-     "published": "2026-11-29T13:00+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-     "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-     "summary": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-     "published": "2026-11-29T12:02+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg"
+     "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+     "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+     "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+     "published": "2026-11-29T18:41+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -1134,60 +1124,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "Flavia Palmiero contó cómo vive la distancia con su hijo en Lituania: “Es una experiencia dura, se extraña”",
-     "link": "https://www.infobae.com/teleshow/2026/11/29/flavia-palmiero-conto-como-vive-la-distancia-con-su-hijo-en-lituania-es-una-experiencia-dura-se-extrana/",
-     "summary": "La conductora reveló que Gianmarco trabaja como profesor de tenis en Europa y explicó por qué aún no pudo visitarlo desde que se instaló allí",
-     "published": "2026-11-29T17:44+00:00",
-     "image": "https://www.infobae.com/resizer/v2/L5AYRUUN2VHVJHLWDNZMGJFKVU.jpg?auth=a94168fec6640db44e3d0f23a1eb87ccb6328e0a7230e2f3c109c5472692b302&smart=true&width=1920&height=1080"
+     "title": "Un distrito escolar de California demandó a Meta, Snap, TikTok y Google con una ley contra la mafia",
+     "link": "https://www.infobae.com/tecno/2026/11/30/un-distrito-escolar-de-california-demando-a-meta-snap-tiktok-y-google-con-una-ley-contra-la-mafia/",
+     "summary": "El reclamo acusa a las compañías de coordinarse con grupos de anunciantes para enganchar a adolescentes; nada fue probado",
+     "published": "2026-11-30T00:07+00:00",
+     "image": "https://www.infobae.com/resizer/v2/KRZSZ3JLCVCV3LUPBMM4AMZ524.png?auth=6cc4c09aad56b0f63255aa24ad7e0be914ea0e7cee23b92799f5ffce7d99a709&smart=true&width=1408&height=768"
     },
     {
-     "title": "Qué tener en cuenta para planificar un baño funcional, cómodo y personal",
-     "link": "https://www.infobae.com/tendencias/2026/11/29/que-tener-en-cuenta-para-planificar-un-bano-funcional-comodo-y-personal/",
-     "summary": "Especialistas proponen priorizar las necesidades de quienes usan el espacio, desde las rutinas de cuidado hasta el orden de los objetos",
-     "published": "2026-11-29T17:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/ZP4EP2HNVFFPRPNFEVDJS7U3ZI.png?auth=10c05931c733d4406aad501dfd6caa65234c6980e2dc019f5866be6ea54ae3cb&smart=true&width=2752&height=1536"
+     "title": "Cordillera de fuego, del guatemalteco Jayro Bustamante, arrasó en el Festival Ícaro con cinco premios en una sola noche",
+     "link": "https://www.infobae.com/guatemala/2026/11/30/cordillera-de-fuego-del-guatemalteco-jayro-bustamante-arraso-en-el-festival-icaro-con-cinco-premios-en-una-sola-noche/",
+     "summary": "El cineasta vuelve a imponerse en el certamen regional donde ya había cosechado reconocimientos. Su obra acaparó tanto el galardón principal como distinções técnicas en categorías que pocas veces recaen sobre un mismo…",
+     "published": "2026-11-30T00:06+00:00",
+     "image": "https://www.infobae.com/resizer/v2/ELWH2MIRV5CYTHXI754TXOCGGE.jpeg?auth=8eb27d0d5fe8676b09bee41a623a1d757ca5bce1c5ea061c8ffb1398c7f33c0c&smart=true&width=800&height=500"
     },
     {
-     "title": "Jennifer López revela las lecciones que aprendió sobre el amor tras cuatro matrimonios: \"Soy feliz y esto es mi era feliz\"",
-     "link": "https://www.infobae.com/entretenimiento/2026/11/29/jennifer-lopez-revela-las-lecciones-que-aprendio-sobre-el-amor-tras-cuatro-matrimonios-soy-feliz-y-esto-es-mi-era-feliz/",
-     "summary": "La cantante de 57 años compartió su visión sobre las relaciones sentimentales y aseguró que no necesita una pareja para sentirse bien",
-     "published": "2026-11-29T17:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/UXGZEL2OR5AWJPBVRBHXY7GTBQ.jpg?auth=4d85f2239bb9d13421ffda68fab0896bfd5fdd26ee05dd64656fc22c32c498d6&smart=true&width=1920&height=1080"
+     "title": "Así ha contado la prensa internacional los resultados de las elecciones generales en España: “La derecha expulsa a Sánchez del poder”",
+     "link": "https://www.infobae.com/espana/2026/11/29/asi-ha-contado-la-prensa-internacional-los-resultados-de-las-elecciones-generales-en-espana-la-derecha-expulsa-a-sanchez-del-poder/",
+     "summary": "Los medios extranjeros destacan el avance de Vox, el fin de ocho años de Gobierno socialista y las consecuencias para la Unión Europea",
+     "published": "2026-11-30T00:05+00:00",
+     "image": "https://www.infobae.com/resizer/v2/JAGY4EERLBAT5NTM6BVLHYJ7WE.jpg?auth=6185260aae8de342ad603d55baf0b43aba2c00ac019b0732ff8450294354dd6f&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Elecciones generales en España 29-N y cómo avanza la participación, en directo | Las largas colas en los colegios marcan la jornada electoral",
-     "link": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
-     "summary": "Seguimos esta jornada histórica en la que 38 millones de ciudadanos deciden un cambio de rumbo con Feijóo a la cabeza o si Sánchez merece cuatro años más",
-     "published": "2026-11-29T17:42+00:00",
-     "image": "https://www.infobae.com/resizer/v2/UZB6AERXBFA2DEFKG2VIPREP4Y.JPG?auth=89a1f438029c64924cd6d452576ffe6715ea0b8cfaf23b8ce5c83704bb83c3a1&smart=true&width=5500&height=3094"
+     "title": "Partidos de hoy, domingo 29 de noviembre de 2026: programación, canales TV y resultados en vivo",
+     "link": "https://www.infobae.com/peru/deportes/2026/11/29/partidos-de-hoy-domingo-29-de-noviembre-de-2026-programacion-canales-tv-y-resultados-en-vivo/",
+     "summary": "La jornada reúne definiciones en el fútbol peruano, partidos de LaLiga y la Premier League, además de posibles apariciones de jugadores nacionales en clubes del extranjero",
+     "published": "2026-11-30T00:04+00:00",
+     "image": "https://www.infobae.com/resizer/v2/V26DKYZP2JGRROXLVRKQ5LIH6U.png?auth=6972c54570c157e2b9ecd6e27a5d166d31149c8ebfab808d1a6e73c2b279bbea&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Franco Colapinto se vio afectado por una mala parada de Alpine y terminó 13° el GP de Qatar de F1: Antonelli ganó su décima carrera",
-     "link": "https://www.infobae.com/deportes/2026/11/29/franco-colapinto-largara-desde-el-puesto-14-el-gran-premio-de-qatar-de-la-formula-1-todo-lo-que-hay-que-saber/",
-     "summary": "El argentino mostró un gran ritmo en Lusail, pero no logró terminar en los puntos. Pese a esto, culminó delante de su compañero Pierre Gasly (14°). El italiano de Mercedes selló una gran actuación para volver a triunfar",
-     "published": "2026-11-29T17:40+00:00",
-     "image": "https://www.infobae.com/resizer/v2/PE7CE7JKCRHYPBXXZS6GGJUGH4.JPG?auth=52adac4ae669712052e1cb96b39cd22c97e781ed7e0e88562252fce2bd07acbd&smart=true&width=2420&height=1475"
+     "title": "EN VIVO | Medellín vs. Once Caldas: siga aquí el partido clave de los cuadrangulares en la Liga BetPlay",
+     "link": "https://www.infobae.com/colombia/deportes/2026/11/29/en-vivo-medellin-vs-once-caldas-cierran-la-tercera-fecha-de-los-cuadrangulares-semifinales-de-la-liga-betplay/",
+     "summary": "Luego del empate entre Santa Fe y Atlético Nacional en El Campín, estos equipos se enfrentan en el estadio Atanasio Girardot en busca de los tres puntos",
+     "published": "2026-11-30T00:04+00:00",
+     "image": "https://www.infobae.com/resizer/v2/YWNKF5664FBA5PHTUG6BEWQFQY.jpeg?auth=7f1e2a9acb8c15d354929e0b9d5bc0737789799d36b3da157023fa1e8145ccd0&smart=true&width=1280&height=854"
     },
     {
-     "title": "Hombre fue enviado a prisión por presuntamente usar entrenamientos de ciclismo para contactar a menores y pedirles fotografías íntimas",
-     "link": "https://www.infobae.com/colombia/2026/11/29/hombre-fue-enviado-a-prision-por-presuntamente-usar-entrenamientos-de-ciclismo-para-contactar-a-menores-y-pedirles-fotografias-intimas/",
-     "summary": "La Fiscalía sostiene que el implicado habría condicionado la participación de dos víctimas de 11 y 13 años en actividades deportivas",
-     "published": "2026-11-29T17:39+00:00",
-     "image": "https://www.infobae.com/resizer/v2/DWXRFKJOTBDSPCIWIQWKCZRUPE.jpg?auth=e6b443d919f272fa6b372d5f44410ebb199a80664b9276ace8d159d8dd990e3b&smart=true&width=1920&height=1080"
+     "title": "Boca Juniors empata con Gimnasia La Plata por los cuartos de final del Torneo Clausura",
+     "link": "https://www.infobae.com/deportes/2026/11/29/boca-juniors-jugara-con-gimnasia-la-plata-por-los-cuartos-de-final-del-torneo-clausura-hora-tv-y-formaciones/",
+     "summary": "El equipo del Vasco Arruabarrena viene de superar a Independiente Rivadavia y ahora se enfrenta al Lobo platense en la Bombonera. Transmite TNT Sports",
+     "published": "2026-11-30T00:04+00:00",
+     "image": "https://www.infobae.com/resizer/v2/F7Y4HVNQRNHSVE6DFNQ6VVYXDQ.JPG?auth=4e52222056b01b8098dcb81223001770ec461bfe095743bf4f54a0f683b90a1d&smart=true&width=4111&height=2741"
     },
     {
-     "title": "Elecciones generales en España 29-N, en imágenes: de la apertura de los colegios a la fiesta (o el duelo) de los partidos",
-     "link": "https://www.infobae.com/espana/2026/11/29/las-mejores-imagenes-de-las-elecciones-generales-en-espana-29-n-de-la-apertura-de-los-colegios-a-la-fiesta-o-el-duelo-de-los-partidos-en-una-noche-historica/",
-     "summary": "Contamos a través de fotografías la jornada electoral, el día que los españoles deciden si el país necesita un cambio o dan una nueva oportunidad a Pedro Sánchez",
-     "published": "2026-11-29T17:37+00:00",
-     "image": "https://www.infobae.com/resizer/v2/TSROY542EBBOVG54ACJH65H5WM.jpg?auth=4a4c8dc3ccd138fa6067d935ca0c72447dc7f5ac8dfc60054a6c384b1993c185&smart=true&width=6000&height=4000"
+     "title": "¡Alerta en La Habana!: Las ofertas de tabaco barato pueden derivar en robos a turistas",
+     "link": "https://www.infobae.com/cuba/2026/11/30/alerta-en-la-habana-las-ofertas-de-tabaco-barato-pueden-derivar-en-robos-a-turistas/",
+     "summary": "El aviso consular recomienda adquirir tabaco solo en comercios habilitados, evitar exhibir efectivo y desconfiar de ofertas callejeras que pueden facilitar robos y pérdidas patrimoniales para los visitantes extranjeros…",
+     "published": "2026-11-30T00:04+00:00",
+     "image": "https://www.infobae.com/resizer/v2/YZMNCV5IZSEZFFBJKRK6UK7WPA.jpg?auth=947d9462ebe48b60b335a5c6fdd564f219b138c3dbe2931b50c5660cf8f7ed1f&smart=true&width=800&height=508"
     },
     {
-     "title": "EN VIVO | Bloqueos y manifestaciones 29 de noviembre: buen avance en Paseo de la Reforma",
-     "link": "https://www.infobae.com/mexico/2026/11/29/en-vivo-bloqueos-y-manifestaciones-29-de-noviembre/",
-     "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-     "published": "2026-11-29T17:36+00:00",
-     "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080"
+     "title": "Revelan nuevos detalles de la familia que murió quemada en Nariño: no sería un accidente",
+     "link": "https://www.infobae.com/colombia/2026/11/30/revelan-nuevos-detalles-de-la-familia-que-murio-quemada-en-narino-no-seria-un-accidente/",
+     "summary": "El hallazgo ocurrió en El Naranjo, área apartada del Pacífico nariñense, donde instituciones buscan esclarecer las circunstancias y ubicar a los responsables, pues se estima que primero los atacaron y luego le…",
+     "published": "2026-11-30T00:03+00:00",
+     "image": "https://www.infobae.com/resizer/v2/HPN34OIRPZDFPNPKRWWN7FON24.jpg?auth=b82f039dbe1d051dc2a1f4b2eae1fedbf9bbf8379f7a4f5eb188a789513829ee&smart=true&width=1920&height=1080"
     }
    ]
   },
@@ -1199,59 +1189,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "Deputados do PL resgatam registros de favorito de André do Prado para presidir Alesp com Lula",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml",
-     "summary": "Deputados do PL na Assembleia Legislativa de São Paulo ( Alesp ) têm espalhado fotos e vídeos do colega recém-eleito Rogério Franco declarando apoio e fazendo campanha para o presidente Lula (PT) na eleição de 2022…",
-     "published": "2026-11-29T17:37+00:00",
+     "title": "Fantasma autoritário se aproxima do poder em uma Espanha que se coloriu na democracia",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/fantasma-autoritario-se-aproxima-do-poder-em-uma-espanha-que-se-coloriu-na-democracia.shtml",
+     "summary": "Um fantasma autoritário que se esgueirava nos bastidores pode chegar ao centro do palco de uma das democracias mais vibrantes da Europa . O resultado da eleição espanhola deste domingo (29) indica que um partido…",
+     "published": "2026-11-30T00:07+00:00",
      "image": ""
     },
     {
-     "title": "Desenterrando a propina",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/11/desenterrando-a-propina.shtml",
-     "summary": "Pouco depois das três da manhã de 14 de junho de 2016, José López tocou a campainha de um mosteiro nos arredores de Buenos Aires, onde só havia duas monjas reclusas e a madre superiora de 94 anos. Levava US$ 9 milhões…",
-     "published": "2026-11-29T17:30+00:00",
+     "title": "' Vai ter festão sim, e que Janja convide quem quiser', diz leitora sobre convite a Roger Waters",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/11/vai-ter-festao-sim-e-que-janja-convide-quem-quiser-diz-leitora-sobre-convite-a-roger-waters.shtml",
+     "summary": "Posse de Lula Leia mais (11/29/2026 - 21h02)",
+     "published": "2026-11-30T00:02+00:00",
      "image": ""
     },
     {
-     "title": "Carpas de até US$ 1,8 milhão viram obsessão entre milionários chineses",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/carpas-de-ate-us-18-milhao-viram-obsessao-entre-milionarios-chineses.shtml",
-     "summary": "No início dos anos 1990, o empresário Pan Zhicheng fez uma viagem de um dia a Guangzhou para comprar peixes para o lago de concreto de sua casa nova. Entre os cantoneses ricos, era comum ter tanques com peixes, em parte…",
-     "published": "2026-11-29T17:24+00:00",
+     "title": "Diego Martins é eliminado da Dança dos Famosos por causa de dois décimos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/11/diego-martins-e-eliminado-da-danca-dos-famosos-por-causa-de-dois-decimos.shtml",
+     "summary": "A dupla Diego Martins e Mayara Araújo foi eliminada do Dança dos Famosos neste domingo (29), após receber a nota geral 138 ao som do foxtrote, ritmo escolhido para a apresentação da semana no reality da Globo . Leia…",
+     "published": "2026-11-29T23:41+00:00",
      "image": ""
     },
     {
-     "title": "Eu não quis sair da Globo, diz Humberto Martins, três anos após deixar elenco fixo",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/eu-nao-quis-sair-da-globo-diz-humberto-martins-tres-anos-apos-deixar-elenco-fixo.shtml",
-     "summary": "Humberto Martins deixou o elenco fixo da Globo em 2023, após 35 anos de trabalho na emissora. Não por sua vontade. Foi o que o artista contou em entrevista ao podcast Agora Pod, quando o apresentador Guga de Castro…",
-     "published": "2026-11-29T17:15+00:00",
+     "title": "Com três gols em 17 minutos, Corinthians bate o Grêmio e afasta risco da queda",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/com-tres-gols-em-17-minutos-corinthians-bate-o-gremio-e-afasta-risco-da-queda.shtml",
+     "summary": "Em um confronto direto na luta contra o rebaixamento, o Corinthians venceu o Grêmio neste domingo (29) e praticamente selou sua permanência na Série A do Campeonato Brasileiro . Na Neo Química Arena, em Itaquera, os…",
+     "published": "2026-11-29T23:35+00:00",
      "image": ""
     },
     {
-     "title": "Valdemar rebate presidente do PT, diz que PL não quer ministério, mas negociar anistia",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/valdemar-rebate-presidente-do-pt-diz-que-pl-nao-quer-ministerio-mas-negociar-anistia.shtml",
-     "summary": "O presidente do PL , Valdemar Costa Neto , afirmou à Folha neste domingo (29) que a sigla não está negociando com o governo Lula (PT) para ter ministérios neste próximo mandato, e que a única demanda que levará ao…",
-     "published": "2026-11-29T17:06+00:00",
+     "title": "Foguete sul-coreano é lançado em teste em Alcântara (MA)",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/foguete-sul-coreano-e-lancado-em-teste-em-alcantara-ma.shtml",
+     "summary": "A FAB (Força Aérea Brasileira) confirmou o lançamento de um foguete sul-coreano a partir do CLA (Centro de Lançamento de Alcântara), no Maranhão , na tarde deste domingo (29). Leia mais (11/29/2026 - 20h34)",
+     "published": "2026-11-29T23:34+00:00",
      "image": ""
     },
     {
-     "title": "Abel vira o segundo maior campeão da história da Libertadores",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/abel-vira-o-segundo-maior-campeao-da-historia-da-libertadores.shtml",
-     "summary": "Quando desembarcou em São Paulo no final de outubro de 2020, o sentimento predominante entre torcedores e analistas era de interrogação. Ex-lateral de carreira discreta por Portugal, o quase nada conhecido Abel Ferreira…",
-     "published": "2026-11-29T17:00+00:00",
+     "title": "Paolla Oliveira mostra perrengue com salto quebrado em ensaio para o Carnaval",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/paolla-oliveira-mostra-perrengue-com-salto-quebrado-em-ensaio-para-o-carnaval.shtml",
+     "summary": "A atriz Paolla Oliveira , rainha de bateria da Imperatriz Leopoldinense, enfrentou um contratempo com o figurino durante mais um dia de minidesfile do Carnaval 2027, realizado no sábado (28), no Rio de Janeiro, mas…",
+     "published": "2026-11-29T22:26+00:00",
      "image": ""
     },
     {
-     "title": "Abismo no Pacífico guarda evidências da erupção vulcânica explosiva mais profunda já registrada",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/abismo-no-pacifico-guarda-evidencias-da-erupcao-vulcanica-explosiva-mais-profunda-ja-registrada.shtml",
-     "summary": "Uma equipe internacional de geólogos marinhos, usando um submarino operado remotamente em um abismo no oeste do oceano Pacífico, encontrou evidências da erupção vulcânica explosiva mais profunda já conhecida na Terra, a…",
-     "published": "2026-11-29T17:00+00:00",
+     "title": "'Quem Ama Cuida': Ademir pede teste de DNA para Pilar após descobrir que é pai de Brigitte",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/quem-ama-cuida-ademir-pede-teste-de-dna-para-pilar-apos-descobrir-que-e-pai-de-brigitte.shtml",
+     "summary": "Ademir ( Dan Stulbach ) vai se revoltar ao saber que é pai de Brigitte ( Tata Werneck ) nos próximos capítulos de \" Quem Ama Cuida \", da Globo . Ele pedirá um exame de DNA para saber se, de fato, ele é o genitor da…",
+     "published": "2026-11-29T22:04+00:00",
      "image": ""
     },
     {
-     "title": "'O que é mais perigoso? Qatar, México ou Brasil?', questiona presidente da FIA",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/o-que-e-mais-perigoso-qatar-mexico-ou-brasil-questiona-presidente-da-fia.shtml",
-     "summary": "O presidente da FIA (Federação Internacional de Automobilismo ), Mohammed ben Sulayem, causou polêmica durante o fim de semana de disputa do GP do Qatar ao comparar o nível de a segurança de Brasil e México com o país…",
-     "published": "2026-11-29T16:56+00:00",
+     "title": "Chapa de Marcelo Portugal Gouvêa vence eleição de conselheiros no São Paulo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/chapa-de-marcelo-portugal-gouvea-vence-eleicao-de-conselheiros-no-sao-paulo.shtml",
+     "summary": "A chapa do candidato à presidência do São Paulo Futebol Clube Marcelo Portugal Gouvêa conquistou a maioria entre os conselheiros eleitos pelos sócios neste domingo (29). O resultado abre caminho para a oposição fazer o…",
+     "published": "2026-11-29T21:33+00:00",
      "image": ""
     }
    ]
@@ -1264,60 +1254,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Corredor de umidade traz chance de chuvas de até 100 mm em dezembro no ES",
-     "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/11/29/corredor-de-umidade-traz-chance-de-chuvas-de-ate-100-mm-em-dezembro-no-es.ghtml",
-     "summary": "Previsão do tempo no Espírito Santo será de chuva Ricardo Medeiros/ Rede Gazeta O último mês do ano vai começar com probabilidade de chuvas nas regiões Central e Sul do Espírito Santo. Entre domingo (29) e sábado (5), a…",
-     "published": "2026-11-29T17:36+00:00",
-     "image": "https://s2-g1.glbimg.com/vfb7y6FXcWgDn657SFSeVAHJ0DM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/9/I/ptBd8HSEAaB8uf8RNeMQ/thumb-fotos.jpg"
+     "title": "VÍDEO: Temporal alaga ruas e provoca enxurradas em Sapucaia",
+     "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/video-temporal-alaga-ruas-e-provoca-enxurradas-em-sapucaia.ghtml",
+     "summary": "Temporal alaga ruas e provoca enxurradas em Sapucaia Um temporal, que atingiu Sapucaia (RJ) neste domingo (30), alagou ruas no município. Segundo a Defesa Civil, os agentes do órgão já atuavam no monitoramento da rede…",
+     "published": "2026-11-29T23:49+00:00",
+     "image": "https://s2-g1.glbimg.com/l0ClmZ_S8byQf_XfTpiXuXehuGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/d/5yBq4qTJaHI7GOOlvLQA/whatsapp-image-2026-11-29-at-20.45.38-1-.jpeg"
     },
     {
-     "title": "Polícia prende suspeito de tráfico de drogas em Cabo Frio",
-     "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/11/29/policia-apreende-drogas-e-prende-suspeito-de-trafico-em-cabo-frio.ghtml",
-     "summary": "Policiais da Delegacia de Búzios realizaram ações de monitoramento na região. Redes sociais Um homem foi preso em flagrante suspeito de tráfico de drogas na tarde desta sexta-feira (27). Durante a ação, policiais civis…",
-     "published": "2026-11-29T17:30+00:00",
-     "image": "https://s2-g1.glbimg.com/B5M9jCa0ZCX7O26KCF735kpoYeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/9/0ZNWvFTGAUYg8DOBFHzw/whatsapp-image-2026-11-29-at-14.18.52.jpeg"
+     "title": "Porteiro apontado como criminoso por foto em delegacia do RJ se livra do último de 62 processos",
+     "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/porteiro-preso-injustamente-por-foto.ghtml",
+     "summary": "Sete anos para limpar o nome O porteiro Paulo Alberto Costa, morador de Belford Roxo, na Baixada Fluminense, se livrou do último dos 62 processos a que respondia na Justiça. O julgamento aconteceu na semana passada, e…",
+     "published": "2026-11-29T23:44+00:00",
+     "image": "https://s2-g1.glbimg.com/dBTh8kjkzcmf4irkCySKEmny2IM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/s/0khBZCQQebd4C2EEJljQ/captura-de-tela-2026-11-29-204648.png"
     },
     {
-     "title": "Policial à paisana ajuda a salvar dez crianças durante incêndio em van de transporte escolar em Conchas",
-     "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/policial-a-paisana-ajuda-a-salvar-dez-criancas-durante-incendio-em-van-de-transporte-escolar-em-conchas.ghtml",
-     "summary": "Policial salvou dez crianças de van em chamas na Rua Antônio Zanin, em Conchas (SP) Polícia Militar/Divulgação Um policial militar à paisana salvou dez crianças durante um incêndio em uma van de transporte escolar em…",
-     "published": "2026-11-29T17:29+00:00",
-     "image": "https://s2-g1.glbimg.com/9WohzXiXmMHXlIN4slQmxfcJqBM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/n/PqXhwJR92YQDeoJyH9kQ/whatsapp-image-2026-11-29-at-11.54.28-1-.jpeg"
-    },
-    {
-     "title": "Morre Professor Helinho, referência no ensino da língua portuguesa em BH",
-     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/29/morre-professor-helinho-referencia-no-ensino-da-lingua-portuguesa-em-bh.ghtml",
+     "title": "Atendente finge ser funcionária de farmácia para ajudar vítima de violência em MT",
+     "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/29/atendente-finge-ser-funcionaria-de-farmacia-para-ajudar-vitima-de-violencia-em-mt.ghtml",
      "summary": "",
-     "published": "2026-11-29T17:23+00:00",
-     "image": "https://s2-g1.glbimg.com/vjpC2FMew4FoLQFt5dmU3WESvwk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/O/uRUxdSTkuqfk4xP7BhSA/design-sem-nome-2026-11-29t142144.099.jpg"
+     "published": "2026-11-29T23:35+00:00",
+     "image": "https://s2-g1.glbimg.com/LRGUz1ptaEfV_OVDgLJjAa9bM1I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/T/LwWohAQ9KbQkRJSVKWvw/enem-38-.png"
     },
     {
-     "title": "Médico e ex-prefeito de Santa Inês é preso suspeito de estuprar paciente durante consulta no MA",
-     "link": "https://g1.globo.com/ma/maranhao/noticia/2026/11/29/medico-e-ex-prefeito-de-santa-ines-e-preso-suspeito-de-estuprar-paciente-durante-consulta-no-ma.ghtml",
-     "summary": "",
-     "published": "2026-11-29T17:23+00:00",
-     "image": "https://s2-g1.glbimg.com/pktOn4tiVrtD27VU7xGqpw5CuoA=/s.glbimg.com/jo/g1/f/original/2016/01/29/prefeitoribamaralves.jpg"
+     "title": "VÍDEO: incêndio atinge fiação da Linha 11-Coral no Brás, passageiros andam por trilhos, e circulação está paralisada",
+     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/29/video-incendio-atinge-fiacao-sobre-trilhos-da-linha-11-coral-no-bras-e-circulacao-de-trens-esta-paralisada.ghtml",
+     "summary": "Vídeos mostram fogo e explosões próximo a linha de trem no Brás A fiação que corre sobre os trilhos dos trens da Linha 11-Coral pegou fogo nas proximidades da estação Brás, no Centro da capital paulista. Pelas imagens…",
+     "published": "2026-11-29T23:32+00:00",
+     "image": "https://s2-g1.glbimg.com/vC46hXMn4ifT6F3nEawNN7KID80=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/R/bhwz0vTLiKA8fDgSOuBQ/montagem-horizontal-1200px-20-.jpg"
     },
     {
-     "title": "Imagens aéreas mostram a beleza das águas cristalinas e das curvas do Rio Novo, no Jalapão; VÍDEO",
-     "link": "https://g1.globo.com/to/tocantins/noticia/2026/11/29/imagens-aereas-mostram-a-beleza-das-aguas-cristalinas-e-das-curvas-do-rio-novo-no-jalapao-video.ghtml",
-     "summary": "Rio Novo encanta com belezas naturais do Jalapão; veja imagens aéreas Um vídeo registrado no município de Mateiros, na região do Jalapão, mostra imagens aéreas do Rio Novo, uma das atrações turísticas do Tocantins. As…",
-     "published": "2026-11-29T17:17+00:00",
-     "image": "https://s2-g1.glbimg.com/iJm00zliNX13tZO2TSPlGmjyrLI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/4/uy2AURRwG5KfA6BtztTQ/jalapao.jpg"
+     "title": "Rio Miranda sobe quase 7 metros em uma semana, invade casas e surpreende moradores em Bonito",
+     "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/29/rio-miranda-sobe-quase-7-metros-em-uma-semana-invade-casas-e-surpreende-moradores-em-bonito-ms.ghtml",
+     "summary": "Rio Miranda sobe 7 metros em uma semana, invade casas e surpreende moradores em Bonito A cheia do rio Miranda avançou rapidamente e obrigou cerca de 20 famílias a deixar casas e pesqueiros no distrito Águas do Miranda…",
+     "published": "2026-11-29T23:27+00:00",
+     "image": "https://s2-g1.glbimg.com/i-TEcM5Qvs5IuSfZJfZudK0jJfs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/w/wNJX9ISa6wtEKRPBjAhA/casa-alagada-bonito.jpg"
     },
     {
-     "title": "Homem é preso com seis armas e munições na BR-116, em Sapucaia",
-     "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/homem-e-preso-com-seis-armas-e-municoes-na-br-116-em-sapucaia.ghtml",
-     "summary": "",
-     "published": "2026-11-29T17:14+00:00",
-     "image": "https://s2-g1.glbimg.com/VK523LbKTI2KkzeF2kWHj13WJFs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/k/wwGxqzR4619mkbctBmew/whatsapp-image-2026-11-29-at-10.00.16-1-.jpeg"
+     "title": "Prefeitura de Manaus mantém escolas, Parque Cidade da Criança e complexos de educação especial fechados nesta segunda devido à qualidade do ar",
+     "link": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/prefeitura-de-manaus-mantem-escolas-parque-cidade-da-crianca-e-complexos-de-educacao-especial-fechados-nesta-segunda-devido-a-qualidade-do-ar.ghtml",
+     "summary": "Aulas voltam a ser suspensas em Manaus Eliana Nascimento/ g1 AM As aulas da rede municipal de ensino de Manaus continuarão suspensas nesta segunda-feira (30), devido à péssima qualidade do ar na capital, de acordo com a…",
+     "published": "2026-11-29T23:22+00:00",
+     "image": "https://s2-g1.glbimg.com/e5uI1tVo6Fpe6x4BqOzStFSCMpo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/b/vqDZsFQZOGAEvPZksDlQ/aulas-voltam-a-ser-suspensas-em-manaus.jpg"
     },
     {
-     "title": "Homem morre após se afogar em praia de Quissamã, no Norte Fluminense",
-     "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/29/homem-morre-apos-se-afogar-em-praia-de-quissama-no-norte-fluminense.ghtml",
-     "summary": "Homem morre afogado em praia de Quissamã neste sábado Um homem identificado como José Roberto de 24 anos morreu após se afogar em uma praia de Quissamã, no Norte Fluminense, neste sábado (28). Segundo a Polícia Civil…",
-     "published": "2026-11-29T17:14+00:00",
-     "image": "https://s2-g1.glbimg.com/5Yjuxa-s5Lfup1f2wpBMaOG7_iw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/0/CocyqBRLikBKonOwNncg/whatsapp-image-2026-11-29-at-14.11.06.jpeg"
+     "title": "Justiça dá prazo de 120 dias para Juquiá regularizar estação de transbordo de lixo",
+     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/29/justica-da-prazo-de-120-dias-para-juquia-regularizar-estacao-de-transbordo-de-lixo.ghtml",
+     "summary": "Estação de transbordo de resíduos de Juquiá terá que passar por obras e adequações após decisão da Justiça (IMAGEM ILUSTRATIVA) Divulgação/MPSP A Justiça deu prazo de 120 dias para que a Prefeitura de Juquiá, no…",
+     "published": "2026-11-29T23:12+00:00",
+     "image": "https://s2-g1.glbimg.com/DyFqK6tdz5p3dWycOgWOm-UactI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/j/688JODTsmznlTJsuQObQ/estacao-transbordo.jpg"
+    },
+    {
+     "title": "Suspeitos de furtar arma de policial morto em acidente são detidos em Campinas",
+     "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/29/pm-detem-suspeito-de-furtar-arma-de-policial-morto-em-acidente-em-campinas.ghtml",
+     "summary": "Moto pilotada pelo tenente Riuper foi atingida na traseira na Rodovia Santos Dumont, em Campinas; policial morreu Reprodução/EPTV Dois homens foram detidos na noite deste domingo (29) suspeitos de furtar a arma do…",
+     "published": "2026-11-29T23:10+00:00",
+     "image": "https://s2-g1.glbimg.com/_knb6tFy9Oh7CWwi-uONnCUx2D0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/f/3HkgQ7RvSAT7L2RMKIGg/bala-perdida-shopping-1-.png"
     }
    ]
   },
@@ -1328,6 +1318,27 @@
    "region": "brasil",
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
+    {
+     "title": "Fantasma autoritário se aproxima do poder em uma Espanha que se coloriu na democracia",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/fantasma-autoritario-se-aproxima-do-poder-em-uma-espanha-que-se-coloriu-na-democracia.shtml",
+     "summary": "Um fantasma autoritário que se esgueirava nos bastidores pode chegar ao centro do palco de uma das democracias mais vibrantes da Europa . O resultado da eleição espanhola deste domingo (29) indica que um partido…",
+     "published": "2026-11-30T00:07+00:00",
+     "image": ""
+    },
+    {
+     "title": "Espanha se encaminha para ter o maior comparecimento às urnas em 30 anos",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/espanha-se-encaminha-para-ter-o-maior-comparecimento-as-urnas-em-30-anos.shtml",
+     "summary": "A Espanha se encaminha para registrar neste domingo (29) o maior comparecimento às urnas em eleições gerais desde 1996, segundo as autoridades eleitorais do país. Leia mais (11/29/2026 - 17h44)",
+     "published": "2026-11-29T20:44+00:00",
+     "image": ""
+    },
+    {
+     "title": "Direita vence eleição na Espanha e poderá governar com ultradireita fortalecida",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml",
+     "summary": "A direita poderá voltar ao poder na Espanha após oito anos de governo de esquerda, agora com uma inédita aliança com a ultradireita, após os resultados das eleições legislativas deste domingo (29), que tiveram o maior…",
+     "published": "2026-11-29T20:15+00:00",
+     "image": ""
+    },
     {
      "title": "Exército de Israel pedirá pela 1ª vez pena de morte para palestino sob nova lei",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/promotoria-de-israel-pedira-pela-1a-vez-pena-de-morte-para-palestino-sob-nova-lei.shtml",
@@ -1362,27 +1373,6 @@
      "summary": "Autoridades da Rússia afirmaram, neste domingo (29), que derrubaram mais de mil drones ucranianos durante a noite, centenas dos quais se dirigiam para a região de Moscou. O incidente ocorreu um dia depois de o país…",
      "published": "2026-11-29T13:24+00:00",
      "image": ""
-    },
-    {
-     "title": "O que está em jogo para brasileiros na eleição da Espanha",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.shtml",
-     "summary": "A Espanha , com seu discurso oficial positivo sobre imigração e políticas para melhorar a vida de imigrantes , virou nos últimos anos um porto seguro para brasileiros diante das condições mais hostis a estrangeiros em…",
-     "published": "2026-11-29T12:28+00:00",
-     "image": ""
-    },
-    {
-     "title": "Diferenças ideológicas não afetam as relações entre Chile e Brasil, diz ministro de Kast",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/diferencas-ideologicas-nao-afetam-as-relacoes-entre-chile-e-brasil-diz-ministro-de-kast.shtml",
-     "summary": "O ministro da Defesa do Chile , Fernando Barros Tocornal, 69, afirma que as diferenças ideológicas entre os governos de José Antonio Kast e de Luiz Inácio Lula da Silva (PT) em nada afetam as relações entre Brasil e…",
-     "published": "2026-11-29T07:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Na Espanha, ultradireita avança entre jovens saudosos da ditadura que não viveram",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/na-espanha-ultradireita-avanca-entre-jovens-saudosos-da-ditadura-que-nao-viveram.shtml",
-     "summary": "A Espanha chega às urnas neste domingo (29) em cenário semelhante ao vivido pelo Brasil nas eleições de segundo turno deste ano. Sondagens diversas indicam que o PSOE (Partido Socialista Operário Espanhol), hoje à…",
-     "published": "2026-11-29T07:00+00:00",
-     "image": ""
     }
    ]
   },
@@ -1393,6 +1383,13 @@
    "region": "asia",
    "url": "https://www.japantimes.co.jp/feed/",
    "items": [
+    {
+     "title": "Europe loses its loudest leftwing leader as Spain’s Sanchez defeated",
+     "link": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
+     "summary": "Sanchez's Socialists lost to two right-wing parties with sharply different approaches to issues Sanchez championed, from migration to housing policy.",
+     "published": "2026-11-29T23:30+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/thumbs/400x400/576592.jpg"
+    },
     {
      "title": "Neutral Swiss vote on easing arms export rules",
      "link": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
@@ -1441,13 +1438,6 @@
      "summary": "The race has become entangled with both FIFA President Gianni Infantino's fight for survival and frictions between Spain and Morocco over migration.",
      "published": "2026-11-29T06:49+00:00",
      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576439.jpg"
-    },
-    {
-     "title": "South Korea spy agency denies offering China intel on Taiwan",
-     "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
-     "summary": "Media reports said Seoul had also offered to halt its counterintelligence activities against China to secure the informant's release.",
-     "published": "2026-11-29T06:27+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576545.jpg"
     }
    ]
   },
@@ -1459,60 +1449,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "NY Appeals Court upholds $252,664 award for worker injured in ladder fall",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-worker-fell-from-a-ladder-while-installing-a-camera-system-on-a-light-pole-the-property-owner-challenged-the-jury-verdict-but-an-appeals-court-upheld-his-252664-damages-award/articleshow/136241246.cms",
+     "title": "Mississippi couple lost home for $32,000 after $2,284 default notice; appeals court upholds eviction",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-mississippi-couple-received-a-2284-mortgage-default-notice-in-2018-then-saw-their-home-sold-for-32000-seven-years-after-the-foreclosure-an-appeals-court-upheld-the-ruling-requiring-them-to-leave/articleshow/136262203.cms",
+     "summary": "Odell and Patricia Ducksworth faced a heartbreaking situation when they lost their Mississippi home after neglecting a mortgage default notice. Despite the lender's foreclosure, they remained in the property, igniting a…",
+     "published": "2026-11-29T23:27+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136262338,imgsize-1710641.cms"
+    },
+    {
+     "title": "London's Natural History Museum records 92 new species after transforming five-acre gardens",
+     "link": "https://timesofindia.indiatimes.com/world/uk/londons-natural-history-museum-transformed-five-acres-into-new-wildlife-habitats-researchers-have-now-recorded-92-species-new-to-the-gardens-and-found-woodland-soil-10c-cooler-than-a-nearby-paved-courtyard/articleshow/136260451.cms",
+     "summary": "The Natural History Museum in London proudly announces the discovery of 92 new species in its revitalized gardens. This remarkable finding emphasizes the role of urban green spaces in enhancing biodiversity and…",
+     "published": "2026-11-29T23:23+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136260686,imgsize-1837994.cms"
+    },
+    {
+     "title": "A Cambridge-led study of blood samples from 93 women found that the first mutation",
+     "link": "https://timesofindia.indiatimes.com/science/discovery/a-cambridge-led-study-of-blood-samples-from-93-women-found-that-the-first-mutation-behind-acute-myeloid-leukaemia-can-appear-more-than-50-years-before-diagnosis-and-in-two-thirds-of-cases-before-age-20/articleshow/136254936.cms",
+     "summary": "Research indicates that mutations associated with acute myeloid leukaemia can arise many years before diagnosis. The study analyzed blood samples from women and found early mutations in many cases. This research…",
+     "published": "2026-11-29T23:18+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136254944,imgsize-46358.cms"
+    },
+    {
+     "title": "Spain PM Pedro Sánchez concedes defeat as right-wing parties head for majority",
+     "link": "https://timesofindia.indiatimes.com/world/europe/spain-pm-pedro-snchez-concedes-defeat-as-right-wing-parties-head-for-majority/articleshow/136277746.cms",
      "summary": "",
-     "published": "2026-11-29T17:35+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136241379,imgsize-929174.cms"
+     "published": "2026-11-29T22:45+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136277771,imgsize-1222852.cms"
     },
     {
-     "title": "Arizona entrepreneur loses appeal despite paying $72,000 in business debt",
-     "link": "https://timesofindia.indiatimes.com/world/us/an-arizona-entrepreneur-started-a-baseball-entertainment-venture-then-says-his-partner-charged-expenses-for-another-sports-venture-to-company-credit-cards-despite-paying-72000-to-settle-debt-he-lost-his-appeal/articleshow/136242283.cms",
-     "summary": "Thomas Mortenson established Full Count LLC with the goal of developing baseball facilities, but he soon encountered serious financial challenges with his partner Ryan Blair. Their collaboration deteriorated when funds…",
-     "published": "2026-11-29T17:33+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136242335,imgsize-860315.cms"
+     "title": "Canadian father changed will at 99, sparking inheritance fight over sons; appeals court restores earlier will",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-father-changed-his-will-at-99-cutting-out-one-of-his-two-sons-after-his-death-at-100-and-a-lengthy-inheritance-fight-appeals-judges-upheld-the-decision-restoring-his-earlier-will/articleshow/136261774.cms",
+     "summary": "A significant legal battle emerged when a Canadian father, at 99, updated his will to favor one son, sidelining the other. Following his demise, the disinherited son contested this will, alleging undue influence and…",
+     "published": "2026-11-29T22:29+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136261832,imgsize-1547256.cms"
     },
     {
-     "title": "Scientists fitted seabirds with tiny microphones and found that 57% of boat sounds recorded",
-     "link": "https://timesofindia.indiatimes.com/science/discovery/scientists-fitted-seabirds-with-tiny-microphones-and-found-that-57-of-boat-sounds-recorded-by-northern-gannets-may-have-come-from-vessels-absent-from-public-tracking-data-exposing-a-hidden-conservation-risk/articleshow/136254640.cms",
-     "summary": "Innovative audio recorders have been attached to seabirds, enabling scientists to capture the sounds of vessels in their marine environment. Surprisingly, traditional tracking systems like AIS and VMS missed about 57%…",
-     "published": "2026-11-29T17:33+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136254678,imgsize-76320.cms"
+     "title": "Jury Verdict: Georgia jury awards $79.9 million; final payout may differ",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-georgia-man-fell-on-a-transit-bus-in-2023-and-suffered-a-spinal-injury-that-left-him-with-quadriplegia-a-jury-has-assessed-his-damages-at-79-9-million-and-found-the-transit-defendants-78-responsible/articleshow/136259625.cms",
+     "summary": "In a dramatic courtroom decision, a Georgia jury granted Rickey Maddox $79.9 million after he became quadriplegic from a fall on a MARTA paratransit bus in June 2023. The jury found MARTA and its associates 78%…",
+     "published": "2026-11-29T22:26+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136259670,imgsize-432950.cms"
     },
     {
-     "title": "‘Not due to secrecy’: Iran defends underground nuclear facilities amid IAEA dispute",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/not-due-to-secrecy-iran-defends-underground-nuclear-facilities-amid-iaea-dispute/articleshow/136272293.cms",
-     "summary": "Iran's nuclear chief, Mohammad Eslami, has criticized the IAEA for requesting access to its nuclear facilities. He argued that the agency should condemn US-Israeli attacks before demanding inspections. Eslami emphasized…",
-     "published": "2026-11-29T17:22+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136272688,imgsize-811028.cms"
+     "title": "A quarter-sized California trapdoor spider named after Stephen Colbert",
+     "link": "https://timesofindia.indiatimes.com/science/wildlife/a-quarter-sized-california-trapdoor-spider-named-after-stephen-colbert-who-demanded-on-air-that-a-scientist-name-one-after-him-turns-out-to-have-a-genome-about-50-larger-than-a-humans-with-52-chromosomes/articleshow/136254896.cms",
+     "summary": "Researchers have unveiled a remarkable finding: the California trapdoor spider, Aptostichus stephencolberti, boasts an astonishingly large genome comprising approximately 4.6 billion DNA base pairs, which surpasses the…",
+     "published": "2026-11-29T22:22+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136254918,imgsize-56484.cms"
     },
     {
-     "title": "‘Forget past & look to future’: B'desh, Pak deepen ties with five-year trade agreement",
-     "link": "https://timesofindia.indiatimes.com/world/south-asia/forget-past-and-look-to-future-bangladesh-pakistan-deepen-ties-with-five-year-trade-agreement-amid-renewed-engagement/articleshow/136271833.cms",
-     "summary": "Bangladesh and Pakistan established a five-year agreement for government-to-government trade in essential commodities and agricultural products. The memorandum of understanding aims to create direct links between their…",
-     "published": "2026-11-29T16:51+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136271894,imgsize-102470.cms"
-    },
-    {
-     "title": "Appeals Court Upholds Support: Court keeps $8,623 alimony; fee issue returns",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-utah-man-sought-divorce-after-more-than-24-years-of-marriage-and-challenged-his-former-wifes-financial-support-an-appeals-court-upheld-8623-in-monthly-alimony-and-2448-in-monthly-child-support/articleshow/136270792.cms",
-     "summary": "",
-     "published": "2026-11-29T15:47+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136270884,imgsize-78367.cms"
-    },
-    {
-     "title": "Indiana woman loses $21,736 divorce payment after dispute over $47,469 insurance proceeds and home damage",
-     "link": "https://timesofindia.indiatimes.com/world/us/an-indiana-woman-was-due-21736-under-her-divorce-decree-but-a-dispute-over-47469-in-home-insurance-proceeds-and-11118-in-property-damage-led-an-appeals-court-to-uphold-the-denial-of-her-payment-request/articleshow/136270805.cms",
-     "summary": "An appeals court upheld the deductions from Brage Greene's equalization payment to Brandy Greene due to property damage. The court found Brandy violated orders concerning the treatment of insurance proceeds and the sale…",
-     "published": "2026-11-29T15:46+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136270865,imgsize-883148.cms"
-    },
-    {
-     "title": "Iran urges Iraq to strengthen border security during Tehran visit",
-     "link": "https://timesofindia.indiatimes.com/world/middle-east/iran-urges-iraq-to-strengthen-border-security-during-tehran-visit/articleshow/136270438.cms",
-     "summary": "In a significant diplomatic dialogue, Iraqi National Security Adviser Qasim al-Aboudi and Iranian Foreign Minister Abbas Araqchi focused on bolstering border security measures. Their conversations emphasized the need to…",
-     "published": "2026-11-29T15:37+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136270652,imgsize-52598.cms"
+     "title": "Wisconsin woman’s $5,048 landlord dispute partly reversed over lockout and missing belongings",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-wisconsin-woman-rented-a-house-for-more-than-a-decade-before-a-dispute-over-changed-locks-and-missing-belongings-led-to-a-5048-judgment-appeals-judges-have-now-reversed-part-of-the-award/articleshow/136261112.cms",
+     "summary": "A recent ruling from a Wisconsin appeals court has altered the outcome for tenant Gwendolyn Davis, reducing her awarded judgment. The court found a lack of evidence connecting her claimed losses to the lockout after her…",
+     "published": "2026-11-29T21:27+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136261181,imgsize-1333188.cms"
     }
    ]
   },
@@ -1524,60 +1514,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "Neutral Switzerland narrowly backs easing arms export rules",
-     "link": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
-     "summary": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms…",
-     "published": "2026-11-29T17:44+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/9fd48437-5797-42e3-afd5-56cdf134afc7_5dd76e6f.jpg?itok=rYX4BPwC&v=1795973962"
+     "title": "Will China lose a key European backer as Spain swings to the right?",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376216/will-china-lose-key-european-backer-spain-swings-right",
+     "summary": "Spanish Prime Minister Pedro Sanchez will not lead a fourth government after right-wing parties won enough seats in Sunday’s national election to form a coalition. It marks the end of a more than eight-year reign for…",
+     "published": "2026-11-30T00:07+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/c2729fa4-c23a-4d0c-b9a5-68013e486f43_939e213e.jpg?itok=uSD76MDk&v=1795997215"
     },
     {
-     "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
-     "link": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
-     "summary": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the…",
-     "published": "2026-11-29T17:06+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/cb920e5a-4243-4dac-b845-2cc236a7ae71_340ed1cd.jpg?itok=A96HpYMy&v=1795971996"
+     "title": "What’s at stake for Philippines as Duterte goes on drug war trial at ICC",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc",
+     "summary": "Former Philippine president Rodrigo Duterte will go on trial in The Hague on Monday for crimes against humanity over his bloody drug war, testing international justice and potentially shaping the country’s 2028…",
+     "published": "2026-11-30T00:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/e0d0a6e2-f8e6-49a7-b3ed-0bb6e7c0df4a_1a5ea464.jpg?itok=m3O_Ga8Z&v=1795933677"
     },
     {
-     "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
-     "summary": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports…",
-     "published": "2026-11-29T15:06+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/81fff632-a04d-46b9-8ad5-2a3c48062ad2_877a123a.jpg?itok=SrLD4-qZ&v=1795964758"
+     "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+     "summary": "Hongkongers will have to wait three to six months to welcome home the city’s first astronaut Lai Ka-ying upon her return to Earth on Monday morning, the South China Morning Post has learned, with an expert noting that…",
+     "published": "2026-11-29T22:57+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/0548b084-d228-4596-a1ee-ef144a2c6012_3bf86467.jpg?itok=jF8V6-3-&v=1795994799"
     },
     {
-     "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-     "link": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-     "summary": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force…",
-     "published": "2026-11-29T15:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/d5d4889c-e754-470e-bac3-ed19f43404b3_25b667fc.jpg?itok=8Kv0sEei&v=1795958084"
+     "title": "White House downplays security risk of Nvidia CEO Jensen Huang’s affair",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair",
+     "summary": "US President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced US computing chips getting into the wrong hands but…",
+     "published": "2026-11-29T22:21+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/92e1bf34-2cc9-481a-9258-8f47224479fb_b451ee65.jpg?itok=ibvZrMst&v=1795989787"
     },
     {
-     "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
-     "summary": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the…",
-     "published": "2026-11-29T14:31+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/d0a09f7f-ff0f-435f-82f0-650d00b1bc4f_3c7b5ce0.jpg?itok=-xeYhmiY&v=1795962479"
+     "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+     "summary": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines. In this edition, we invited an…",
+     "published": "2026-11-29T22:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/de57cb87-afbe-4308-b420-218a4616d18d_0b43e98b.jpg?itok=o-AjOKYH&v=1795933396"
     },
     {
-     "title": "Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
-     "summary": "Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives…",
-     "published": "2026-11-29T14:18+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/a1cdc3ab-db0a-428c-9d79-3bdfc9fdd2e4_a787a9ad.jpg?itok=HLcs_xL-&v=1795961797"
+     "title": "The EU is in decline. Asia shouldn’t be celebrating",
+     "link": "https://www.scmp.com/opinion/world-opinion/article/3375989/eu-decline-asia-shouldnt-be-celebrating",
+     "summary": "Europe is losing its ability to shape its own future. That is the conclusion of two essays published last week, one from within the Western foreign-policy establishment and one from among its sharpest critics. Neither…",
+     "published": "2026-11-29T21:30+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/91490bd9-c423-49c1-9cdf-e1f610a25cc4_490660b4.jpg?itok=xlEWqNOf&v=1795754853"
     },
     {
-     "title": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
-     "link": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
-     "summary": "Taiwan’s main opposition party, the Kuomintang, faces a period of soul-searching after Saturday’s local election setbacks exposed weaknesses that could undermine its chances of returning to power in 2028. Although it…",
-     "published": "2026-11-29T13:56+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/83ab7ea4-077d-4cca-84f5-7cf3a42ec1f8_16ae5959.jpg?itok=GF8BitJA&v=1795962523"
+     "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+     "summary": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen. “Our armed forces carried out five…",
+     "published": "2026-11-29T21:08+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/f850bddf-3cd2-4067-9d49-aa186562f450_9cc94a5c.jpg?itok=ZoIBbqzj&v=1795986397"
     },
     {
-     "title": "Greece’s Crete faces ‘most difficult’ boat migration, 1,700 rescued",
-     "link": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
-     "summary": "Greece said on Sunday that the past 48 hours have been “the ⁠most difficult” of the ⁠year for migrant arrivals after about 1,000 ⁠people were rescued from boats off Crete and hundreds more reached the island over the…",
-     "published": "2026-11-29T13:16+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/a90be116-272d-4595-b8fb-11012ff71a94_82c59f6f.jpg?itok=j_ryBm2a&v=1795958168"
+     "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+     "link": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+     "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack. The Department for…",
+     "published": "2026-11-29T20:51+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/23d70874-c60f-4307-998a-eb964ca5cdb7_a3c9538d.jpg?itok=cw2SE-RY&v=1795984660"
     }
    ]
   },
@@ -1589,60 +1579,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "Marsh century not enough as England seal T20 series with seven-run victory",
-     "link": "https://www.abc.net.au/news/2026-11-30/england-defeats-australia-by-seven-runs-in-fourth-t20/107440840",
-     "summary": "Mitch Marsh took three weeks of frustration out on England's bowlers with a 49-ball century, but it still was not enough to save Australia from a seven-run loss and T20 series defeat at the SCG.",
-     "published": "2026-11-29T15:54+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/a19976dcb2606a2d25c1d1e74399d6d9?impolicy=wcms_crop_resize&cropH=2179&cropW=3874&xPos=0&yPos=202&width=862&height=485"
+     "title": "40 years after pope's visit to Alice Springs, his words still resonate",
+     "link": "https://www.abc.net.au/news/2026-11-30/40-year-anniversary-pope-john-paul-2-visit-to-alice-springs/107439990",
+     "summary": "One of the world's most pre-eminent religious leaders delivered a historic speech to Indigenous people in Alice Springs 40 years ago, with his message of hope still resonating today.",
+     "published": "2026-11-29T23:58+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/23da200662f7a9e7a3e03285e16cc5c0?impolicy=wcms_crop_resize&cropH=563&cropW=1000&xPos=0&yPos=24&width=862&height=485"
     },
     {
-     "title": "Miller bows out of MotoGP as retiring world champion puts on one last show",
-     "link": "https://www.abc.net.au/news/2026-11-30/jack-miller-marc-marquez-final-motogp-race/107439866",
-     "summary": "Australian Jack Miller's MotoGP career has come to an end, with the Queenslander finishing 20th in his final grand prix.",
-     "published": "2026-11-29T15:12+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/65aa31c69ac179009ba73397a57eb202?impolicy=wcms_crop_resize&cropH=2809&cropW=4993&xPos=0&yPos=260&width=862&height=485"
+     "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports",
+     "link": "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114",
+     "summary": "A new fertiliser manufacturing plant approved in outback Queensland aims to turn locally mined phosphate into fertiliser for Australian farmers, reducing reliance on overseas imports and strengthening the nation's food…",
+     "published": "2026-11-29T23:48+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/af78dcb8471198d2afd854ab4fc49683?impolicy=wcms_crop_resize&cropH=485&cropW=862&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Live: Piastri third in Qatar, world champ Antonelli offers to give win to Russell",
-     "link": "https://www.abc.net.au/news/2026-11-30/f1-live-qatar-grand-prix-oscar-piastri-george-russell/106998758",
-     "summary": "Oscar Piastri has finished third in the F1 Qatar Grand Prix, as world champion Kimi Antonelli claimed his 10th win of the season. Follow live.",
-     "published": "2026-11-29T14:25+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/70959ff494ca4026c7e0336472d5a1eb?impolicy=wcms_crop_resize&cropH=2639&cropW=4691&xPos=0&yPos=244&width=862&height=485"
+     "title": "Cost of miscarriage prevention drug slashed to $25 per script",
+     "link": "https://www.abc.net.au/news/2026-11-30/miscarriage-prevention-drug-utrogestan-added-to-pbs/107441616",
+     "summary": "Australian women who have experienced three or more miscarriages will have cheaper access to a progesterone drug that improves their chances of a live birth.",
+     "published": "2026-11-29T23:47+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/ad1c79fce08225fbb93103b29a0c5e8c?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
-     "link": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
-     "summary": "Saudi-led Coalition spokesperson Major General Turki al-Maliki says if the Houthis agree to the road map set by the Yemeni government, the conflict will end almost immediately.",
-     "published": "2026-11-29T12:32+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/8a6ef8e5dade82f2cbfd44faade751e9?impolicy=wcms_crop_resize&cropH=839&cropW=1492&xPos=1664&yPos=33&width=862&height=485"
+     "title": "'Magic' outback station bought by private conservation group",
+     "link": "https://www.abc.net.au/news/2026-11-30/salibury-downs-station-sold-to-conservation-group/107439946",
+     "summary": "A 46,000-hectare outback sheep station in NSW has been bought by the philanthropic Great Southern Land Conservancy to be converted into a conservation area to protect threatened species.",
+     "published": "2026-11-29T23:30+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/9c37440a0b225b82aeb065bb5ec9c99d?impolicy=wcms_crop_resize&cropH=2812&cropW=5000&xPos=0&yPos=261&width=862&height=485"
     },
     {
-     "title": "Mike Love, whose voice helped define the sound of summer, dies at 85",
-     "link": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
-     "summary": "Love helped form the Beach Boys with three of his cousins and their friend Al Jardine in California in 1961 before going on to sing and co-write hits including Good Vibrations, California Girls and Kokomo.",
-     "published": "2026-11-29T09:29+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/f50e0d5201d81e9b33bb51e660205e55?impolicy=wcms_crop_resize&cropH=2808&cropW=4993&xPos=0&yPos=0&width=862&height=485"
+     "title": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
+     "link": "https://www.abc.net.au/news/2026-11-30/deputy-premier-nationals-danny-obrien-one-nation-voters-distrust/107156530",
+     "summary": "Victoria's new deputy premier, Danny O'Brien, says One Nation mounted a strong campaign at the recent election.",
+     "published": "2026-11-29T22:39+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/05eb8deebe25742e88bdb97e5abc768f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=400&width=862&height=485"
     },
     {
-     "title": "Unheralded German cruises to Australian PGA Championship",
-     "link": "https://www.abc.net.au/news/2026-11-29/von-dellingshausen-wins-australian-pga-championship/107440310",
-     "summary": "Nicolai Von Dellingshausen soared to a two-shot victory at the Australian PGA Championship, with West Australian Haydn Barron in a three-way tie for second to be best of the local hopes in Sydney.",
-     "published": "2026-11-29T08:36+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/24bdd8edca6e6ed623fd320233095b91?impolicy=wcms_crop_resize&cropH=2704&cropW=4807&xPos=0&yPos=180&width=862&height=485"
+     "title": "Aussie world champs claim bronze after shock loss to Japan at Dubai 7s",
+     "link": "https://www.abc.net.au/news/2026-11-30/rugby-sevens-dubai-world-series-australia-third-japan/107441634",
+     "summary": "The Australian women's rugby sevens team is relegated to third place at the opening world series event in Dubai.",
+     "published": "2026-11-29T22:37+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/a8d79f7f325ec8a27b7a1cddc8bd770d?impolicy=wcms_crop_resize&cropH=2302&cropW=4092&xPos=0&yPos=135&width=862&height=485"
     },
     {
-     "title": "Feeney wins first Supercars championship at Adelaide finale",
-     "link": "https://www.abc.net.au/news/2026-11-29/broc-feeney-wins-supercars-championship-adelaide/107440264",
-     "summary": "Broc Feeney triumphs in the Supercars season-ending race to be crowned champion for the first time.",
-     "published": "2026-11-29T07:39+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/b4d5ee1340c63daa101a7deee752f7db?impolicy=wcms_crop_resize&cropH=2064&cropW=3669&xPos=176&yPos=93&width=862&height=485"
+     "title": "Indigenous students take to the skies in pursuit of aviation dreams",
+     "link": "https://www.abc.net.au/news/2026-11-30/indigenous-students-aviation-training-pilot-careers/107429406",
+     "summary": "Indigenous students from western NSW have been given an opportunity to explore careers in aviation.",
+     "published": "2026-11-29T22:34+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/3b2065724f8d044b9519096c728ca1a7?impolicy=wcms_crop_resize&cropH=2267&cropW=4031&xPos=0&yPos=378&width=862&height=485"
     },
     {
-     "title": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear",
-     "link": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982",
-     "summary": "Former Victorian Labor premiers Daniel Andrews and Jacinta Allan have congratulated the new Coalition government and premier Jess Wilson on a landslide victory.",
-     "published": "2026-11-29T07:37+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/1e3fe34ce401d2a70e33433bf06d45fb?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=194&width=862&height=485"
+     "title": "Rare tingle forest off the prescribed burn list for now",
+     "link": "https://www.abc.net.au/news/2026-11-30/tingle-forest-prescribed-burns-backdown/107439900",
+     "summary": "Environmentalists are celebrating a decision not to burn one of the world's most unique parcels of land this fire season, but the state government warns it is not permanent.",
+     "published": "2026-11-29T22:00+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/d3717ae3583a5416c2658489974f1dd0?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=105&width=862&height=485"
     }
    ]
   },
@@ -1654,59 +1644,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-     "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-     "published": "2026-11-29T17:10+00:00",
+     "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+     "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+     "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+     "published": "2026-11-30T00:02+00:00",
      "image": ""
     },
     {
-     "title": "What voters in Madrid say they want from Spain’s election",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-     "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
-     "published": "2026-11-29T16:51+00:00",
+     "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+     "summary": "Araghchi says there is 'no new development' in indirect talks with the US as Saudi-led coalition, Houthis trade attacks.",
+     "published": "2026-11-30T00:00+00:00",
      "image": ""
     },
     {
-     "title": "Why the families of Mexico’s disappeared search its prisons for answers",
-     "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
-     "summary": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
-     "published": "2026-11-29T16:45+00:00",
+     "title": "Pedro Sanchez concedes defeat in Spanish election",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+     "published": "2026-11-29T23:57+00:00",
      "image": ""
     },
     {
-     "title": "Canadian FM: We’re entering this new world in a position of strength",
-     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-     "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
-     "published": "2026-11-29T16:04+00:00",
+     "title": "Spain’s conservative People’s Party celebrates election victory",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+     "published": "2026-11-29T23:19+00:00",
      "image": ""
     },
     {
-     "title": "Israeli settlers assault Spanish journalist as troops stand by",
-     "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-     "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-     "published": "2026-11-29T15:58+00:00",
+     "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+     "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+     "published": "2026-11-29T23:08+00:00",
      "image": ""
     },
     {
-     "title": "Why is India’s main opposition party protesting against Meta?",
-     "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-     "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.",
-     "published": "2026-11-29T15:45+00:00",
+     "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+     "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+     "published": "2026-11-29T22:59+00:00",
      "image": ""
     },
     {
-     "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-     "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
-     "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
-     "published": "2026-11-29T15:33+00:00",
+     "title": "Bukele threatens Haitian gang members if they do not surrender",
+     "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+     "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
+     "published": "2026-11-29T22:18+00:00",
      "image": ""
     },
     {
-     "title": "Argentina loses bid to stop Falkland oil drilling",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-     "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
-     "published": "2026-11-29T15:30+00:00",
+     "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+     "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+     "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+     "published": "2026-11-29T21:14+00:00",
      "image": ""
     }
    ]
@@ -1723,27 +1713,6 @@
      "link": "https://allafrica.com/stories/202611270605.html",
      "summary": "[GroundUp] Under the bill, people arranging an occupation without the owner's consent could face jail time or a R2-million fine",
      "published": "2026-11-27T17:56+00:00",
-     "image": ""
-    },
-    {
-     "title": "South Africa: NHI Survives First Two Constitutional Challenges",
-     "link": "https://allafrica.com/stories/202611270604.html",
-     "summary": "[GroundUp] The court rejected a medical schemes industry challenge and dismissed a Western Cape government challenge",
-     "published": "2026-11-27T17:56+00:00",
-     "image": ""
-    },
-    {
-     "title": "South Africa: Father Launches Silent Campaign Against Gun Violence After Son's Death",
-     "link": "https://allafrica.com/stories/202611270603.html",
-     "summary": "[GroundUp] After losing his 31-year-old son to gun violence a month ago, Lavender Hill resident Mark Nicholson has launched a silent campaign calling for urgent action against shootings in his community.",
-     "published": "2026-11-27T17:55+00:00",
-     "image": ""
-    },
-    {
-     "title": "Zimbabwe: 'I Remain Your Loyal and Obedient Son' - Uebert Angel Pens Letter to Mnangagwa From Remand Prison",
-     "link": "https://allafrica.com/stories/202611270602.html",
-     "summary": "[New Zimbabwe] DETAINED cleric Uebert Angel has apologised to President Emmerson Mnangagwa, declaring himself his \"obedient son\" while distancing himself from threats made by international prophets over his arrest and…",
-     "published": "2026-11-27T17:54+00:00",
      "image": ""
     },
     {
@@ -1768,10 +1737,31 @@
      "image": ""
     },
     {
+     "title": "Mozambique: Mondlane Trial Daily Reports",
+     "link": "https://allafrica.com/stories/202611270425.html",
+     "summary": "[Mozambique News Reports And Clippings] In contrast to previous major trials, there is excellent English reporting of the Venancio Mondlane treason trial, which began Tuesday 17 November. Thus we are not doing our own…",
+     "published": "2026-11-27T13:58+00:00",
+     "image": ""
+    },
+    {
      "title": "Mozambique: Banning a Film of People Saying They Are Powerless Stresses What They Are Saying",
      "link": "https://allafrica.com/stories/202611270424.html",
      "summary": "[Mozambique News Reports And Clippings] The treason trial of Venancio Mondlane is claiming to ask who is responsible for the violence in the post-election demonstrations. The answer from ordinary people filmed in…",
      "published": "2026-11-27T13:57+00:00",
+     "image": ""
+    },
+    {
+     "title": "South Africa: SA Risks Being Benched As World Decides Who Controls the High Seas",
+     "link": "https://allafrica.com/stories/202611270404.html",
+     "summary": "[Daily Maverick] The experienced maritime state will in all likelihood miss the diplomatic opportunity to secure voting rights at the opening of the world's first High Seas Treaty conference in New York in January.",
+     "published": "2026-11-27T13:17+00:00",
+     "image": ""
+    },
+    {
+     "title": "Liberia: Drug Crisis Tops Agenda As Lawyers Gather in Buchanan for Bar Convention",
+     "link": "https://allafrica.com/stories/202611270345.html",
+     "summary": "[Liberian Investigator] BUCHANAN -- Liberia's illicit drug crisis is at the center of the Liberia National Bar Association's 2026 national convention, which opens Friday in Buchanan as the bar's president warns that…",
+     "published": "2026-11-27T12:22+00:00",
      "image": ""
     }
    ]
