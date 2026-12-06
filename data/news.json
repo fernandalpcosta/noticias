@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:28+00:00",
+ "updated": "2026-12-06T02:20+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -33,7 +33,7 @@
  "trending": [
   {
    "topic": "EUA",
-   "sources": 9,
+   "sources": 10,
    "examples": [
     {
      "title": "US military executes Fort Hood attacker by firing squad",
@@ -59,7 +59,33 @@
   },
   {
    "topic": "Fort",
-   "sources": 9,
+   "sources": 7,
+   "examples": [
+    {
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "US executes Fort Hood shooter by military firing squad",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+     "source": "The Guardian"
+    },
+    {
+     "title": "US military executes Fort Hood shooter by firing squad",
+     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+     "source": "France 24"
+    }
+   ]
+  },
+  {
+   "topic": "Hood",
+   "sources": 7,
    "examples": [
     {
      "title": "US military executes Fort Hood attacker by firing squad",
@@ -85,163 +111,33 @@
   },
   {
    "topic": "Hasan",
-   "sources": 9,
-   "examples": [
-    {
-     "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-     "source": "The Guardian"
-    },
-    {
-     "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "source": "France 24"
-    },
-    {
-     "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
-     "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
-     "source": "Le Monde"
-    },
-    {
-     "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
-     "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
-     "source": "El País"
-    }
-   ]
-  },
-  {
-   "topic": "Hood",
-   "sources": 9,
-   "examples": [
-    {
-     "title": "US military executes Fort Hood attacker by firing squad",
-     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "US executes Fort Hood shooter by military firing squad",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-     "source": "The Guardian"
-    },
-    {
-     "title": "US military executes Fort Hood shooter by firing squad",
-     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "source": "France 24"
-    }
-   ]
-  },
-  {
-   "topic": "Nidal",
-   "sources": 9,
-   "examples": [
-    {
-     "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-     "source": "The Guardian"
-    },
-    {
-     "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "source": "France 24"
-    },
-    {
-     "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
-     "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
-     "source": "Le Monde"
-    },
-    {
-     "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
-     "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
-     "source": "El País"
-    }
-   ]
-  },
-  {
-   "topic": "Pakistan",
-   "sources": 7,
-   "examples": [
-    {
-     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Pakistan: Three foreign nationals killed in mine attack",
-     "link": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-     "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-     "source": "France 24"
-    },
-    {
-     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-     "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "topic": "China",
    "sources": 5,
    "examples": [
     {
-     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-     "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-     "source": "Euronews"
-    },
-    {
-     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-     "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Incêndio em túnel mata 26 pessoas na China; veja vídeos",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-em-tunel-mata-26-pessoas-na-china-veja-videos.shtml",
-     "source": "Folha — Mundo"
-    },
-    {
-     "title": "Aided by AI, China is said to have hacked several U.S. agencies",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
-     "source": "The Japan Times"
-    }
-   ]
-  },
-  {
-   "topic": "França",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Food fighters & the French feast police",
-     "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-     "source": "France 24"
-    },
-    {
-     "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
+     "title": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
      "source": "Le Monde"
     },
     {
-     "title": "1926: Célebre pintor impressionista Claude Monet morre na França",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/banco-de-dados/2026/12/1926-celebre-pintor-impressionista-claude-monet-morre-na-franca.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+     "link": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "source": "Euronews"
     },
     {
-     "title": "França reduzirá pela metade vistos de turismo para russos em retaliação à guerra na Ucrânia",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/franca-reduzira-pela-metade-vistos-de-turismo-para-russos-em-retaliacao-a-guerra-na-ucrania.shtml",
-     "source": "Folha — Mundo"
+     "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+     "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+     "source": "El País"
+    },
+    {
+     "title": "El Ejército de EEUU ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial por el tiroteo de Fort Hood",
+     "link": "https://www.eldiario.es/internacional/ejercito-eeuu-ejecuta-nidal-hasan-primer-fusilamiento-militar-segunda-guerra-mundial-tiroteo-fort-hood_1_13719468.html",
+     "source": "elDiario.es"
     }
    ]
   },
   {
    "topic": "Hezbollah",
-   "sources": 4,
+   "sources": 5,
    "examples": [
     {
      "title": "Hezbollah says it is launching political movement to defend its existence",
@@ -266,13 +162,70 @@
    ]
   },
   {
+   "topic": "Nidal",
+   "sources": 5,
+   "examples": [
+    {
+     "title": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
+     "source": "Le Monde"
+    },
+    {
+     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+     "link": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "source": "Euronews"
+    },
+    {
+     "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+     "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+     "source": "El País"
+    },
+    {
+     "title": "El Ejército de EEUU ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial por el tiroteo de Fort Hood",
+     "link": "https://www.eldiario.es/internacional/ejercito-eeuu-ejecuta-nidal-hasan-primer-fusilamiento-militar-segunda-guerra-mundial-tiroteo-fort-hood_1_13719468.html",
+     "source": "elDiario.es"
+    }
+   ]
+  },
+  {
+   "topic": "Pakistan",
+   "sources": 5,
+   "examples": [
+    {
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+     "link": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+     "source": "France 24"
+    }
+   ]
+  },
+  {
    "topic": "Trump",
-   "sources": 4,
+   "sources": 5,
    "examples": [
     {
      "title": "Trump renames California forest after film star John Wayne",
      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
+    },
+    {
+     "title": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
+     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+     "source": "France 24"
     },
     {
      "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
@@ -283,53 +236,100 @@
      "title": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
      "source": "Folha — Mundo"
-    },
-    {
-     "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-     "source": "The Japan Times"
     }
    ]
   },
   {
-   "topic": "Gambia",
-   "sources": 3,
+   "topic": "China",
+   "sources": 4,
    "examples": [
     {
-     "title": "Barrow seeking third term in Gambia's presidential election",
-     "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-     "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+     "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
      "source": "The New York Times"
     },
     {
-     "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
-     "link": "https://allafrica.com/stories/202612050100.html",
+     "title": "China tunnel fire kills 26, world’s deadliest in years",
+     "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+     "source": "The Japan Times"
+    },
+    {
+     "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+     "source": "South China Morning Post"
+    },
+    {
+     "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+     "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "topic": "Rússia",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+     "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+     "source": "NPR"
+    },
+    {
+     "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+     "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+     "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
+     "source": "Euronews"
+    },
+    {
+     "title": "France to slash Russian tourist visas by half in 2027",
+     "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "topic": "Food",
+   "sources": 3,
+   "examples": [
+    {
+     "title": "Food fighters & the French feast police",
+     "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+     "source": "France 24"
+    },
+    {
+     "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+     "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Ghana: Ghana Launches $18.8 Million Reward Programme to Boost Domestic Rice Production, Food Security and Jobs",
+     "link": "https://allafrica.com/stories/202612040629.html",
      "source": "AllAfrica"
     }
    ]
   },
   {
-   "topic": "House",
+   "topic": "França",
    "sources": 3,
    "examples": [
     {
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
+     "title": "Food fighters & the French feast police",
+     "link": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+     "source": "France 24"
     },
     {
-     "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-     "source": "The Japan Times"
+     "title": "França reduzirá pela metade vistos de turismo para russos em retaliação à guerra na Ucrânia",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/franca-reduzira-pela-metade-vistos-de-turismo-para-russos-em-retaliacao-a-guerra-na-ucrania.shtml",
+     "source": "Folha — Mundo"
     },
     {
-     "title": "Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur",
-     "link": "https://allafrica.com/stories/202612050099.html",
-     "source": "AllAfrica"
+     "title": "France to slash Russian tourist visas by half in 2027",
+     "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ]
   }
@@ -344,18 +344,39 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
-     "title": "Greece tax site temporarily taken offline over cyber-attack",
-     "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-     "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-     "published": "2026-12-05T20:16+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+     "published": "2026-12-05T23:09+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
+     "title": "Watch: What we know about attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+     "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+     "published": "2026-12-05T22:59+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg"
     },
     {
      "title": "US military executes Fort Hood attacker by firing squad",
      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-     "published": "2026-12-05T20:08+00:00",
+     "published": "2026-12-05T21:48+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+    },
+    {
+     "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+     "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+     "published": "2026-12-05T20:46+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+    },
+    {
+     "title": "Greece tax site temporarily taken offline over cyber-attack",
+     "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+     "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+     "published": "2026-12-05T20:16+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -372,32 +393,11 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-     "published": "2026-12-05T18:08+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
      "title": "Trump renames California forest after film star John Wayne",
      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
      "published": "2026-12-05T16:59+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
-    },
-    {
-     "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-     "published": "2026-12-05T15:55+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
-    },
-    {
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-     "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-     "published": "2026-12-05T10:04+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
     }
    ]
   },
@@ -409,60 +409,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
+     "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+     "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Police say they have found human remains and part of a surfboard belonging…",
+     "published": "2026-12-06T02:05+00:00",
+     "image": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380"
+    },
+    {
+     "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+     "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony…",
+     "published": "2026-12-06T01:39+00:00",
+     "image": "https://i.guim.co.uk/img/media/f444a7d99fd8dafffd9149faac2a8a42f40a82e1/260_0_2598_2079/master/2598.jpg?width=140&quality=85&auto=format&fit=max&s=3f5c110c608d359fc4bfa542370da326"
+    },
+    {
+     "title": "New York City activists rally against plan to raze and rebuild public housing",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+     "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday…",
+     "published": "2026-12-06T00:43+00:00",
+     "image": "https://i.guim.co.uk/img/media/db89104e725791fbdf34e9f688e605ef73f005aa/219_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=480b4a9d67a79b3be9b7d5745d48e9b4"
+    },
+    {
+     "title": "British businessman released after 18 years’ imprisonment in Dubai",
+     "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+     "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72…",
+     "published": "2026-12-05T23:34+00:00",
+     "image": "https://i.guim.co.uk/img/media/512d627ffbc9046abd6617876c332ffeaaec005e/87_252_1024_819/master/1024.jpg?width=140&quality=85&auto=format&fit=max&s=865711da592237b254f7eea376933837"
+    },
+    {
+     "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+     "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to…",
+     "published": "2026-12-05T22:36+00:00",
+     "image": ""
+    },
+    {
      "title": "Two men die during Channel crossing, taking toll to three in two days",
      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-     "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the…",
-     "published": "2026-12-05T19:55+00:00",
+     "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two…",
+     "published": "2026-12-05T22:01+00:00",
      "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39"
     },
     {
-     "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-     "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal…",
-     "published": "2026-12-05T19:32+00:00",
-     "image": "https://i.guim.co.uk/img/media/4e076fd305de889e5f218510097812cccce7fc3d/188_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=92b72d7767654ab36e362a2e3b6e096e"
+     "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+     "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed…",
+     "published": "2026-12-05T21:27+00:00",
+     "image": "https://i.guim.co.uk/img/media/b44259a63e4b609145645a5679ac13f2535b6c76/476_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d5ee075663c0046f4a9d58779990ff99"
     },
     {
      "title": "US executes Fort Hood shooter by military firing squad",
      "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
      "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others…",
-     "published": "2026-12-05T19:29+00:00",
+     "published": "2026-12-05T21:03+00:00",
      "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=17c233891d6883dd81c7a58a986b2f0f"
-    },
-    {
-     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-     "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and…",
-     "published": "2026-12-05T19:15+00:00",
-     "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a"
-    },
-    {
-     "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-     "summary": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night…",
-     "published": "2026-12-05T19:09+00:00",
-     "image": "https://i.guim.co.uk/img/media/33190d4e8898118e12d5fc2615e5362fde420472/364_0_3561_2848/master/3561.jpg?width=140&quality=85&auto=format&fit=max&s=f5175cf9e637a5c8a97c01804c7c09fb"
-    },
-    {
-     "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-     "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with…",
-     "published": "2026-12-05T19:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/c33589547b8a47df184a5eb2f593454e1118e744/818_119_4092_3274/master/4092.jpg?width=140&quality=85&auto=format&fit=max&s=d46ee94167a36b6ad47069e35645ea2f"
-    },
-    {
-     "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-     "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily…",
-     "published": "2026-12-05T19:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/8766fec1b804411e3bca80f89ffe4cae55789a5c/589_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=7e67fe927e6aa8ea7b727102b6014321"
-    },
-    {
-     "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-     "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an…",
-     "published": "2026-12-05T18:58+00:00",
-     "image": "https://i.guim.co.uk/img/media/31d46c102c9995386f1d656cc5a5f91323912430/321_11_2458_1966/master/2458.jpg?width=140&quality=85&auto=format&fit=max&s=bf4b2809d3171995ac0e7b5d185ec192"
     }
    ]
   },
@@ -473,6 +473,13 @@
    "region": "mundo",
    "url": "https://feeds.npr.org/1004/rss.xml",
    "items": [
+    {
+     "title": "Young Nigerians going off campus and getting online as social media industry booms",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+     "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+     "published": "2026-12-05T22:48+00:00",
+     "image": ""
+    },
     {
      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
@@ -521,13 +528,6 @@
      "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
      "published": "2026-12-04T10:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-     "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
-     "published": "2026-12-04T07:12+00:00",
-     "image": ""
     }
    ]
   },
@@ -539,8 +539,22 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
     {
-     "title": "Pakistan: Three foreign nationals killed in mine attack",
-     "link": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+     "title": "Human remains found after shark attack on surfer in Australia",
+     "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+     "summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
+     "published": "2026-12-06T01:49+00:00",
+     "image": ""
+    },
+    {
+     "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+     "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+     "summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
+     "published": "2026-12-05T22:20+00:00",
+     "image": ""
+    },
+    {
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
      "summary": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
      "published": "2026-12-05T20:01+00:00",
      "image": ""
@@ -578,20 +592,6 @@
      "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
      "summary": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
      "published": "2026-12-05T12:46+00:00",
-     "image": ""
-    },
-    {
-     "title": "AI and economic stagnation reshape employment prospects for youths",
-     "link": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf",
-     "summary": "As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap.",
-     "published": "2026-12-05T12:11+00:00",
-     "image": ""
-    },
-    {
-     "title": "Barrow seeking third term in Gambia's presidential election",
-     "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
-     "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
-     "published": "2026-12-05T10:56+00:00",
      "image": ""
     }
    ]
@@ -639,11 +639,11 @@
      "image": "https://s.france24.com/media/display/a7fd8656-f0c6-11f1-81bb-7347ce762d59/w:1024/p:16x9/EN-20261205-160156-160341-CS.jpg"
     },
     {
-     "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
+     "title": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
      "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
      "summary": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution took place in Texas and was the first…",
      "published": "2026-12-05T16:04+00:00",
-     "image": "https://s.france24.com/media/display/69c717c0-f0c2-11f1-ac3a-3d6b480227b1/w:1024/p:16x9/AP26329118019604.jpg"
+     "image": "https://s.france24.com/media/display/85cd6d82-c644-11f1-b8ef-77317c09f325/w:1024/p:16x9/000-D2NZ3T3.jpg"
     },
     {
      "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
@@ -668,6 +668,20 @@
    "region": "europa",
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
+    {
+     "title": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
+     "summary": "Malgré plusieurs recours présentés devant la justice, l’auteur de l’attentat mortel sur une base militaire du Texas en 2009 a été fusillé par plusieurs soldats, samedi, devant des proches de victimes et des survivants…",
+     "published": "2026-12-06T01:18+00:00",
+     "image": "https://img.lemde.fr/2026/12/05/0/0/8056/4028/644/322/60/0/12f38b9_ftp-1-zzkbgetcg9mi-ff2c75279fee45a2a719ea459aa8a6c7-0-9e63019d6be343e7bbf2970185ccf457.jpg"
+    },
+    {
+     "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+     "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+     "summary": "En visite en Estonie, Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+     "published": "2026-12-05T21:51+00:00",
+     "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/d32a949_ftp-1-z1jdt42jo7zx-285168da2fef46b49697fc9a1932f3c3-0-d30ae16fada24b8a9604062a59a02e7f.jpg"
+    },
     {
      "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
      "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
@@ -709,20 +723,6 @@
      "summary": "Après la journée de « colère populaire », qui a eu lieu vendredi, le mouvement armé pro-iranien annonce un bras de fer avec le gouvernement qui pourrait s’inscrire dans la durée.",
      "published": "2026-12-05T15:30+00:00",
      "image": "https://img.lemde.fr/2026/12/04/1075/0/8192/4096/644/322/60/0/e44f35f_ftp-1-6cdiqfs3ocwk-2026-12-04t150029z-1760125608-rc221pa4g971-rtrmadp-3-lebanon-security-hezbollah-protests.JPG"
-    },
-    {
-     "title": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html",
-     "summary": "Deux membres du renseignement de combat œuvrant dans la région de Donetsk racontent comment elles exploitent les failles de la sécurité opérationnelle russe pour récupérer des informations vitales. Si l’usage de l’IA…",
-     "published": "2026-12-05T15:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/01/549/0/3000/1500/644/322/60/0/93ce7c8_upload-1-h8ocyzsdgsfu-sujet-femmes-soldats-renseignement-2.jpg"
-    },
-    {
-     "title": "« La coopération scientifique et la compréhension mutuelle entre la France et l’Allemagne ne sont pas des suppléments d’âme »",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html",
-     "summary": "A l’heure où l’Europe fait face à des défis majeurs, les réductions budgétaires qui touchent la coopération scientifique entre Paris et Berlin sont inquiétantes, alertent, dans une tribune au « Monde », des responsables…",
-     "published": "2026-12-05T14:30+00:00",
-     "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/7556f68_upload-1-kiluawmwaaki-frame-1551.jpg"
     }
    ]
   },
@@ -734,6 +734,13 @@
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
     {
+     "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+     "link": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "summary": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base.",
+     "published": "2026-12-05T20:40+00:00",
+     "image": ""
+    },
+    {
      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
      "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
      "summary": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations.",
@@ -741,7 +748,7 @@
      "image": ""
     },
     {
-     "title": "Al-Sharaa says Syria is an 'investment opportunity,' as Turkey urges new regional security ownership",
+     "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
      "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
      "summary": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia…",
      "published": "2026-12-05T20:21+00:00",
@@ -781,13 +788,6 @@
      "summary": "Qatar has pledged to continue mediating between Washington and Tehran despite difficulties in reaching a deal, while the UN chief has called for freedom of navigation through Hormuz and stressed that Middle East peace…",
      "published": "2026-12-05T11:59+00:00",
      "image": ""
-    },
-    {
-     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-     "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-     "summary": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy.",
-     "published": "2026-12-05T11:33+00:00",
-     "image": ""
     }
    ]
   },
@@ -799,60 +799,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo | El Celta resiste al dominio azulgrana en el comienzo",
-     "link": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-     "summary": "El árbitro anula un penal que había concedido al Barça después de que el VAR determinara que el contacto de Marcos Alonso sobre Adeyemi no ameritaba castigo",
-     "published": "2026-12-05T20:24+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/4VONAJBOEJIPXJ2OTEFHHYQVJE.jpg?auth=5eda7ae606ad390ea446b61e703a89a094076396e9d427fe2c5c4ecf0a252ccc"
+     "title": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+     "link": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+     "summary": "Un grupo de chavistas lanza piedras contra los vehículos de la caravana y se registraron escaramuzas en la misa que marcó el final del recorrido",
+     "published": "2026-12-06T01:36+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/SWXNNJXYGRBIVLOXNQEMBR6LUU.JPG?auth=3bd464420f45c3192246021c7bea60dd09406c39c3eda0e03c4bb103a98ab47f"
     },
     {
      "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
      "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
      "summary": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar",
-     "published": "2026-12-05T19:23+00:00",
+     "published": "2026-12-05T23:18+00:00",
      "image": "https://imagenes.elpais.com/resizer/v2/YZSDP3CN7JEETL2IRVMCGBJ65M.jpg?auth=3006bfff49f56485751db47350b750b8a592e6ae9fa176f92d7e16a7c2ee2b30"
     },
     {
-     "title": "Un Comité Federal del PSOE de tregua",
-     "link": "https://elpais.com/videos/2026-12-05/un-comite-federal-del-psoe-de-tregua.html",
-     "summary": "El partido ha aprobado por unanimidad la gestora que estará dirigida por Francina Armengol hasta la elección del relevo de Sánchez",
-     "published": "2026-12-05T19:21+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/S6NEKCDCP5AQDIGRSYQ2AUSMIM.jpg?auth=f965e2e02c5900ca7c61ff6f6493f06ab79506ab5d5c8a070f7f04110eefc9a3"
+     "title": "Detenido en el aeropuerto de Madrid el líder de Revuelta, la antigua rama juvenil de Vox",
+     "link": "https://elpais.com/espana/2026-12-05/detenido-en-el-aeropuerto-de-madrid-el-lider-de-revuelta-la-rama-juvenil-de-vox.html",
+     "summary": "Pablo González Gasca, que fue arrestado este viernes por orden de un juzgado de Burgos, ya ha sido puesto en libertad",
+     "published": "2026-12-05T23:14+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/U6JGEJQVVRBLNDPFYBOHYQD3UI.jpg?auth=e7d1982398ef1591dbad9dd82ca701a6653ec10e47628e9bb54da7fbc96828cd"
     },
     {
-     "title": "La figura de Fotyen Tesfay para borrar la sombra del dopaje en el maratón de Valencia",
-     "link": "https://elpais.com/deportes/2026-12-05/la-figura-de-fotyen-tesfay-para-borrar-la-sombra-del-dopaje-en-el-maraton-de-valencia.html",
-     "summary": "La atleta etíope aspira a romper el récord del mundo de la prueba en poder de una atleta keniana suspendida tres años",
-     "published": "2026-12-05T19:15+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/JB4CESIOJVDAXONL5FF5U3K7L4.jpg?auth=229328ccfc3af79cf9efa6eeb12bf1df1981938dc2c9197f434a5331eede6ae9"
+     "title": "Los meritorios del Barça se reivindican goleando al Celta",
+     "link": "https://elpais.com/deportes/futbol/2026-12-05/los-meritorios-del-barca-se-reivindican-goleando-al-celta.html",
+     "summary": "Los azulgrana reafirman su liderato con tantos de Gavi, Gordon y Raphinha, que marcó dos, en un partido disputado a la velocidad de Adeyemi, sustituto de Lamine",
+     "published": "2026-12-05T22:55+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/UYRD7K7KCJEFNBCZ2DOWMBXZDM.jpg?auth=d257f00493b7ff8d743fa45b9109cb095dd7c83a1a4384a2fbd16354d6d13fb1"
     },
     {
-     "title": "Los hinchas del Manchester United intentan boicotear el partido de Premier League",
-     "link": "https://elpais.com/deportes/futbol/2026-12-05/los-hinchas-del-manchester-united-intentan-boicotear-el-partido-de-premier-league.html",
-     "summary": "El equipo de Pochettino se impone al Coventry (3-1) tras una manifestación que retrasa dos horas el inicio del encuentro",
-     "published": "2026-12-05T19:08+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/6BBZC4NR6VNOFNFEWJMFQIQDK4.jpg?auth=56ea5b3437de34d6ad7dd0c93cc4ee3f70b1f9665c79fd6ff57788186e22cd63"
+     "title": "La Real Sociedad agranda su nubarrón ante el Villarreal y ya encadena cinco derrotas seguidas",
+     "link": "https://elpais.com/deportes/futbol/2026-12-05/la-real-sociedad-agranda-su-nubarron-a-domicilio-ante-el-villarreal.html",
+     "summary": "La solidez del equipo de Castellón noquea a un rival que ha perdido sus últimos cuatro partidos de Liga más otro en la Europa League",
+     "published": "2026-12-05T20:53+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/LBTI35F3AVNQHD3JYI3I4NTAGU.jpg?auth=50bdd4180099a0b37074d4ebc1e2a41211e2deca919f21604e68e9375cdaa91f"
     },
     {
-     "title": "Un grupo insurgente baluchí mata a ocho personas y toma decenas de rehenes en una mina en Pakistán",
-     "link": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
-     "summary": "Las fuerzas de seguridad han rescatado a más de 950 personas en un operativo en el que los siete atacantes han sido abatidos y un soldado ha perdido la vida",
-     "published": "2026-12-05T18:46+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/FRPLNF47T5KXHGX3F4JV6DQAHU.jpg?auth=6d475695853c971d1309988cde1c4779297985ce61728edd0151db9a477653b0"
+     "title": "Siete migrantes desaparecidos en Canarias tras saltar al agua desde la embarcación para llegar a la costa",
+     "link": "https://elpais.com/espana/2026-12-05/siete-migrantes-desaparecidos-en-canarias-tras-saltar-al-agua-desde-la-embarcacion-para-llegar-a-la-costa.html",
+     "summary": "Al menos 389 personas han llegado este sábado a las islas a falta del recuento de dos cayucos en El Hierro",
+     "published": "2026-12-05T20:52+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/XDYUUE62BRPD5NPKMEUQE33YCI.jpg?auth=96f22a88a476aec30082c2088d703186684c908486d0a1116bd33759a1c3aa90"
     },
     {
-     "title": "Archivada la causa por prevaricación contra los dos cargos de Ayuso autores de los protocolos para residencias",
-     "link": "https://elpais.com/espana/madrid/2026-12-05/archivada-la-causa-por-prevaricacion-contra-los-dos-cargos-de-ayuso-autores-de-los-protocolos-para-residencias.html",
-     "summary": "El juez que los investigaba por ese delito tampoco aprecia homicidio imprudente o discriminación en el acceso a la sanidad en la muerte de una mujer de 88 años que no fue hospitalizada",
-     "published": "2026-12-05T18:41+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/JXEA5XH66RE7TPSHYQDMZ6HIU4.jpg?auth=63e028bda678d086bc29c59ce611069c9a824045eb506dd5948c0ac7cfbfd1db"
+     "title": "Sueldazo de la ONCE: comprobar sorteo del sábado 5 de diciembre",
+     "link": "https://elpais.com/sorteos/2026-12-05/sueldazo-de-la-once-comprobar-sorteo-del-sabado-5-de-diciembre.html",
+     "summary": "Los premios del Sueldazo Fin de Semana se componen de 8 categorías de premios, cuya cuantía es fija para cada sorteo",
+     "published": "2026-12-05T20:29+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/AEXY6CQB7VGIXFEVATKXIE3MAQ.png?auth=f0bb26a4f8fcb3059d1193254048e383d7d5f80910b124b9cbb9cfca626785da"
     },
     {
-     "title": "Los Mossos detienen a un hombre por la muerte de una mujer en L’Hospitalet de Llobregat",
-     "link": "https://elpais.com/espana/catalunya/2026-12-05/los-mossos-detienen-a-un-hombre-por-la-muerte-de-una-mujer-en-lhospitalet-de-llobregat.html",
-     "summary": "La policía catalana investiga la participación de este hombre de 47 años en un posible homicidio",
-     "published": "2026-12-05T18:28+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/5RE7OT3XIRBTLJMZS56ZKXQKR4.jpg?auth=6fa0199217d8c87518fd20de3897496e90e1ff711ec80ff9cd721385ea60b63e"
+     "title": "Muere el piloto de una avioneta tras despegar del aeródromo oscense de Benabarre",
+     "link": "https://elpais.com/espana/2026-12-05/muere-el-piloto-de-una-avioneta-tras-despegar-del-aerodromo-oscense-de-benabarre.html",
+     "summary": "La zona presentaba niebla densa y la Guardia Civil ha precisado del uso de drones para localizar el aparato",
+     "published": "2026-12-05T20:24+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/3BAV6RAVF5BE7BW6RSENWDTXJE.jpeg?auth=62bf414d9a6ce096dbabd0b89a6a5ce4226244a564128ee410298e7cc737b055"
     }
    ]
   },
@@ -864,60 +864,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "El Ejército de EE.UU. ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
-     "link": "https://www.lavanguardia.com/internacional/20261205/11701822/ejercito-ee-uu-ejecuta-nidal-hasan-primer-peloton-fusilamiento-militar-segunda-guerra-mundial.html",
-     "summary": "Hasan fue el autor del tiroteo masivo de la base militar de Fort Hood (Texas), donde mató a 13 personas e hirió a otras 32 en el 2009",
-     "published": "2026-12-05T19:28+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1401a9e2272.r_d.2143-1498-0.jpeg"
+     "title": "El consuelo en tiempos de Vox",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701769/consuelo-tiempos-vox.html",
+     "summary": "Dime con quién andas... Votar por Vox es votar por Trump, por Putin, por Netanyahu y por Milei",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b1439a70ea85.jpeg"
     },
     {
-     "title": "Moscardo tiene roto el ligamento cruzado anterior y se pierde la temporada",
-     "link": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261205/11701819/moscardo-roto-ligamento-cruzado-anterior-pierde-temporada.html",
-     "summary": "El centrocampista brasileño se lesionó de gravedad en Mendizorroza",
-     "published": "2026-12-05T19:24+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b145cc5bf27c.r_d.3211-4041-1025.jpeg"
+     "title": "La primera decisión",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701774/primera-decision.html",
+     "summary": "El primer acuerdo de un presidente es crucial, porque resulta un mensaje al país",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b143d0840c85.jpeg"
     },
     {
-     "title": "Muere el piloto de una avioneta poco después de despegar en Benabarre",
-     "link": "https://www.lavanguardia.com/local/aragon/20261205/11701812/muere-piloto-avioneta-poco-despegar-benabarre.html",
-     "summary": "El personal del aeródromo escuchó un fuerte ruido y avisó al 112",
-     "published": "2026-12-05T19:04+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b145fd49ab71.r_d.619-283-3975.jpeg"
+     "title": "Pedro y el lobo",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701757/pedro-lobo.html",
+     "summary": "Los gritos de auxilio de Sánchez no movilizaron a tantos vecinos como para no poner en riesgo al rebaño",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b143484172f1.jpeg"
     },
     {
-     "title": "Eder Sarabia, una revolución cada día",
-     "link": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261205/11701804/eder-sarabia-revolucion-cada-dia-espanyol.html",
-     "summary": "El técnico demuestra que la plantilla perica se adapta a un fútbol dominador: sigue invicto y 19 jugadores han sido titulares ya",
-     "published": "2026-12-05T18:47+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b1458d6e65fd.jpeg"
+     "title": "¿Cuándo nos vemos?",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701739/cuando-vemos.html",
+     "summary": "Lo que más echo de menos de ver a menudo a alguien es poder hablar de una tontería",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b142eddb2e84.jpeg"
     },
     {
-     "title": "Cunha y Fernandes alivian el enfado en el Manchester United",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261205/11701787/cunha-fernandes-alivian-enfado-manchester-united.html",
-     "summary": "La bronca de los aficionados en Carrington, donde bloquearon la salida del equipo, retrasó una hora y media el partido, que se saldó con triunfo de los 'red devils' gracias a los goles del brasileño y el portugués",
-     "published": "2026-12-05T18:34+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14531d72ce3.r_d.3831-1261-1154.jpeg"
+     "title": "Otra política exterior",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701738/politica-exterior.html",
+     "summary": "El nuevo gobierno deberá mejorar las relaciones con EE.UU. y con Israel y habrá más firmeza con Marruecos",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b142e94554ce.jpeg"
     },
     {
-     "title": "FC Barcelona - Celta: Flick da descanso a Raphinha y Pedri, y recupera a Fermín (21.00 h)",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261205/11701746/barcelona-celta-laliga-ea-sports-partido-futbol-hoy-en-directo.html",
-     "summary": "11 FC Barcelona: Joan García; Koundé, Eric García, Cubarsí, Cancelo; Gavi, Rodri; Adeyemi, Fermín, Gordon; Gabriel Jesús",
-     "published": "2026-12-05T18:30+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11ae296baef.r_d.2136-680-0.jpeg"
+     "title": "Insultar es cosa del pasado",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701759/insultar-cosa-pasado.html",
+     "summary": "La derecha ha practicado la estrategia de eliminación del rival o del diferente",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b143721e03c6.jpeg"
     },
     {
-     "title": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet",
-     "link": "https://www.lavanguardia.com/local/baix-llobregat/20261205/11701790/mossos-detienen-hombre-relacionado-muerte-mujer-l-hospitalet.html",
-     "summary": "El aviso del cuerpo sin vida se ha recibido sobre las 10,00 horas",
-     "published": "2026-12-05T18:04+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/02/12/65ca61688b665.r_d.2136-1424-0.jpeg"
+     "title": "Amores tardíos",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701758/amores-tardios.html",
+     "summary": "“Encontrarla fue como hallar un anillo de oro en una gran playa”, escribió Rubartelli sobre Veruschka",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b143523b24c1.jpeg"
     },
     {
-     "title": "España se repone en el Europeo tras arrollar a Grecia (33-21)",
-     "link": "https://www.lavanguardia.com/deportes/otros-deportes/20261205/11701786/espana-repone-europeo-arrollar-grecia-33-21.html",
-     "summary": "'Las Guerreras' necesitan superar o empatar a Turquía en la última jornada para superar la liguilla",
-     "published": "2026-12-05T17:49+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/05/6b144e04afe69.jpeg"
+     "title": "La monja",
+     "link": "https://www.lavanguardia.com/opinion/20261206/11701770/monja.html",
+     "summary": "Sor Lucía Caram es un despertar a la fuerza contra el olvido de lo más urgente",
+     "published": "2026-12-05T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/24/6b055fc7d3b18.png"
     }
    ]
   },
@@ -928,6 +928,27 @@
    "region": "espanha",
    "url": "https://www.eldiario.es/rss/",
    "items": [
+    {
+     "title": "Del museo al lineal: por qué nos obsesiona visitar supermercados cuando viajamos",
+     "link": "https://www.eldiario.es/viajes/museo-lineal-obsesiona-visitar-supermercados-viajamos_1_13717914.html",
+     "summary": "Si los monumentos y galerías nos muestran lo que un país quiere enseñar, en las estanterías de los comercios de alimentación locales se revela su auténtica realidad 'Urbanalización' o por qué todos los centros de ciudad…",
+     "published": "2026-12-05T20:51+00:00",
+     "image": "https://static.eldiario.es/clip/38383c17-3055-4809-b1c2-422954cd1461_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "title": "¿Qué se considera un coche fabricado en Europa? Los límites del 'Made in Europe' dividen a la UE y a la industria",
+     "link": "https://www.eldiario.es/motor/sector_y_mercado/considera-coche-fabricado-europa-limites-made-in-europe-dividen-ue-industria_1_13716777.html",
+     "summary": "España se alinea con Francia para rechazar la petición de otros países de que los vehículos y los componentes fabricados en otros países aliados como Japón y Corea tengan el mismo trato que los producidos en la UE en la…",
+     "published": "2026-12-05T20:51+00:00",
+     "image": "https://static.eldiario.es/clip/388ec593-f899-444b-9afb-c50e76799bf5_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
+     "title": "Detenido en el aeropuerto de Madrid el líder de Revuelta, antigua rama juvenil de Vox",
+     "link": "https://www.eldiario.es/castilla-y-leon/politica/detenido-aeropuerto-barajas-lider-revuelta-antigua-rama-juvenil-cercana-vox_1_13719532.html",
+     "summary": "Pablo González Gasca quedó en libertad poco después de informarle de su situación judicial por un juicio que se celebró sin él tras haber intentado entregarle una citación varias veces Vox conocía las presuntas…",
+     "published": "2026-12-05T20:25+00:00",
+     "image": "https://static.eldiario.es/clip/4b49674a-b220-4d4a-a9ad-3958251e41bb_16-9-discover-aspect-ratio_default_0.jpg"
+    },
     {
      "title": "Muere un piloto al estrellarse su avioneta en el aeródromo de Benabarre (Huesca)",
      "link": "https://www.eldiario.es/aragon/muere-piloto-estrellarse-avioneta-aerodromo-benabarre-huesca_1_13719521.html",
@@ -962,27 +983,6 @@
      "summary": "Un 65% de la población gazatí vive en tiendas de campaña o refugios improvisados, según la ONU. Israel bloquea desde hace más de un año la entrada de caravanas que protegerían mejor a los habitantes de la Franja Las…",
      "published": "2026-12-05T18:15+00:00",
      "image": "https://static.eldiario.es/clip/ff95002b-392f-47a7-860f-84e34487fa02_16-9-discover-aspect-ratio_default_0_x841y518.jpg"
-    },
-    {
-     "title": "Salvamento busca a siete ocupantes de una neumática que se lanzaron al mar al avistar Gran Canaria",
-     "link": "https://www.eldiario.es/canariasahora/migraciones/salvamento-busca-siete-ocupantes-neumatica-lanzaron-mar-avistar-gran-canaria_1_13719398.html",
-     "summary": "Las personas a las que se trata de localizar viajaban en la neumática junto a otras 23, que sí han sido rescatadas. Según el relato de los supervivientes, la embarcación, que partió de Marruecos, quedó a la deriva y…",
-     "published": "2026-12-05T17:15+00:00",
-     "image": "https://static.eldiario.es/clip/ebd8d824-f1e4-4118-b275-ed2649d9bb13_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "title": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\"",
-     "link": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
-     "summary": "La presidenta de la gestora del PSOE pidió al final de la reunión y a puerta cerrada no buscar adversarios dentro del partido, reclamó “sinceridad” a sus compañeros y dar respuesta a los votantes socialistas…",
-     "published": "2026-12-05T16:28+00:00",
-     "image": "https://static.eldiario.es/clip/9f21a21a-b6b4-4150-a2d8-17e56d3f33c4_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "title": "Ayuso se cuela en la Navidad de Urda tras la tragedia ferroviaria, que ya tenía sus propias actividades para estas fiestas",
-     "link": "https://www.eldiario.es/castilla-la-mancha/politica/ayuso-cuela-navidad-urda-tragedia-ferroviaria-tenia-propias-actividades-fiestas_1_13719256.html",
-     "summary": "La presidenta madrileña lleva a la localidad toledana un belén, el Árbol de los Deseos y un concierto de coros bajo la iniciativa 'De Sol a Urda en Navidad': \"Algo teníamos que hacer para recordar que la vida sigue\". La…",
-     "published": "2026-12-05T16:07+00:00",
-     "image": "https://static.eldiario.es/clip/2a523d32-5ca3-4a29-85a2-ccacb9e713a4_16-9-discover-aspect-ratio_default_0.jpg"
     }
    ]
   },
@@ -994,18 +994,18 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
     {
-     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-     "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
-     "published": "2026-12-05T18:50+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
-    },
-    {
      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-     "published": "2026-12-05T17:13+00:00",
+     "published": "2026-12-05T23:31+00:00",
      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+     "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+     "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+     "published": "2026-12-05T22:08+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
     },
     {
      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
@@ -1124,60 +1124,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "10 beneficios de andar en bicicleta para el corazón, los músculos y la salud mental",
-     "link": "https://www.infobae.com/salud/ciencia/2026/12/05/10-beneficios-de-andar-en-bicicleta-para-el-corazon-los-musculos-y-la-salud-mental/",
-     "summary": "La actividad puede mejorar la capacidad cardiorrespiratoria, reducir el tiempo sedentario y sumarse a una rutina de prevención y bienestar",
-     "published": "2026-12-05T20:27+00:00",
-     "image": "https://www.infobae.com/resizer/v2/K5KOYY7AFJBABH2MKYLPY7HVJQ.png?auth=2e40075aaa5a566f8871ed09b71405f3edbc195b9c0d390c713a8f66d3c61872&smart=true&width=2752&height=1536"
+     "title": "¿Qué pasó con Rodrigo Tapari? Su estado de salud y por qué fue operado de emergencia en Argentina",
+     "link": "https://www.infobae.com/peru/2026/12/06/que-paso-con-rodrigo-tapari-su-estado-de-salud-y-por-que-fue-operado-de-emergencia-en-argentina/",
+     "summary": "El cantante argentino fue intervenido por una apendicitis que había provocado una fisura y peritonitis. Sus fans peruanos le enviaron mensajes de apoyo.",
+     "published": "2026-12-06T02:13+00:00",
+     "image": "https://www.infobae.com/resizer/v2/7XXQAUPBRBHUDF5WN7WGPB44P4.jpg?auth=3596273cf03aae7da66d06d5f35db4e30bb58718ddc1e5d3465ba8746f5e69e5&smart=true&width=1920&height=1080"
     },
     {
-     "title": "En medio de un tenso clima, Pochettino consiguió su primera victoria con Manchester United: “No es una situación agradable”",
-     "link": "https://www.infobae.com/deportes/2026/12/05/en-medio-de-un-tenso-clima-pochettino-consiguio-su-primera-victoria-con-manchester-united-no-es-una-situacion-agradable/",
-     "summary": "Los Diablos Rojos vencieron 3-1 a Coventry City y, aunque siguen en la zona de descenso en la Premier League, pudieron cortar una racha negativa. En la previa, los hinchas demoraron el inicio del partido con una protesta",
-     "published": "2026-12-05T20:25+00:00",
-     "image": "https://www.infobae.com/resizer/v2/7HA5JHUDPJCXZL5WAU32DHWDLY.JPG?auth=8b4dcfb11e8634ef612269dd3348eaf3fffe57fc6b12b5f7e05079aced62673c&smart=true&width=4333&height=2437"
+     "title": "Alianza Lima vs Universitario EN VIVO HOY 2-0: punto a punto del partidazo por fecha 8 de la Liga Peruana de Vóley 2026-27",
+     "link": "https://www.infobae.com/peru/deportes/2026/12/05/alianza-lima-vs-universitario-en-vivo-hoy-punto-a-punto-partido-fecha-8-liga-peruana-de-voley-2026-2027-resumen-resultado/",
+     "summary": "Las ‘blanquiazules’ y las ‘pumas’ chocarán en un decisivo duelo por los primeros lugares del torneo nacional. Será el último ensayo de las tricampeonas de cara al Mundial de Clubes. Sigue las incidencias del partidazo",
+     "published": "2026-12-06T02:12+00:00",
+     "image": "https://www.infobae.com/resizer/v2/PJ6SC73JNNAQJPEHFYGQ4JEAKM.jpg?auth=b52f51b3676da25e43db7f1f50f24fafd16b7442412549d60506782950fb2c0f&smart=true&width=1920&height=1080"
     },
     {
-     "title": "México vs Estados Unidos EN VIVO: La Selección Mexicana inicia perdiendo el partido 1-0",
-     "link": "https://www.infobae.com/mexico/deportes/2026/12/04/mexico-vs-estados-unidos-cuando-a-que-hora-y-donde-ver-en-vivo-el-partido-por-el-tercer-lugar-del-campeonato-concacaf-w-2026/",
-     "summary": "Las dirigdas por Pedro López quieren cerrar el año con una victoria, pero en frente se toparán con una de las selecciones más poderosas del mundo",
-     "published": "2026-12-05T20:25+00:00",
-     "image": "https://www.infobae.com/resizer/v2/HD62UBSI4ZAUFI5GKRYA2MQGTA.png?auth=1bf525d9d7adb0a46671cc52c6b5a9147a4e216d0aacf053a2aeb51809831020&smart=true&width=2752&height=1536"
+     "title": "Ejército envía 100 soldados de Lima a Piura ante las inundaciones y para reforzar la atención de emergencias",
+     "link": "https://www.infobae.com/peru/2026/12/06/ejercito-envia-100-soldados-de-lima-a-piura-ante-las-inundaciones-y-para-reforzar-la-atencion-de-emergencias/",
+     "summary": "Los efectivos se incorporarán temporalmente a las unidades militares de la región para apoyar en la evacuación de aguas acumuladas y la asistencia a la población, mientras parte del personal cumple labores de resguardo…",
+     "published": "2026-12-06T02:08+00:00",
+     "image": "https://www.infobae.com/resizer/v2/QE4LB4O7NZFU7ESOZAQAJE73LM.jpeg?auth=6f8d73bfe406f37a25592f21b9113a26cade29b4d535c1589ce7d00a9cf2ceef&smart=true&width=1599&height=899"
     },
     {
-     "title": "Argentina empieza a ser un “player” global en el negocio del gas: detenta los dos mayores proyectos de GNL flotantes del mundo",
-     "link": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
-     "summary": "En base a datos de la Agencia Internacional de Energía y la Unión Internacional del Gas, Infobae compiló los 8 mayores proyectos mundiales de esta tecnología, que recibió un impulso geopolítico. El factor Descalzi, la…",
-     "published": "2026-12-05T20:24+00:00",
-     "image": "https://www.infobae.com/resizer/v2/537TVUGHLFCRTA5QEWVWCVMSC4.jpeg?auth=3b41446b6bcf35020b58fa26e1577a4e3c84a60f1d0f3e90d876cb7dc033289d&smart=true&width=1280&height=853"
+     "title": "De la Espriella comparó a Juliana Guerrero con el ‘zar de la contratación’ Emilio Tapia: “Esta señora debe estar en una cárcel”",
+     "link": "https://www.infobae.com/colombia/2026/12/06/de-la-espriella-comparo-a-juliana-guerrero-con-el-zar-de-la-contratacion-emilio-tapia-esta-senora-debe-estar-en-una-carcel/",
+     "summary": "El jefe de Estado hizo una reflexión sobre el liderazgo de los antovalores en la sociedad, y afirmó que la joven exfuncionaria representa la “inversión moral”. Cuestionó su presencia en algunos eventos siendo una…",
+     "published": "2026-12-06T02:06+00:00",
+     "image": "https://www.infobae.com/resizer/v2/BUBQXTBTYBBHDP6ALODW2WAZ2I.png?auth=ca5f980203ccce3a48bb83e8bab88e315e099367b82d3351246854d885014dc3&smart=true&width=1920&height=1080"
     },
     {
-     "title": "EN VIVO | Clima CDMX y resto de México hoy sábado 5 de diciembre: ¿qué alcaldías tendrán temperaturas de 4 grados?",
-     "link": "https://www.infobae.com/mexico/2026/12/05/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-sabado-5-de-diciembre-que-alcaldias-tendran-temperaturas-de-4-grados/",
-     "summary": "Durante este sábado, se pronostican intervalos de chubascos (de 5 a 25 milímetros mm) en Sonora, Chihuahua, Chiapas, Campeche y Quintana Roo; lluvias aisladas (de 0.1 a 5 mm) en Baja California Sur, Sinaloa, Durango…",
-     "published": "2026-12-05T20:24+00:00",
-     "image": "https://www.infobae.com/resizer/v2/4RAEYZ3GZJEFPHIBOTMWBYWIXA.jpg?auth=c2381f2110ec0dacc01b35a7109b0bd565c6e259e6d5bf5f4d42f13ab7ea760e&smart=true&width=1920&height=1080"
+     "title": "Jefferson Farfán y su emotivo mensaje a Aldo Corzo tras anunciar su retiro: “La amistad está por encima de cualquier rivalidad”",
+     "link": "https://www.infobae.com/peru/deportes/2026/12/06/jefferson-farfan-y-su-emotivo-mensaje-a-aldo-corzo-tras-anunciar-su-retiro-la-amistad-esta-por-encima-de-cualquier-rivalidad/",
+     "summary": "El ídolo de Alianza Lima le dedicó algunas palabras al referente de Universitario tras confirmarse que colgará los botines luego de las finales de la Liga 1 2026",
+     "published": "2026-12-06T02:06+00:00",
+     "image": "https://www.infobae.com/resizer/v2/KYGDFELEXJGKXBOFZNDR37Z4DQ.jpg?auth=a9d80ff0ee2be827f19c8b05446fde994248597c840c567bef84e93e17aa55a9&smart=true&width=1201&height=629"
     },
     {
-     "title": "Karim López podría regresar a México para enfrentar a Capitanes: cuándo y dónde jugaría",
-     "link": "https://www.infobae.com/mexico/deportes/2026/12/05/karim-lopez-podria-regresar-a-mexico-para-enfrentar-a-capitanes-cuando-y-donde-jugaria/",
-     "summary": "Después de sumar experiencia en la NBA G League y tener sus primeras apariciones con Memphis Grizzlies, el alero podría reencontrarse con la afición nacional",
-     "published": "2026-12-05T20:23+00:00",
-     "image": "https://www.infobae.com/resizer/v2/AARZN7OHEJH7PLUAE7ZIV46HKE.JPG?auth=5938b98735287643ad58018d280cf6e27ff5b434bf04da2bd64ed6ecbc4ad333&smart=true&width=3791&height=2475"
+     "title": "El director de la CIA advirtió a las autoridades de Cuba que podrían enfrentarse a una operación similar a la de Venezuela",
+     "link": "https://www.infobae.com/estados-unidos/2026/12/06/el-director-de-la-cia-advirtio-a-las-autoridades-de-cuba-que-podrian-enfrentarse-a-una-operacion-similar-a-la-de-venezuela/",
+     "summary": "El jefe de la agencia John Ratcliffe participó del Foro de Defensa Nacional Reagan en Simi Valley, California y reveló detalles de su reunión de mayo con altos mandos de la dictadura cubana",
+     "published": "2026-12-06T02:05+00:00",
+     "image": "https://www.infobae.com/resizer/v2/6JPN2XBIYBASVKOV2GR5OZLUJ4.JPG?auth=b5813d7e49f925cc342b27f3edff95692b2efe460f02cd396734cadca0f148ff&smart=true&width=3737&height=2491"
     },
     {
-     "title": "Lluvias dejan casas inhabitables en Piura: adultos mayores pierden sus hogares y piden ayuda urgente",
-     "link": "https://www.infobae.com/peru/2026/12/05/lluvias-dejan-casas-inhabitables-en-piura-adultos-mayores-pierden-sus-hogares-y-piden-ayuda-urgente/",
-     "summary": "En el asentamiento humano La Molina II, varias viviendas construidas con calaminas, palos y adobe cedieron ante las precipitaciones",
-     "published": "2026-12-05T20:23+00:00",
-     "image": "https://www.infobae.com/resizer/v2/YS4VC54AZBEKPNMDHGFMKAQFXI.jpeg?auth=8b08a57b5c25463dfc2347ecb1e6b27b4517277a99df4dd422935e585ee599f3&smart=true&width=2048&height=1536"
+     "title": "Sofía Martínez reveló la situación de acoso que sufrió cuando un hincha quiso tocarla: \"Me estás agarrando desde hoy\"",
+     "link": "https://www.infobae.com/teleshow/2026/12/06/sofia-martinez-revelo-la-situacion-de-acoso-que-sufrio-cuando-un-hincha-quiso-tocarla-me-estas-agarrando-desde-hoy/",
+     "summary": "Mientras recorría los alrededores de la cancha junto a su camarógrafo, la conductora advirtió un contacto físico sin consentimiento y reaccionó de inmediato",
+     "published": "2026-12-06T02:05+00:00",
+     "image": "https://www.infobae.com/resizer/v2/XOOEJHEHD5FSNC5MNZY2ZNPUXM.jpg?auth=d21206508745c28657f2750bc8d2662a267028b995e52482d3b3bc54ed895dbb&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Clínica trans en León enfrenta posible cierre por trámites pendientes; colectivos acusan presión de grupos antiderechos",
-     "link": "https://www.infobae.com/mexico/2026/12/05/clinica-trans-en-leon-enfrenta-posible-cierre-por-tramites-pendientes-colectivos-acusan-presion-de-grupos-antiderechos/",
-     "summary": "La clínica Massclinik anunció el traslado temporal de sus servicios a “espacios seguros”",
-     "published": "2026-12-05T20:23+00:00",
-     "image": "https://www.infobae.com/resizer/v2/NJDT5YIJTZEYNMDGQSQLTPKOUM.png?auth=b2546ddfc2aa15ddda525cff264b344bddcdde7e17494878a5140f95f3efae04&smart=true&width=1408&height=768"
+     "title": "Deportivo Cali vs. América - EN VIVO cuadrangulares Liga BetPlay: partido detenido en Palmaseca por fuertes lluvias",
+     "link": "https://www.infobae.com/colombia/deportes/2026/12/05/deportivo-cali-vs-america-en-vivo-cuadrangulares-liga-betplay-minuto-a-minuto-del-clasico-vallecaucano/",
+     "summary": "Los \"Diablos Rojos\" ya no dependen de sí mismos para llegar a la final del fútbol colombiano y además de estar obligado a ganar el duelo ante el \"Azucarero\", debe esperar que Millonarios ceda ante Bucaramanga",
+     "published": "2026-12-06T02:05+00:00",
+     "image": "https://www.infobae.com/resizer/v2/P2ZFTKSIBFGUJKC2RUY2VJ57QY.jpg?auth=eb1c7b9889723eca576ba1e21c79eb81df11ba530efb905e28547fb39ce2e0f0&smart=true&width=1200&height=675"
     }
    ]
   },
@@ -1189,59 +1189,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "A cidade sem judeus",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/a-cidade-sem-judeus.shtml",
-     "summary": "Já desde William Shirer, historiadores e jornalistas que cobriram a Segunda Guerra Mundial observaram que o antissemitismo dos austríacos era mais intenso do que entre os alemães. Hitler , nunca é demais lembrar, era…",
-     "published": "2026-12-05T20:20+00:00",
+     "title": "Ed Sheeran faz show em São Paulo após crise na turnê com ato pró-Palestina",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ed-sheeran-faz-show-em-sao-paulo-apos-crise-na-turne-com-ato-pro-palestina.shtml",
+     "summary": "O cantor britânico Ed Sheeran estreou a Loop Tour em São Paulo neste sábado (5), no Nubank Parque, com ingressos esgotados. O repertório foi um compilado dos grandes sucessos do artista e de algumas músicas do disco…",
+     "published": "2026-12-06T02:10+00:00",
      "image": ""
     },
     {
-     "title": "'Only Murders in the Building': o que ver na TV e no streaming nesta semana",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/only-murders-in-the-building-o-que-ver-na-tv-e-no-streaming-nesta-semana.shtml",
-     "summary": "Poucas séries atraem tantos nomes de peso quanto \" Only Murders in the Building \". Nos novos episódios, Steve Martin , Martin Short e Selena Gomez deixam Nova York rumo a Londres para investigar o assassinato de Cinda…",
-     "published": "2026-12-05T20:00+00:00",
+     "title": "CVM chega aos 50 anos sob sombra do caso Master e com orçamento inédito",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cvm-chega-aos-50-anos-sob-sombra-do-caso-master-e-com-orcamento-inedito.shtml",
+     "summary": "A CVM (Comissão de Valores Mobiliários) chega aos 50 anos sob críticas de falta de atenção ao caso do Banco Master e com um orçamento inédito para contratar e reestruturar operações, garantido por decisão do ministro do…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "1926: Célebre pintor impressionista Claude Monet morre na França",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/banco-de-dados/2026/12/1926-celebre-pintor-impressionista-claude-monet-morre-na-franca.shtml",
-     "summary": "O pintor francês Claude Monet, notável representante do movimento impressionista, morreu neste domingo (5), aos 86 anos, em Giverny, na Normandia, no norte da França (o artista sofria de uma doença pulmonar). Leia mais…",
-     "published": "2026-12-05T20:00+00:00",
+     "title": "Integração de modais e frota renovada impulsionam transporte ferroviário no país",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/sobre-trilhos/2026/12/integracao-de-modais-e-frota-renovada-impulsionam-transporte-ferroviario-no-pais.shtml",
+     "summary": "Em meio à projeção de expansão do setor ferroviário, o transporte de cargas sobre trilhos ganha tração com um aporte de R$ 200 milhões na compra de 219 vagões para reforçar duas malhas e uma parceria logística que…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Amazonas nega ao STF omissão em combate a poluição por queimadas",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/amazonas-nega-ao-stf-omissao-em-combate-a-poluicao-por-queimadas.shtml",
-     "summary": "O Governo do Amazonas negou estar se omitindo no combate às queimadas e no atendimento à população afetada pela poluição do ar por elas provocadas. Leia mais (12/05/2026 - 16h55)",
-     "published": "2026-12-05T19:55+00:00",
+     "title": "Críticas à vitória de arquitetos paulistas em concurso de Fortaleza ecoam bairrismo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/criticas-a-vitoria-de-arquitetos-paulistas-em-concurso-de-fortaleza-ecoam-bairrismo.shtml",
+     "summary": "[RESUMO] Para os autores, a reação estridente à escolha da proposta de um escritório paulista no concurso de arquitetura para a implementação de um centro cultural da UFC (Universidade Federal do Ceará) expressa o apego…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "O menos que humano entre nós",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/muniz-sodre/2026/12/o-menos-que-humano-entre-nos.shtml",
-     "summary": "O renomado dicionário de Cambridge escolheu \"humano\" como palavra do ano . Do latim \"humanus\" e, com alcance mais originário, de \"humus\" (terra, chão), essa palavra se celebra no Ocidente como existência caracterizada…",
-     "published": "2026-12-05T19:45+00:00",
+     "title": "Irã confisca bens de famílias para punir críticos ao regime no exterior",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-confisca-bens-de-familias-para-punir-criticos-ao-regime-no-exterior.shtml",
+     "summary": "Um casal de aposentados no Irã percebeu pela primeira vez que havia algo errado quando seus cartões bancários deixaram de funcionar, no início de maio. Após consultar as autoridades, soube que seus bens haviam sido…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml",
-     "summary": "O senador Camilo Santana ( PT -CE), escolhido pelo presidente Lula (PT) para assumir o Ministério da Casa Civil em 2027, segundo apurou UOL, será o relator da nova PEC (Proposta de Emenda à Constituição) do pacote…",
-     "published": "2026-12-05T19:41+00:00",
+     "title": "Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-coloca-possiveis-presidenciaveis-no-governo-e-tera-de-administrar-disputa-por-sucessao.shtml",
+     "summary": "Depois de vencer aquela que deve ser sua última eleição como candidato, o presidente Lula ( PT ) colocou possíveis sucessores em postos de destaque do futuro governo. Com isso, o petista terá de administrar a disputa…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Secretário de Rondônia é alvo de operação contra grilagem em reserva ambiental",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretario-de-rondonia-e-alvo-de-operacao-contra-grilagem-em-reserva-ambiental.shtml",
-     "summary": "O secretário-adjunto de Desenvolvimento Ambiental e da Casa Civil de Rondônia , Gilmar Oliveira de Souza, foi alvo de operação do Ministério Público de Rondônia contra esquema de grilagem de terras públicas em unidade…",
-     "published": "2026-12-05T19:36+00:00",
+     "title": "A onda azul",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/a-onda-azul.shtml",
+     "summary": "Para se ter uma ideia do tamanho da onda azul que deu maiorias ao Partido Democrata e à agenda cultural antirracista e anti-homofóbica, o condado de Orange (algo parecido com o município brasileiro) resolveu cassar uma…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Filho de Míriam Leitão homenageia a mãe após saída da Globo: 'Maior que a emissora'",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/filho-de-miriam-leitao-homenageia-a-mae-apos-saida-da-globo-maior-que-a-emissora.shtml",
-     "summary": "O jornalista Matheus Leitão publicou uma homenagem à mãe, Míriam Leitão , após a saída da profissional da TV Globo e da GloboNews, anunciada na sexta-feira (4). Em texto nas redes sociais, ele relembrou a prisão da…",
-     "published": "2026-12-05T19:35+00:00",
+     "title": "Jojo Ramen comemora dez anos em menu com toque coreano assinado por Paulo Shin",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/restaurantes/2026/12/jojo-ramen-comemora-dez-anos-em-menu-com-toque-coreano-assinado-por-paulo-shin.shtml",
+     "summary": "O Jojo Ramen celebra dez anos de abertura com quatro pratos novos, criados por Paulo Shin , do Lavva , e por Meguru Baba , chef-executivo do Jojo. O menu servido na unidade no Paraíso, em São Paulo, até 20 de dezembro…",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     }
    ]
@@ -1254,60 +1254,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Família de caseiro morto por onça no Pantanal faz acordo de R$ 200 mil com donos de fazenda",
-     "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/05/familia-de-caseiro-morto-por-onca-no-pantanal-faz-acordo-de-r-200-mil-com-donos-de-fazenda.ghtml",
-     "summary": "Quem era 'Jorginho', caseiro que morreu atacado por onça no Pantanal A família do caseiro Jorge Avalo, o 'Jorginho', de 60 anos, que morreu após ser atacado por uma onça-pintada em uma fazenda de Aquidauana, no Pantanal…",
-     "published": "2026-12-05T20:25+00:00",
-     "image": "https://s2-g1.glbimg.com/av7s8hGymitALbSqs48QzAthCCk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/Y/hiwcXCQAAkrHJVv5Dd5g/1746383913306292.jpg"
+     "title": "Polvo minúsculo usa lixo no litoral brasileiro como abrigo e até berçário",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/polvo-usa-lixo-abrigo.ghtml",
+     "summary": "Cientistas descobriram que um polvo minúsculo está usando lixo jogado no mar como abrigo e até berçário. Cientistas descobriram que um polvo minúsculo está usando lixo jogado no mar como abrigo e até berçário. A cidade…",
+     "published": "2026-12-06T01:51+00:00",
+     "image": "https://s2-g1.glbimg.com/rHo-iZtloIGGFCzbgwq2RtGxN04=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/o/PiTZteQAq7VD2XROBRzQ/polvo-na-garrafa-04.png"
     },
     {
-     "title": "Van do Emprego oferece atendimento gratuito no Jardim Santo André II em Sorocaba",
-     "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/05/van-do-emprego-oferece-atendimento-gratuito-em-sorocaba.ghtml",
-     "summary": "Van do Emprego e Qualificação de Sorocaba (SP) Divulgação / Prefeitura de Sorocaba A Van do Emprego e Qualificação da Prefeitura de Sorocaba (SP), realiza atendimentos gratuitos no Jardim Santo André II, na Zona Norte…",
-     "published": "2026-12-05T20:24+00:00",
-     "image": "https://s2-g1.glbimg.com/CF8DTwxAWHz6oMPEISKTcPoXKSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/y/rsvPk9R2qhZa4HMhXD8g/img-8434-scaled.jpg"
+     "title": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
+     "summary": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) desapareceu no sábado (5), durante uma trilha de quadriciclo em Coribe, no oeste da Bahia. Equipes do…",
+     "published": "2026-12-06T01:50+00:00",
+     "image": "https://s2-g1.glbimg.com/ieI6dsx5r_SqCXt1bE3E4063nwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/o/FZkvPVRGW9RdDay8E8BA/design-sem-nome-2026-12-05t193739.354.png"
     },
     {
-     "title": "Morte de desembargador aposentado Ari Moutinho adia programações de Natal em parques de Manaus",
-     "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/05/morte-de-desembargador-aposentado-ari-moutinho-adia-programacoes-de-natal-em-parques-de-manaus.ghtml",
-     "summary": "Morte de ex-presidente do TJAM adia programações de Natal em parques de Manaus Foto: Divulgação/Prefeitura de Manaus A Prefeitura de Manaus adiou dois eventos de Natal previstos para este fim de semana nos parques…",
-     "published": "2026-12-05T20:24+00:00",
-     "image": "https://s2-g1.glbimg.com/CKvN-Afe5zkFyNwy4J3chZeaoCE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/B/Os04BBSMAU2NbIG68ECA/parque-dos-gigantes.jpg"
+     "title": "Brasil bate recorde na abertura de pequenos negócios em 2026: quase 5 milhões de novas empresas",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/brasil-recorde-na-abertura-de-pequenos-negocios.ghtml",
+     "summary": "O número de brasileiros que decidem empreender está crescendo. O número de brasileiros que abrem o próprio negócio tem aumentado. A Juliana Brumana, consultora de comunicação, precisava conciliar a maternidade e a…",
+     "published": "2026-12-06T01:29+00:00",
+     "image": "https://s2-g1.glbimg.com/A9LQiVAzyHR5V2w4IitAaNXuzQU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/h6fMKcSMugJtgceeca8Q/recorde-de-pequenas-empresas-01.png"
     },
     {
-     "title": "Bugueiros protestam em Arraial do Cabo e cobram regularização da atividade",
-     "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/05/bugueiros-protestam-em-arraial-do-cabo-e-cobram-regularizacao-da-atividade.ghtml",
-     "summary": "Manifestação de bugueiros pressiona Prefeitura por regularização em Arraial do Cabo Bugueiros de Arraial do Cabo, na Região dos Lagos do Rio, realizaram uma manifestação neste sábado (5) para cobrar da Prefeitura a…",
-     "published": "2026-12-05T20:22+00:00",
-     "image": "https://s2-g1.glbimg.com/oTcxsl0KEN0HuQ1VkGwjER68nz4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/a/1gWYYLRpAxBmuPy0Rhpg/protesto-bulgueiros.jpg"
+     "title": "Anatel cria regra que permite usar sinal de outra operadora em áreas sem cobertura",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/anatel-celular-sinal.ghtml",
+     "summary": "Novas regras permitem usar rede de outra operadora de celular em áreas sem cobertura Uma novidade promete reduzir as áreas sem sinal de celular no Brasil. O bairro das Posses, na zona rural de Extrema, sul de Minas, tem…",
+     "published": "2026-12-06T01:09+00:00",
+     "image": "https://s2-g1.glbimg.com/WlwWyNcIqeW0TuE_BeVfF8_bsGg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/x/FwWLfsTpegSWYnLUBuTw/celular-sem-cobertura-02.png"
     },
     {
-     "title": "Polícia investiga tentativa de homicídio após homem ser esfaqueado três vezes em Rio Preto",
-     "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/05/homem-esfaqueado-rio-preto.ghtml",
-     "summary": "Homem esfaqueado foi levado para o Hospital de Base de Rio Preto (SP) em estado grave Divulgação Um homem de 43 anos foi socorrido em estado grave após ser esfaqueado na madrugada deste sábado (5), no bairro Vila…",
-     "published": "2026-12-05T20:13+00:00",
-     "image": "https://s2-g1.glbimg.com/6OTGKGySx2hxz3txANfd0V4FQBo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/X/v5X2h3Tce2dfOhSDDc4A/foto-g1-10-.png"
+     "title": "VÍDEO: Ônibus desgovernado invade e destrói casa no interior do RS",
+     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/onibus-quinze-novembro-casa.ghtml",
+     "summary": "Ônibus desgovernado invade e destrói casa no interior do RS Um ônibus de turismo invadiu uma casa em Quinze de Novembro, no Noroeste do Rio Grande do Sul, na noite deste sábado (5). Não há informações sobre vítimas ou…",
+     "published": "2026-12-06T01:05+00:00",
+     "image": "https://s2-g1.glbimg.com/oyuBRWpcluqtGLM-7-QQSt4gNOY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/a/whzcPAQ9SxMwSNBoC8OQ/g1-2026-12-05t220146.254.jpg"
     },
     {
-     "title": "VEJA: Bombeiros encontram área intacta após incêndio em supermercado de BH",
-     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/05/veja-bombeiros-encontram-area-de-supermercado-em-bh-que-nao-foi-atingida-por-incendio.ghtml",
-     "summary": "Bombeiros acessam área de supermercado em BH que não foi atingida por incêndio O Corpo de Bombeiros de Minas Gerais divulgou neste sábado (5) imagens inéditas de uma área preservada do Supermercado Assaí Atacadista no…",
-     "published": "2026-12-05T20:11+00:00",
-     "image": "https://s2-g1.glbimg.com/qQcbk5OLlN6gKV7Quuc5xwzDjyQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/z/e7vMl0QnG5At02hvNzaw/estoque-preservado.png"
+     "title": "Pix vai ter novas ferramentas de segurança e facilitar a devolução de dinheiro",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/pix-novas-ferramentas-de-seguranca.ghtml",
+     "summary": "Pix vai ganhar novas ferramentas de segurança e de devolução de dinheiro enviado por engano O Pix vai ganhar ferramentas novas de segurança e recursos para facilitar a devolução de dinheiro enviado por engano. A Rosa…",
+     "published": "2026-12-06T00:36+00:00",
+     "image": "https://s2-g1.glbimg.com/De1eMffiPDhGRuLfv8Y-GgHI8xY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/B/GGhlZ8TsOFmpaEct5Beg/novas-regras-pix-02.png"
     },
     {
-     "title": "Presidente Epitácio emite alerta após casos de Covid-19 quase dobrarem em uma semana",
-     "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/05/presidente-epitacio-emite-alerta-apos-casos-de-covid-19-quase-dobrarem-em-uma-semana.ghtml",
-     "summary": "Presidente Epitácio alerta para Covid-19 após casos dobarem em uma semana Reprodução/EPTV A Prefeitura de Presidente Epitácio (SP) publicou um alerta sanitário após os casos confirmados de Covid-19 quase dobrarem no…",
-     "published": "2026-12-05T20:08+00:00",
-     "image": "https://s2-g1.glbimg.com/yqe-yzeqfCoraC_8Tvh7QVIctAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/m/fgmoG9TY2Her49zudujw/design-sem-nome-2026-12-02t190612.361.jpg"
+     "title": "VÍDEOS: JA 2ª Edição - TO de sábado, 5 de dezembro de 2026",
+     "link": "https://g1.globo.com/to/tocantins/playlist/videos-ja-2-edicao-to-de-sabado-5-de-dezembro-de-2026.ghtml",
+     "summary": "Confira os destaques desta edição.",
+     "published": "2026-12-06T00:26+00:00",
+     "image": "https://s2-g1.glbimg.com/dkIIhMMXe2CWuNl_qpvdTyLHhxg=/s01.video.glbimg.com/deo/vi/29/22/15312229"
     },
     {
-     "title": "Rompimento na Adutora do Semiárido afeta fornecimento de água em 10 municípios de Sergipe",
-     "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/05/rompimento-na-adutora-do-semiarido-afeta-fornecimento-de-agua-em-10-municipios-de-sergipe.ghtml",
-     "summary": "Torneira sem água Aurélio Sal/EPTV/Arquivo Um rompimento na Adutora do Semiárido afetou o fornecimento de água em 10 municípios de Sergipe. A informação foi divulgada pela Iguá Sergipe neste sábado (5). Segundo a Iguá…",
-     "published": "2026-12-05T20:06+00:00",
-     "image": "https://s2-g1.glbimg.com/ZF37mBji_oAWs7uoJNhIf4IOCUc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/u/L/qTryHhS0ayFTyV8X7wVw/agua.jpg"
+     "title": "Influenciadora revela que fez cirurgia no nariz por causa de bullying: 'Sofri até agressão física por conta da aparência'",
+     "link": "https://g1.globo.com/go/goias/noticia/2026/12/05/influenciadora-revela-que-fez-cirurgia-no-nariz-por-causa-de-bullying-sofri-ate-agressao-fisica-por-conta-da-aparencia.ghtml",
+     "summary": "Influenciadora revela que fez cirurgia plástica no nariz por causa do bullying que sofria A influenciadora Heloísa de Moura Oliveira, de 18 anos, revelou que fez uma cirurgia plástica no nariz por causa do bullying que…",
+     "published": "2026-12-06T00:13+00:00",
+     "image": "https://s2-g1.glbimg.com/xo00_cPNM5-EYdHoMYg0eaJEeWk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/O/cNOlUWQgedZEg23W1Aaw/padrao-foto-texto-g1-10-.jpg"
     }
    ]
   },
@@ -1319,16 +1319,44 @@
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
     {
+     "title": "Irã confisca bens de famílias para punir críticos ao regime no exterior",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-confisca-bens-de-familias-para-punir-criticos-ao-regime-no-exterior.shtml",
+     "summary": "Um casal de aposentados no Irã percebeu pela primeira vez que havia algo errado quando seus cartões bancários deixaram de funcionar, no início de maio. Após consultar as autoridades, soube que seus bens haviam sido…",
+     "published": "2026-12-06T02:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Discurso do Lula no Mercosul sinaliza para base de Milei na Argentina, diz especialista",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/discurso-do-lula-no-mercosul-sinaliza-para-base-de-milei-na-argentina-diz-especialista.shtml",
+     "summary": "O passional discurso do presidente Luiz Inácio Lula da Silva ( PT ) na 69ª Cúpula do Mercosul , na sexta-feira (4), foi um aceno para a base do seu homólogo argentino, Javier Milei , afirma Vinícius Rodrigues Vieira…",
+     "published": "2026-12-06T02:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.shtml",
+     "summary": "Esta história contém detalhes que podem ser perturbadores. Leia mais (12/05/2026 - 19h10)",
+     "published": "2026-12-05T22:10+00:00",
+     "image": ""
+    },
+    {
+     "title": "Caravana de María Corina Machado é atacada com pedras em peregrinação a basílica na Venezuela",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/caravana-de-maria-corina-machado-e-atacada-com-pedras-em-peregrinacao-a-basilica-na-venezuela.shtml",
+     "summary": "A caravana da líder da oposição na Venezuela , María Corina Machado , foi atacada com pedras neste sábado (5) por simpatizantes do regime quando seguia para uma basílica em Guanare, no oeste do país, onde liderou uma…",
+     "published": "2026-12-05T21:45+00:00",
+     "image": ""
+    },
+    {
      "title": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
-     "summary": "Os Estados Unidos executaram neste sábado (5), por pelotão de fuzilamento, o ex-militar Nidal Hasan, condenado à morte por um ataque na base do Exército de Fort Hood, no Texas, que matou 13 pessoas em 2009. A execução…",
+     "summary": "Nidal Malik Hasan, ex-psiquiatra do Exército dos Estados Unidos condenado à morte por assassinar 13 pessoas e ferir 32 na base militar de Fort Hood, no Texas, em 2009, foi executado por um pelotão de fuzilamento neste…",
      "published": "2026-12-05T19:25+00:00",
      "image": ""
     },
     {
      "title": "Piloto que lançou panfletos contra ditadura em Cuba é canadense, diz polícia dos EUA",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/piloto-que-lancou-panfletos-contra-ditadura-em-cuba-e-canadense-diz-policia-dos-eua.shtml",
-     "summary": "Autoridades dos Estados Unidos afirmaram que o canadense Steve Edwin Mylrea, acompanhado de um cachorro chamado Mexicali, pilotou o avião que sobrevoou Havana na sexta-feira (4) e lançou panfletos com mensagens contra a…",
+     "summary": "Um avião de pequeno porte lançou panfletos sobre Havana na sexta-feira (4) com mensagens a favor da derrubada do regime cubano. O líder de Cuba denunciou a ação como uma violação da soberania da ilha. Leia mais…",
      "published": "2026-12-05T16:54+00:00",
      "image": ""
     },
@@ -1345,34 +1373,6 @@
      "summary": "A França reduzirá pela metade, a partir do ano que vem, o número de vistos de turismo concedidos a russos em comparação com 2025, na mais recente medida adotada em resposta à Guerra da Ucrânia , afirmou neste sábado (5)…",
      "published": "2026-12-05T14:52+00:00",
      "image": ""
-    },
-    {
-     "title": "Incêndio em túnel mata 26 pessoas na China; veja vídeos",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-em-tunel-mata-26-pessoas-na-china-veja-videos.shtml",
-     "summary": "Um incêndio em um túnel de uma rodovia no leste da China matou 26 pessoas na noite de sexta-feira (4), segundo a imprensa estatal. Leia mais (12/05/2026 - 09h25)",
-     "published": "2026-12-05T12:25+00:00",
-     "image": ""
-    },
-    {
-     "title": "EUA estão ficando mais parecidos com a China",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/ian-bremmer/2026/12/eua-estao-ficando-mais-parecidos-com-a-china.shtml",
-     "summary": "Desde a intervenção sem precedentes do presidente dos Estados Unidos , Donald Trump , para reconduzir Jensen Huang, CEO da Nvidia, à posição que ocupava anteriormente no comando da fabricante de chips líder de mercado…",
-     "published": "2026-12-05T09:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Quem é Mike Waltz, embaixador na ONU com carreira militar escolhido como porta-voz de Trump",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml",
-     "summary": "Após várias semanas de indefinição, o presidente dos Estados Unidos , Donald Trump , anunciou na noite de sexta-feira (4) que o embaixador americano na ONU , Mike Waltz, 52, será o novo secretário de Imprensa da Casa…",
-     "published": "2026-12-05T07:05+00:00",
-     "image": ""
-    },
-    {
-     "title": "Agência para as migrações da ONU faz 75 anos e vive crise orçamentária no Brasil",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/agencia-para-as-migracoes-da-onu-faz-75-anos-e-vive-crise-orcamentaria-no-brasil.shtml",
-     "summary": "Criada no pós-Segunda Guerra Mundial, a OIM (Organização Internacional para as Migrações) completou 75 anos de existência neste sábado (5). O histórico trabalho celebrado, porém, vem com o peso das dificuldades…",
-     "published": "2026-12-05T07:00+00:00",
-     "image": ""
     }
    ]
   },
@@ -1384,60 +1384,60 @@
    "url": "https://www.japantimes.co.jp/feed/",
    "items": [
     {
-     "title": "How Japan shaped Monet —and how he shaped Japan",
-     "link": "https://www.japantimes.co.jp/culture/2026/12/05/art/claude-monet-japan-paintings/",
-     "summary": "A century after Monet's death on Dec. 5, 1926, exhibitions around the world have spent the year celebrating his work. Japan has been among the most enthusiastic participants.",
-     "published": "2026-12-05T12:33+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577410.jpg"
+     "title": "Data breaches via outsourced services surge in Japan",
+     "link": "https://www.japantimes.co.jp/news/2026/12/06/japan/data-breaches-outsourced-services/",
+     "summary": "As the use of third-party services spreads, personal information held by a single company is increasingly handled by multiple entities.",
+     "published": "2026-12-06T01:32+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577695.jpg"
     },
     {
-     "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
-     "summary": "His appointment comes as the president faces a Democratic-controlled Congress, and with his approval ratings at record lows.",
-     "published": "2026-12-05T04:35+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577677.jpg"
+     "title": "Manchester United end winless run after protest delays kickoff",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/",
+     "summary": "The day began for United with the team effectively trapped inside their training HQ by around 100 protesters wearing black masks and face coverings.",
+     "published": "2026-12-06T00:05+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577693.jpg"
     },
     {
-     "title": "ICE agent shoots man in Texas, leaving him hospitalized",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
-     "summary": "The incident is the latest in a string of shootings across the U.S. as agents carry out President Donald Trump's mass deportation drive.",
-     "published": "2026-12-05T04:22+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577676.jpg"
+     "title": "Woods shows improvement by firing 73 in golf comeback",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/06/more-sports/woods-improvement-golf-comeback/",
+     "summary": "The PGA Tour's Hero World Challenge marks Tiger Woods first tournament since missing the cut at the 2024 British Open.",
+     "published": "2026-12-06T00:00+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577691.jpg"
     },
     {
-     "title": "Outgoing Japan envoy to Russia regrets lack of peace talks progress",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/outgoing-japan-envoy-russia/",
-     "summary": "Akira Muto has expressed regret over the lack of progress in peace treaty negotiations between Japan and Russia.",
-     "published": "2026-12-05T04:10+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577675.jpg"
+     "title": "Venezuela opposition leader’s convoy attacked during pilgrimage to basilica",
+     "link": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/venezuela-opposition-chief-convoy-attacked/",
+     "summary": "No one was hurt after pro-government protesters, known locally as chavistas, damaged vehicles in the convoy, the National Press Workers' Union said.",
+     "published": "2026-12-05T23:50+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577690.jpg"
     },
     {
-     "title": "Russia expands military sites near Finland as tensions with Europe mount",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/",
-     "summary": "Satellite imagery shows Russia has rapidly expanded several military sites along NATO's northeastern flank since Finland and Sweden joined the alliance.",
-     "published": "2026-12-05T02:54+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577673.jpg"
+     "title": "The hypermasculine world of sumo and the women who hold its secrets",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/06/sumo/secret-world-sumo-okamisan/",
+     "summary": "The wives of the stablemasters are the only woman in the hypermasculine world of sumo, where rank determines everything.",
+     "published": "2026-12-05T23:36+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577685.jpg"
     },
     {
-     "title": "Aided by AI, China is said to have hacked several U.S. agencies",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
-     "summary": "The breaches, in the view of many officials and cybersecurity experts, are a harbinger of a rapidly escalating threat environment.",
-     "published": "2026-12-05T02:52+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577679.jpg"
+     "title": "On a cliff in Hokkaido, a chef finds his perfect grilling spot",
+     "link": "https://www.japantimes.co.jp/life/2026/12/06/food-drink/destination-restaurants-hokkaido-robata-wine-k-charcoal-grill/",
+     "summary": "At Robata to Wine K, Hideo Kon offers a stunning, modern take on traditional charcoal grill dining.",
+     "published": "2026-12-05T23:15+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577094.jpg"
     },
     {
-     "title": "Nvidia chief offers new details of affair in closed hearing",
-     "link": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-chief-affair-closed-hearing/",
-     "summary": "The admission could expose Huang to legal jeopardy given the high-level security clearance he had required him to report contacts with foreigners.",
-     "published": "2026-12-05T02:50+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577674.jpg"
+     "title": "China tunnel fire kills 26, world’s deadliest in years",
+     "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+     "summary": "Most of the dead were passengers on a bus behind a semitrailer that caught fire inside of the Jikeng tunnel, Chinese broadcaster CCTV has said.",
+     "published": "2026-12-05T23:01+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577684.jpg"
     },
     {
-     "title": "Japan scrambles fighter jets after Russian military helicopter flight near Senkakus",
-     "link": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
-     "summary": "The incident involving a chopper that took off from a Russian warship was the first such flight in more than 10 years.",
-     "published": "2026-12-05T02:07+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/05/thumbs/400x400/577671.jpg"
+     "title": "Philippines says China fired water cannon at ship in latest row",
+     "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+     "summary": "The confrontation occurred in waters off the northern coast of the Philippines' main island of Luzon, which is near Taiwan.",
+     "published": "2026-12-05T23:00+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577683.jpg"
     }
    ]
   },
@@ -1449,60 +1449,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "Gordon Banks’ 1966 World Cup winner’s medal sells for £160,000 at London auction",
-     "link": "https://timesofindia.indiatimes.com/world/uk/in-1966-gordon-banks-helped-england-win-their-first-football-world-cup-60-years-later-his-gold-winners-medal-returned-to-auction-in-london-and-attracted-a-winning-bid-of-160000/articleshow/136456523.cms",
-     "summary": "At a recent auction in London, Gordon Banks’ iconic 1966 World Cup medal fetched £160,000, though expectations had placed its value between £220,000 and £300,000. This event showcased 164 unique lots spanning over three…",
-     "published": "2026-12-05T20:21+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136456745,imgsize-146942.cms"
-    },
-    {
-     "title": "Study of 3,557 raptors reveals birds can survive in the wild with one working eye",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/can-birds-of-prey-survive-in-the-wild-despite-permanent-vision-loss-a-study-of-3557-raptors-reveals-unexpected-findings/articleshow/136474932.cms",
+     "title": "From firing squad to social media? US troops told to film Nidal Hasan's execution",
+     "link": "https://timesofindia.indiatimes.com/world/us/from-firing-squad-to-social-media-us-soldiers-told-to-film-nidal-hasans-execution-for-possible-release/articleshow/136491857.cms",
      "summary": "",
-     "published": "2026-12-05T20:17+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136475101,imgsize-2007641.cms"
+     "published": "2026-12-06T02:02+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136491869,imgsize-38494.cms"
     },
     {
-     "title": "Indian man Karanpreet Singh sentenced to 66 months in US for $1.6 million elder fraud scam; posed as courier collecting gold, silver",
-     "link": "https://timesofindia.indiatimes.com/world/us/indian-man-karanpreet-singh-sentenced-to-66-months-in-us-for-1-6-million-elder-fraud-scam-posed-as-courier-collecting-gold-silver/articleshow/136489135.cms",
+     "title": "US storms: Tornado threat, flash floods forecast across southern states",
+     "link": "https://timesofindia.indiatimes.com/world/us/tornado-threat-looms-across-us-south-as-storms-bring-heavy-rain-damaging-winds-and-hail/articleshow/136491775.cms",
      "summary": "",
-     "published": "2026-12-05T20:04+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136489148,imgsize-104710.cms"
+     "published": "2026-12-06T01:46+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136491806,imgsize-47846.cms"
     },
     {
-     "title": "Oprah Winfrey invested $43.2 million for a 10% stake in Weight Watchers",
-     "link": "https://timesofindia.indiatimes.com/world/us/oprah-winfrey-invested-43-2-million-in-weight-watchers-to-buy-a-10-stake-she-also-joined-its-board-and-received-the-option-to-purchase-another-5-of-the-company/articleshow/136483072.cms",
+     "title": "Toy-Car Record: Friends drive to Boston; raise over $20,000 for mental-health support",
+     "link": "https://timesofindia.indiatimes.com/world/us/two-florida-best-friends-drove-toy-cars-more-than-500-miles-across-six-states-in-50-days-reaching-only-10-mph-and-raising-nearly-20000-for-mental-health-support-before-finishing-in-boston/articleshow/136441680.cms",
+     "summary": "In a remarkable display of determination, Cassie Aran and Lauren Lee drove battery-powered toy cars from Philadelphia to Boston, covering approximately 500 miles in 50 days across six states. Their incredible journey…",
+     "published": "2026-12-06T01:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136441701,imgsize-939340.cms"
+    },
+    {
+     "title": "Gambians roll the marble to elect their president",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/gambians-roll-the-marble-to-elect-their-president/articleshow/136491736.cms",
+     "summary": "Gambians participated in presidential elections using a unique voting system involving marbles and bells. Each voter dropped a marble into a bucket corresponding to their chosen candidate, triggering a bell sound. This…",
+     "published": "2026-12-06T01:17+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136491741,imgsize-126356.cms"
+    },
+    {
+     "title": "'I am certainly not a hero': Luigi Mangione apologises for killing UnitedHealthcare CEO",
+     "link": "https://timesofindia.indiatimes.com/world/us/i-am-certainly-not-a-hero-luigi-mangione-apologises-for-killing-unitedhealthcare-ceo-ahead-of-sentencing/articleshow/136491649.cms",
      "summary": "",
-     "published": "2026-12-05T20:00+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136483264,imgsize-1178163.cms"
+     "published": "2026-12-06T01:11+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136491709,imgsize-96658.cms"
     },
     {
-     "title": "Two sons renounce inheritance, leaving widowed mother in UK court battle",
-     "link": "https://timesofindia.indiatimes.com/world/uk/two-sons-renounce-their-late-fathers-inheritance-after-a-lebanese-court-ruling-their-widowed-mother-now-faces-a-uk-legal-battle-over-alleged-liabilities-linked-to-mozambiques-1-9-billion-corruption-scandal/articleshow/136297935.cms",
+     "title": "Australian family business faces A$180,000 loss after relying on ChatGPT to challenge fireworks seizure",
+     "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-family-business-used-chatgpt-to-challenge-the-seizure-of-a80000-worth-of-fireworks-the-chatbot-supplied-the-wrong-email-address-and-a-commissions-ruling-has-now-left-the-company-facing-losses-of-more-than-a180000/articleshow/136456401.cms",
+     "summary": "Inland Fireworks from Parkes, New South Wales, encountered a major hurdle after they missed an important deadline. The organization sought legal counsel from ChatGPT but received faulty contact information. As a result…",
+     "published": "2026-12-06T00:28+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136456454,imgsize-122310.cms"
+    },
+    {
+     "title": "Australian charity buys 129,000-hectare outback station for over $4 million to create wildlife sanctuary; 228 species found on land",
+     "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms",
+     "summary": "Australian Wildlife Conservancy has successfully acquired Wooleen Station in Western Australia for A$4 million. This significant move aims to enhance wildlife conservation and restore the land by 2028. Housing 228…",
+     "published": "2026-12-06T00:23+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136448503,imgsize-2150503.cms"
+    },
+    {
+     "title": "New gravity model eases Hubble tension across 33 measures without dark energy",
+     "link": "https://timesofindia.indiatimes.com/science/space/dark-energy-alternative-new-multi-tier-newtonian-gravity-model-eases-the-hubble-tension-across-33-measurements-but-the-unreviewed-study-still-leans-on-standard-cosmology/articleshow/136473325.cms",
      "summary": "",
-     "published": "2026-12-05T19:30+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136298099,imgsize-1721560.cms"
-    },
-    {
-     "title": "Geri Halliwell and Christian Horner reportedly buy £45 million country house featured in Pride and Prejudice",
-     "link": "https://timesofindia.indiatimes.com/real-estate/news/a-british-country-house-that-appeared-in-the-bbcs-1995-pride-and-prejudice-was-marketed-for-more-than-45-million-geri-halliwell-and-christian-horner-have-reportedly-bought-it-following-a-bidding-war/articleshow/136427870.cms",
-     "summary": "Geri Halliwell and Christian Horner have successfully secured Edgcote House in Northamptonshire after a competitive bidding war. Previously on the market for over £45 million, their final offer ultimately clinched the…",
-     "published": "2026-12-05T19:27+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136428209,imgsize-149198.cms"
-    },
-    {
-     "title": "Virginia man gets 28 years for running over wife after her best friend's wedding",
-     "link": "https://timesofindia.indiatimes.com/world/us/virginia-man-darrin-parrish-was-supposed-to-stay-sober-and-drive-his-wife-home-from-her-best-friends-wedding-in-2024-two-years-later-he-was-sentenced-to-28-years-with-13-suspended-for-crimes-including-assault/articleshow/136449181.cms",
-     "summary": "Virginia man Darrin Parrish, who was supposed to stay sober and drive his wife home from her best friend's wedding in 2024, attacked her after she confronted him about drinking. He ran her over with his SUV, leaving her…",
-     "published": "2026-12-05T19:24+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136451628,imgsize-143930.cms"
-    },
-    {
-     "title": "Gold Rolex Sets Auction Record: Caine’s watch fetched £125,250; more than ten times its top estimate",
-     "link": "https://timesofindia.indiatimes.com/world/uk/michael-caine-wore-a-gold-rolex-for-more-than-four-decades-including-in-one-of-his-best-known-hollywood-comedies-valued-at-up-to-12000-it-sold-for-125250-and-set-an-auction-record-in-2022/articleshow/136441536.cms",
-     "summary": "Michael Caine's iconic gold Rolex Oysterquartz Day-Date has long been a pillar of his personal style, having been part of his collection since around 1979. Known for its distinctive quartz movement, the watch made…",
-     "published": "2026-12-05T19:20+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136441611,imgsize-966914.cms"
+     "published": "2026-12-06T00:20+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136473431,imgsize-908593.cms"
     }
    ]
   },
@@ -1514,60 +1514,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
-     "summary": "Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack on soldiers preparing for deployment…",
-     "published": "2026-12-05T19:53+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/12f5e63a-c7eb-4d88-8937-b28865be1930_c2abc96a.jpg?itok=p-gAb821&v=1796500381"
+     "title": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village",
+     "link": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
+     "summary": "A 40-year-old man who has spent the past seven years volunteering as a teacher in a mountainous village in southwestern China has become a social media sensation. The story of the teacher, who goes by the pseudonym…",
+     "published": "2026-12-06T02:16+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/12055fb1-b4b5-4e17-8b29-356d712b3f3c_0dfd34e0.jpg?itok=ZE-A59AP&v=1796523392"
     },
     {
-     "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
-     "summary": "Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered spinal injury patient to killer of UnitedHealthcare CEO Brian…",
-     "published": "2026-12-05T19:40+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/6aa1b14f-5cef-4845-a55c-46372b686f1c_0093594c.jpg?itok=1g88qIxd&v=1796499651"
+     "title": "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
+     "link": "https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership",
+     "summary": "The chairwoman of Taiwan’s main opposition Kuomintang (KMT) faces an urgent task to address structural weaknesses following the party’s defeat in last month’s local elections, even as she resists mounting calls to step…",
+     "published": "2026-12-06T02:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/2f756537-8809-4a3b-aa6a-ff318d589174_bf74e15c.jpg?itok=kw9_Wis8&v=1796467992"
     },
     {
-     "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-     "summary": "Pakistan’s government said Saturday that security forces killed all seven gunmen who attacked a copper and gold mining camp in the southwestern province of Balochistan. The attackers killed eight hostages, including…",
-     "published": "2026-12-05T17:42+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/944eadca-afd4-4178-9ee7-39712bac7a79_fae635cf.jpg?itok=X4iSbge5&v=1796492562"
+     "title": "True test of Kai Tak Sports Park is whether it serves regular Hongkongers",
+     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376734/true-test-kai-tak-sports-park-whether-it-serves-regular-hongkongers",
+     "summary": "Few cities can say they built a world-class stage and filled it within a season. Hong Kong can. Kai Tak Sports Park drew more than seven million visitors in its first year; in its first 18 months, it hosted more than…",
+     "published": "2026-12-06T01:30+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/65043f51-a900-4fa5-9858-b43f6690a310_295834f4.jpg?itok=AIJsZndf&v=1796366898"
     },
     {
-     "title": "Hong Kong police arrest 2 over flat rental scam targeting mainland Chinese students",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376990/hong-kong-police-arrest-2-over-flat-rental-scam-targeting-mainland-chinese-students",
-     "summary": "Hong Kong police have arrested two women and dismantled an alleged syndicate that targeted mainland Chinese students through a series of rental scams involving losses of HK$150,000 (US$19,230). Police on Saturday said…",
-     "published": "2026-12-05T15:33+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/56f54a29-b7e7-47b0-9b60-9cf7c675c014_080fde17.jpg?itok=hVPFLS5k&v=1796484590"
+     "title": "Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+     "summary": "US Defence Secretary Pete Hegseth urged Congress on Saturday to fulfil ⁠President Donald Trump’s US$1.5 trillion military ⁠budget request as lawmakers weigh ⁠a deal to avert a government shutdown next week that could…",
+     "published": "2026-12-06T01:20+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/7cf969f5-f25c-4749-a759-cc13e2d009cf_eeaeb881.jpg?itok=_73RwQ1C&v=1796520021"
     },
     {
-     "title": "Gaza floods increase health risks for tent families",
-     "link": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
-     "summary": "Heavy rain in Gaza this week has flooded crowded tent camps where some 1.4 million displaced Palestinians are living, submerging shelters and roads and soaking blankets and clothing. As families bailed water from their…",
-     "published": "2026-12-05T14:56+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/40464b39-8f41-4de2-b12e-313486215039_563d9323.jpg?itok=_zRt5QtW&v=1796482613"
+     "title": "‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3376989/full-circle-woman-born-hong-kong-ferry-reunites-man-who-delivered-her",
+     "summary": "On the afternoon of July 5, 1993, a baby girl drew her first breath in the most unlikely of places – aboard a ferry crossing Hong Kong waters from Discovery Bay to Central. It was meant to be a race against time. The…",
+     "published": "2026-12-06T01:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/1b1f3815-ef68-4548-93db-9e4e893b5530_8397d260.jpg?itok=n5FUlUY-&v=1796482766"
     },
     {
-     "title": "Hong Kong to expand initiatives to attract international students, talent to city",
-     "link": "https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city",
-     "summary": "Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research…",
-     "published": "2026-12-05T14:37+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/fb46a631-1e54-434b-8c6a-278fb03282cd_b144b720.jpg?itok=uBZm3kPJ&v=1796481293"
+     "title": "India’s drone makers race to build a home-grown attack fleet",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
+     "summary": "India’s security forces have been closely watching the lighter, faster and cheaper drones changing modern warfare, from the Strait of Hormuz to Ukraine’s front lines against Russia. Tensions with neighbouring Pakistan…",
+     "published": "2026-12-06T00:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/290513c0-57c0-4a46-8702-d09b6cbf7041_91b4dc15.jpg?itok=0np-6ceU&v=1796379680"
     },
     {
-     "title": "Gambians vote for president, incumbent Barrow seeks 3rd term",
-     "link": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term",
-     "summary": "Gambians began voting on Saturday, dropping marbles into metal drums to choose a president. Incumbent Adama Barrow is favoured to win a third term despite stalled democratic reforms and a lack of jobs that has pushed…",
-     "published": "2026-12-05T14:11+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/9ea97cb0-2787-4db5-8bb2-8b41b7ccc959_01adc117.jpg?itok=XZpW_KVE&v=1796479887"
+     "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+     "summary": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way…",
+     "published": "2026-12-05T22:53+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/08de1473-fce8-41e7-9985-ac245efd9e35_c519a182.jpg?itok=V4eLKT1h&v=1796511180"
     },
     {
-     "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
-     "link": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
-     "summary": "China is exploring a growing range of military applications for trimarans – vessels with three hulls – as advances in autonomous navigation and uncrewed systems reshape how warships are designed, crewed and armed. These…",
-     "published": "2026-12-05T14:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/00af3dfe-cd3e-4b6e-be54-32628c43a04a_64adbaa9.jpg?itok=EPzdDMBF&v=1796457446"
+     "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+     "summary": "At the National Museum of Anthropology in Manila, a woven mat made from buri, a natural fibre extracted from the leaves of a palm native to the Philippines, carries a message from another era. Woven into its fibres are…",
+     "published": "2026-12-05T22:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/5ebc4abf-84a8-42f5-bfcf-597cad3695db_dd509b0d.jpg?itok=Tx_zZUvp&v=1796456512"
     }
    ]
   },
@@ -1579,60 +1579,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "Aussie duo strike world gold for Dolphins in Beijing",
-     "link": "https://www.abc.net.au/news/2026-12-06/aussie-duo-win-world-gold-for-dolphins-in-beijing/107466850",
-     "summary": "It has been another big night in the pool for Australia, with Sam Short and Jenna Forrester winning gold in contrasting styles at the World Short Course Swimming Championships in Beijing.",
-     "published": "2026-12-05T20:14+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/98a13d79556297b6d98f10af6d8916cb?impolicy=wcms_crop_resize&cropH=2016&cropW=3584&xPos=0&yPos=99&width=862&height=485"
+     "title": "Two people die after charter boat capsizes off Bellarine Peninsula",
+     "link": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
+     "summary": "Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning.",
+     "published": "2026-12-06T02:00+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/2ab858e1843a2c77f524d95f5dd0e9de?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Pothole pain has SA drivers fearing 'becoming like Victoria'",
-     "link": "https://www.abc.net.au/news/2026-12-06/sa-drivers-bear-cost-of-pothole-pain/107455732",
-     "summary": "As blown tyres and bent rims pile up, SA drivers fear their roads are becoming like their neighbours in Victoria.",
-     "published": "2026-12-05T20:08+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/2e066bf34ba5be55c5aa0ed72ccfbbac?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=372&width=862&height=485"
+     "title": "Amputation or experimental surgery? A tough decision for this boy's parents",
+     "link": "https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816",
+     "summary": "Lifesaving cancer surgery left Haider Bilal with a 14cm difference between his left and right leg. Here's how doctors helped it partially regrow.",
+     "published": "2026-12-06T01:49+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/04440c2fc7baead143e5b05ae5312933?impolicy=wcms_crop_resize&cropH=1701&cropW=3024&xPos=0&yPos=1131&width=862&height=485"
     },
     {
-     "title": "Man charged over Melbourne crash that killed woman and unborn child",
-     "link": "https://www.abc.net.au/news/2026-12-06/victoria-police-charges-fatal-crash-narre-warren/107466854",
-     "summary": "An 18-year-old is charged over a crash in Melbourne's south-east on Friday night that killed a woman and her unborn child.",
-     "published": "2026-12-05T20:02+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/e9173f39f7aa6117589bd9f5b147af4a?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "British spy chief warns AI could have 'catastrophic risks'",
+     "link": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186",
+     "summary": "The chief of MI6 says the world must prepare for a period of \"broad, complex cyber disruption\", warning AI threatens to undermine global defences if development is left unchecked.",
+     "published": "2026-12-06T01:46+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/c0a87b7ae2037da187a9360d9e0db4e2?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Why did militants in Pakistan take Australians hostage?",
-     "link": "https://www.abc.net.au/news/2026-12-06/why-balochistan-militants-took-australians-hostage-in-pakistan/107466186",
-     "summary": "The attack draws renewed attention to a decades-long separatist insurgency in Balochistan, a resource-rich province where militant groups have increasingly targeted foreign investment projects.",
-     "published": "2026-12-05T19:56+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/c777efc56645bcc9e26eb7e43c3e642b?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "What fans and critics are saying about the cosy new Pride and Prejudice",
+     "link": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064",
+     "summary": "Jane Austen's immortal Regency-era classic stars 30-year-old breakout actor from The Crown, Emma Corrin, and has found a new audience.",
+     "published": "2026-12-06T01:45+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/442540744bd45ac9efc0659bec199a73?impolicy=wcms_crop_resize&cropH=2812&cropW=4999&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
-     "link": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
-     "summary": "US Army spokesperson says a firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.",
-     "published": "2026-12-05T19:38+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/436d32028cdcd5c9b25a89286c886757?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485"
+     "title": "Poems capture devastation and beauty of life and death in paediatric ICU",
+     "link": "https://www.abc.net.au/news/2026-12-06/doctor-poetry-captures-life-and-death-in-paediatric-icu/107457662",
+     "summary": "Melanie Jansen regularly sees people's utter devastation while working in paediatric intensive care. The Brisbane doctor has turned to writing poetry to help cope with the emotional toll of her job.",
+     "published": "2026-12-06T01:33+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/66bf136b60ca1add3e4df39ed4c10980?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=79&width=862&height=485"
     },
     {
-     "title": "Top takeaways from the historic Victorian election",
-     "link": "https://www.abc.net.au/news/2026-12-06/top-takeaways-from-historic-victorian-election/107461682",
-     "summary": "A Liberal landslide, Labor wipe-out and the rise of both One Nation and the Greens. Political parties across Australia are watching Victoria, seeing what lessons they can learn from an historic election.",
-     "published": "2026-12-05T19:33+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/c125ae41069de0b132f72c2ae7344826?impolicy=wcms_crop_resize&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485"
+     "title": "AI camera will bring a new set of eyes this bushfire season",
+     "link": "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174",
+     "summary": "Authorities say four AI-cameras will help WA battle bushfires in the state's southern forests.",
+     "published": "2026-12-06T01:01+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/9a9e4593fa54205ba9364cc973e305c4?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Australian among eight hostages killed after militants siege Pakistan mine",
-     "link": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
-     "summary": "Two Australians were among dozens of people taken hostage at a mining camp, DFAT has said.",
-     "published": "2026-12-05T19:16+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/8c91ffed5efc98ccb5999a75b311e4f8?impolicy=wcms_crop_resize&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485"
+     "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
+     "link": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106",
+     "summary": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east.",
+     "published": "2026-12-06T00:39+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/cd7aed7810cba131febdcbbb0195a39e?impolicy=wcms_crop_resize&cropH=686&cropW=1220&xPos=275&yPos=858&width=862&height=485"
     },
     {
-     "title": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
-     "link": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
-     "summary": "New economic modelling commissioned by Victoria's Treaty Authority has found the state's Treaty could generate $2.3 billion in economic value over 10 years if the agreement is maintained.",
-     "published": "2026-12-05T19:05+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/2218b10008a05ab0c9f8f767b91b5341?impolicy=wcms_crop_resize&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485"
+     "title": "Dingo pup's lucky rescue from collapsed den in Simpson Desert",
+     "link": "https://www.abc.net.au/news/2026-12-06/outback-adventurers-rescue-dingo-stuck-in-simpson-desert/107462574",
+     "summary": "An outback adventurer has rescued a young dingo trapped in a collapsed den in the Simpson Desert after the pup's mother helped to raise the alarm.",
+     "published": "2026-12-06T00:28+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/58f7b939359153c96c8a5d87da01dcfc?impolicy=wcms_crop_resize&cropH=1458&cropW=2592&xPos=0&yPos=2122&width=862&height=485"
     }
    ]
   },
@@ -1644,59 +1644,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "Is Iran’s influence weakening in Iraq?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-     "summary": "Drive for state control of oil and arms rises tension with Tehran.",
-     "published": "2026-12-05T20:06+00:00",
+     "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+     "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+     "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+     "published": "2026-12-06T02:02+00:00",
      "image": ""
     },
     {
-     "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-     "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-     "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-     "published": "2026-12-05T19:56+00:00",
+     "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+     "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+     "published": "2026-12-06T02:00+00:00",
      "image": ""
     },
     {
-     "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-     "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-     "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
-     "published": "2026-12-05T19:42+00:00",
+     "title": "France to slash Russian tourist visas by half in 2027",
+     "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+     "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+     "published": "2026-12-06T01:31+00:00",
      "image": ""
     },
     {
-     "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
-     "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-     "published": "2026-12-05T19:40+00:00",
+     "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+     "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+     "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+     "published": "2026-12-06T01:04+00:00",
      "image": ""
     },
     {
-     "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-     "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-     "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
-     "published": "2026-12-05T19:35+00:00",
+     "title": "Cars swept away as floods devastate Portugal’s Azores",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+     "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+     "published": "2026-12-06T00:21+00:00",
      "image": ""
     },
     {
-     "title": "Doha Forum 2026: Can global trust be rebuilt?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-     "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
-     "published": "2026-12-05T19:34+00:00",
+     "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+     "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+     "published": "2026-12-06T00:00+00:00",
      "image": ""
     },
     {
-     "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-     "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-     "published": "2026-12-05T19:24+00:00",
+     "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+     "summary": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
+     "published": "2026-12-05T23:47+00:00",
      "image": ""
     },
     {
-     "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-     "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-     "published": "2026-12-05T19:17+00:00",
+     "title": "Bethlehem Christmas tree lights up during troubled times",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+     "summary": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+     "published": "2026-12-05T23:39+00:00",
      "image": ""
     }
    ]
@@ -1708,6 +1708,13 @@
    "region": "mena",
    "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
    "items": [
+    {
+     "title": "Cote d'Ivoire: Hawa Aw Appointed Chief Executive Officer of AVENI-RE",
+     "link": "https://allafrica.com/stories/202612060002.html",
+     "summary": "[allAfrica] The Board of Directors of reinsurance company AVENI-RE has announced the appointment of Hawa Aw as Chief Executive Officer. Previously serving as Deputy Chief Executive Officer, she takes the helm of the…",
+     "published": "2026-12-06T01:18+00:00",
+     "image": ""
+    },
     {
      "title": "Gambia: CJID Deploys Election Monitoring and Fact-Checking Team to the Gambia, Releases Two Pre-Election Reports",
      "link": "https://allafrica.com/stories/202612050100.html",
@@ -1737,31 +1744,24 @@
      "image": ""
     },
     {
-     "title": "Nigeria: Uwaleke Hails New Tax Instruments, Says They're Important Steps to Improve Predictability, Reduce Ambiguity",
-     "link": "https://allafrica.com/stories/202612040644.html",
-     "summary": "[This Day] Abuja -- President of Capital Market Academics of Nigeria (CMAN), Professor Uche Uwaleke, has hailed the new tax instruments recently unveiled by the federal government, describing them as important steps…",
-     "published": "2026-12-04T23:56+00:00",
+     "title": "Ghana: Ghana Launches $18.8 Million Reward Programme to Boost Domestic Rice Production, Food Security and Jobs",
+     "link": "https://allafrica.com/stories/202612040629.html",
+     "summary": "[African Development Bank (AfDB)] The Government of Ghana, in partnership with the African Development Bank Group, has officially launched the Ghana component of the Regional West Africa Resilient Rice Value Chains…",
+     "published": "2026-12-04T23:45+00:00",
      "image": ""
     },
     {
-     "title": "Africa: UK Varsities Face £1.4bn Funding Shortfall As Foreign Student Enrolment Falls 15 Percent",
-     "link": "https://allafrica.com/stories/202612040637.html",
-     "summary": "[This Day] · Regulator raises the alarm over financial health of 73 institutions",
-     "published": "2026-12-04T23:54+00:00",
+     "title": "East Africa: Ethiopia's Abiy Ahmed to Become President After Constitutional Changes",
+     "link": "https://allafrica.com/stories/202612040621.html",
+     "summary": "[Daba Finance] Ethiopian Prime Minister Abiy Ahmed is set to become president on April 9, 2027, after lawmakers approved constitutional changes that will combine the country's 2 highest executive offices.",
+     "published": "2026-12-04T23:38+00:00",
      "image": ""
     },
     {
-     "title": "Nigeria: IGP to Journalists - Don't Become a Tool for Violence, Political Division, Undermining Democratic Institutions",
-     "link": "https://allafrica.com/stories/202612040636.html",
-     "summary": "[This Day] · Pledges to protect rights of journalists, support work of the media",
-     "published": "2026-12-04T23:53+00:00",
-     "image": ""
-    },
-    {
-     "title": "Nigeria: CBN Sets N20bn Capital Requirement for Non-Bank Fx Dealers, Bars Overnight Positions",
-     "link": "https://allafrica.com/stories/202612040635.html",
-     "summary": "[This Day] · Introduces three-tier licensing regime, caps category 2 dealers' dollar sales at $100,000 per resident quarterly, fintechs, payment firms eligible for new licences",
-     "published": "2026-12-04T23:53+00:00",
+     "title": "Nigeria: 2027 Elections - Gani Adams Warns Political Actors Against Inflammatory Rhetoric",
+     "link": "https://allafrica.com/stories/202612040485.html",
+     "summary": "[Premium Times] The leader said the upcoming elections risk violence unless institutions and security agencies take proactive measures to protect voters.",
+     "published": "2026-12-04T16:37+00:00",
      "image": ""
     }
    ]
