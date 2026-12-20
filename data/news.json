@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:54+00:00",
+ "updated": "2026-12-20T04:58+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -32,8 +32,60 @@
  ],
  "trending": [
   {
-   "topic": "EUA",
+   "topic": "Israel",
    "sources": 9,
+   "examples": [
+    {
+     "title": "Police officers injured as Israel anti-government protests turn violent",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+     "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "source": "France 24"
+    }
+   ]
+  },
+  {
+   "topic": "Trump",
+   "sources": 8,
+   "examples": [
+    {
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+     "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+     "source": "Euronews"
+    },
+    {
+     "title": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
+     "link": "https://elpais.com/us/2026-12-19/melania-trump-niega-que-los-archivos-de-epstein-tengan-informacion-vergonzosa-sobre-ella.html",
+     "source": "El País"
+    }
+   ]
+  },
+  {
+   "topic": "EUA",
+   "sources": 7,
    "examples": [
     {
      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -46,66 +98,14 @@
      "source": "The Guardian"
     },
     {
-     "title": "US retailers pull sex-talking AI toys before Christmas",
-     "link": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "US says Somali refugees without permanent residence can be deported",
-     "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-     "source": "France 24"
-    }
-   ]
-  },
-  {
-   "topic": "Israel",
-   "sources": 8,
-   "examples": [
-    {
-     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-     "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-     "source": "France 24"
-    },
-    {
-     "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-     "link": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-     "source": "Euronews"
-    }
-   ]
-  },
-  {
-   "topic": "Trump",
-   "sources": 8,
-   "examples": [
-    {
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
      "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
      "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
      "source": "Euronews"
     },
     {
-     "title": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
-     "link": "https://elpais.com/us/2026-12-19/melania-trump-niega-que-los-archivos-de-epstein-tengan-informacion-vergonzosa-sobre-ella.html",
-     "source": "El País"
-    },
-    {
-     "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
-     "link": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war",
-     "source": "Los Angeles Times"
+     "title": "Governo Trump dribla Congresso para vender quase US$ 7 bilhões em armamentos para Israel",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-dribla-congresso-para-vender-quase-us-7-bilhoes-em-armamentos-para-israel.shtml",
+     "source": "Folha — Mundo"
     }
    ]
   },
@@ -114,24 +114,24 @@
    "sources": 5,
    "examples": [
     {
-     "title": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
-     "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+     "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
      "source": "Le Monde"
     },
     {
-     "title": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-     "link": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
-     "source": "El País"
+     "title": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+     "link": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+     "source": "La Vanguardia"
     },
     {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha — Mundo"
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -140,9 +140,14 @@
    "sources": 5,
    "examples": [
     {
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
+    },
+    {
+     "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
      "title": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
@@ -153,17 +158,64 @@
      "title": "Trump's veto of latest Epstein transparency law failed. Now comes the legal war",
      "link": "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war",
      "source": "Los Angeles Times"
+    }
+   ]
+  },
+  {
+   "topic": "Chile",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
     },
     {
-     "title": "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'",
-     "link": "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
-     "source": "Times of India"
+     "title": "Chile suspends Anglo American copper mine after pollution spill",
+     "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
+     "source": "Folha — Mundo"
+    }
+   ]
+  },
+  {
+   "topic": "Christmas",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+     "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+     "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/",
+     "source": "The Japan Times"
+    },
+    {
+     "title": "Extended outage spoils Christmas trade in Harvey",
+     "link": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790",
+     "source": "ABC News"
     }
    ]
   },
   {
    "topic": "França",
-   "sources": 5,
+   "sources": 4,
    "examples": [
     {
      "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
@@ -188,117 +240,18 @@
    ]
   },
   {
-   "topic": "Netanyahu",
-   "sources": 5,
-   "examples": [
-    {
-     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-     "source": "France 24"
-    },
-    {
-     "title": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-     "link": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
-     "source": "El País"
-    },
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Rússia",
-   "sources": 5,
-   "examples": [
-    {
-     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-     "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
-     "source": "Le Monde"
-    },
-    {
-     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-     "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "topic": "Aviv",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-     "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-     "source": "France 24"
-    },
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Christmas",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "King Charles to give Christmas message from Highgrove home for first time",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-     "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "How the adzuki bean saved Christmas",
-     "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
-     "source": "The Japan Times"
-    },
-    {
-     "title": "When Christmas means spreading love and joy to those who need it most",
-     "link": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
-     "source": "ABC News"
-    }
-   ]
-  },
-  {
    "topic": "Melania",
    "sources": 4,
    "examples": [
     {
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
+    },
+    {
+     "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
      "title": "Melania Trump niega que los archivos de Epstein tengan información “vergonzosa” sobre ella",
@@ -306,14 +259,35 @@
      "source": "El País"
     },
     {
-     "title": "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'",
-     "link": "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
-     "source": "Times of India"
+     "title": "'Learn to tell the truth': Melania Trump hits back at Epstein files claim",
+     "link": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334",
+     "source": "ABC News"
+    }
+   ]
+  },
+  {
+   "topic": "Netanyahu",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
-     "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
-     "source": "South China Morning Post"
+     "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "source": "France 24"
+    },
+    {
+     "title": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+     "link": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+     "source": "La Vanguardia"
+    },
+    {
+     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+     "source": "Folha — Mundo"
     }
    ]
   },
@@ -321,11 +295,6 @@
    "topic": "Ucrânia",
    "sources": 4,
    "examples": [
-    {
-     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
     {
      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
      "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
@@ -337,9 +306,40 @@
      "source": "France 24"
     },
     {
-     "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-     "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+     "title": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
+     "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
      "source": "Le Monde"
+    },
+    {
+     "title": "Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+     "source": "The Japan Times"
+    }
+   ]
+  },
+  {
+   "topic": "Vance",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "JD Vance booed at Turning Point USA event, calls hecklers 'ankle-biters', 'cowards'",
+     "link": "https://timesofindia.indiatimes.com/world/us/i-understand-the-frustration-jd-vance-booed-at-turning-point-usa-event/articleshow/136888788.cms",
+     "source": "Times of India"
+    },
+    {
+     "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+     "source": "South China Morning Post"
+    },
+    {
+     "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+     "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+     "source": "ABC News"
+    },
+    {
+     "title": "US Vice President JD Vance jeered at conservative convention",
+     "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ]
   }
@@ -354,6 +354,34 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+     "published": "2026-12-20T02:00+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+     "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+     "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+     "published": "2026-12-20T01:15+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
+    },
+    {
+     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+     "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+     "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+     "published": "2026-12-20T00:49+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
+    },
+    {
+     "title": "Police officers injured as Israel anti-government protests turn violent",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+     "published": "2026-12-20T00:05+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg"
+    },
+    {
      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
@@ -361,7 +389,7 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
     },
     {
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
      "published": "2026-12-19T20:38+00:00",
@@ -380,34 +408,6 @@
      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
      "published": "2026-12-19T19:07+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-     "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-     "published": "2026-12-19T17:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-    },
-    {
-     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-     "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-     "published": "2026-12-19T15:59+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
-    },
-    {
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-     "published": "2026-12-19T13:01+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-     "published": "2026-12-19T12:37+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
     }
    ]
   },
@@ -419,18 +419,39 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
+     "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+     "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+     "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas…",
+     "published": "2026-12-20T03:19+00:00",
+     "image": "https://i.guim.co.uk/img/media/386c9b677bb6a2b6c0e213913f673f0aee7e8e16/0_701_5933_4749/master/5933.jpg?width=140&quality=85&auto=format&fit=max&s=112c6945e74d2931de7843b8b4ec764a"
+    },
+    {
+     "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+     "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+     "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit…",
+     "published": "2026-12-20T03:07+00:00",
+     "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f"
+    },
+    {
+     "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+     "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+     "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and…",
+     "published": "2026-12-20T02:27+00:00",
+     "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs…",
+     "published": "2026-12-20T00:29+00:00",
+     "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f"
+    },
+    {
      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
      "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the…",
      "published": "2026-12-19T23:43+00:00",
      "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067"
-    },
-    {
-     "title": "Prince William names Sydney as host of 2027 Earthshot prize as region ‘rising to meet’ challenges facing planet",
-     "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-     "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host…",
-     "published": "2026-12-19T23:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f"
     },
     {
      "title": "King Charles to give Christmas message from Highgrove home for first time",
@@ -449,30 +470,9 @@
     {
      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
      "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-     "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by…",
+     "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters…",
      "published": "2026-12-19T22:46+00:00",
      "image": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=1c05f4d06f14a3295e9a4f956b87d053"
-    },
-    {
-     "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-     "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-     "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix…",
-     "published": "2026-12-19T22:38+00:00",
-     "image": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=140&quality=85&auto=format&fit=max&s=f40160651f29251ea44f0eefae15edfd"
-    },
-    {
-     "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-     "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-     "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop…",
-     "published": "2026-12-19T20:11+00:00",
-     "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c"
-    },
-    {
-     "title": "Police and courts crack down on France’s pre-Christmas protests",
-     "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-     "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence…",
-     "published": "2026-12-19T19:19+00:00",
-     "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a"
     }
    ]
   },
@@ -549,6 +549,20 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
     {
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+     "published": "2026-12-20T03:30+00:00",
+     "image": ""
+    },
+    {
+     "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+     "link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+     "published": "2026-12-20T00:26+00:00",
+     "image": ""
+    },
+    {
      "title": "Chile suspends Anglo American copper mine after pollution spill",
      "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
      "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
@@ -589,20 +603,6 @@
      "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
      "published": "2026-12-19T16:49+00:00",
      "image": ""
-    },
-    {
-     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-     "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
-     "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
-     "published": "2026-12-19T16:48+00:00",
-     "image": ""
-    },
-    {
-     "title": "US retailers pull sex-talking AI toys before Christmas",
-     "link": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf",
-     "summary": "Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.",
-     "published": "2026-12-19T16:43+00:00",
-     "image": ""
     }
    ]
   },
@@ -613,6 +613,20 @@
    "region": "europa",
    "url": "https://www.france24.com/en/rss",
    "items": [
+    {
+     "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+     "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
+     "summary": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the…",
+     "published": "2026-12-19T22:59+00:00",
+     "image": "https://s.france24.com/media/display/336472e8-fbff-11f1-8b5f-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-19T22-17-31-888Z.jpg"
+    },
+    {
+     "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+     "link": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+     "summary": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet…",
+     "published": "2026-12-19T22:56+00:00",
+     "image": "https://s.france24.com/media/display/c51a8f4e-fbfd-11f1-b268-216aed18483f/w:1024/p:16x9/capture-0edea05e.jpg"
+    },
     {
      "title": "Nigeria faces widespread electricity outage",
      "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
@@ -654,20 +668,6 @@
      "summary": "Philipp Turle gives us his analysis.",
      "published": "2026-12-19T16:37+00:00",
      "image": "https://s.france24.com/media/display/7a0c0132-fbca-11f1-9b90-216aed18483f/w:1024/p:16x9/2026-12-19T160420Z-1108572943-RC23BPAV7449-RTRMADP-3-FRANCE-PROTEST.jpg"
-    },
-    {
-     "title": "US says Somali refugees without permanent residence can be deported",
-     "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-     "summary": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\"",
-     "published": "2026-12-19T16:22+00:00",
-     "image": "https://s.france24.com/media/display/2cc31d72-fbc8-11f1-89f5-216aed18483f/w:1024/p:16x9/capture-b4d57fce.jpg"
-    },
-    {
-     "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
-     "link": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
-     "summary": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities. The country has seen successive weeks…",
-     "published": "2026-12-19T15:17+00:00",
-     "image": "https://s.france24.com/media/display/89909472-fbdb-11f1-9978-c96e65c7c051/w:1024/p:16x9/2741b38e0db12d7d3db9a3febf382ed349ce04c3.jpg"
     }
    ]
   },
@@ -679,16 +679,30 @@
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
     {
+     "title": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
+     "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
+     "summary": "L’UE a annoncé préparer « un protocole d’urgence » en cas « d’actes hostiles » envers ses Etats membres. La Roumanie a abattu, samedi après-midi, un drone ayant violé son espace aérien au-dessus de la mer Noire, au…",
+     "published": "2026-12-20T04:31+00:00",
+     "image": "https://img.lemde.fr/2026/12/19/94/0/6628/3314/644/322/60/0/fb12079_ftp-1-rkq8kqbr0lxm-2026-12-19t173603z-1466138626-rc2yapawoi8i-rtrmadp-3-ukraine-crisis-romania-blacksea.JPG"
+    },
+    {
+     "title": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+     "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+     "summary": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné…",
+     "published": "2026-12-20T01:46+00:00",
+     "image": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg"
+    },
+    {
      "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
      "link": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
-     "summary": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions…",
+     "summary": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et…",
      "published": "2026-12-19T21:19+00:00",
      "image": "https://img.lemde.fr/2026/12/19/367/0/3283/1641/644/322/60/0/dca5144_ftp-1-zotk064zli2h-afp-e32b7ke.jpg"
     },
     {
-     "title": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
+     "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
      "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-     "summary": "Des manifestants ont bloqué l’un des principaux axes routiers de la métropole de Tel-Aviv. Selon la police, six policiers ont été blessés et ont nécessité des soins médicaux.",
+     "summary": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers blessés.",
      "published": "2026-12-19T20:05+00:00",
      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg"
     },
@@ -700,7 +714,7 @@
      "image": "https://img.lemde.fr/2026/12/18/500/0/6000/3000/644/322/60/0/2ea334f_ftp-1-mopl4mlogyau-2026-12-18t174240z-1413529956-rc2l7pabi46g-rtrmadp-3-serbia-blast.JPG"
     },
     {
-     "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
+     "title": "Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.",
      "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
      "summary": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une…",
      "published": "2026-12-19T18:48+00:00",
@@ -719,20 +733,6 @@
      "summary": "Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine.",
      "published": "2026-12-19T16:39+00:00",
      "image": "https://img.lemde.fr/2026/12/19/552/0/6628/3314/644/322/60/0/aa19acf_ftp-1-sjiaraqaphgf-2026-12-19t121436z-659578757-rc2yapawoi8i-rtrmadp-3-ukraine-crisis-romania-blacksea.JPG"
-    },
-    {
-     "title": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-     "summary": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grandes banques du pays, au motif qu’en posséder un dans son domicile porte chance et profite aux finances des…",
-     "published": "2026-12-19T16:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/18/590/0/7090/3545/644/322/60/0/817f91e_upload-1-pvxjfqrihwsu-afp-20260731-c3md9mx-v1-highres-skoreastocks.jpg"
-    },
-    {
-     "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
-     "summary": "Le parti chiite multiplie manifestations et blocages des routes pour empêcher l’Etat de lui interdire ses activités militaires. La crise ravive les divisions confessionnelles et politiques dans une société ébranlée par…",
-     "published": "2026-12-19T13:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/15/194/0/6870/3435/644/322/60/0/9b0dd11_ftp-1-thdunqggwy7o-2026-12-15t125836z-1181136981-rc2c8paaetxs-rtrmadp-3-lebanon-security-hezbollah-protests.JPG"
     }
    ]
   },
@@ -809,6 +809,27 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
+     "title": "La Generalitat propone tramitar de urgencia la ley para agilizar la construcción de vivienda",
+     "link": "https://elpais.com/espana/catalunya/2026-12-20/la-generalitat-propone-tramitar-de-urgencia-la-ley-para-agilizar-la-construccion-de-vivienda.html",
+     "summary": "La norma busca reducir la burocracia para obtener licencias de obra eliminando los trámites “farragosos” y acortando los plazos de tramitación",
+     "published": "2026-12-20T04:30+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/3VY23HTDSRHYLCJC44FC3PETG4.JPG?auth=235be72a7a0cbf03b4f071806817010e6da38355f85f9adf0fbcfc55dc21fcc3"
+    },
+    {
+     "title": "Maragall, el ‘president’ de un tripartito de infarto",
+     "link": "https://elpais.com/espana/catalunya/2026-12-20/maragall-el-president-de-un-tripartito-de-infarto.html",
+     "summary": "No hubo paz política en los tres años en que el ‘expresident’ estuvo al frente de la Generalitat, una legislatura que culminó con el nuevo Estatut",
+     "published": "2026-12-20T04:30+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/VRGFQ6CJKRAC7AX6P4Z5ZFTDBU.jpg?auth=136045fa580fd4bee6781e8aff391370077176289987a6a080eb052a427eb9ae"
+    },
+    {
+     "title": "No hace falta gastar una fortuna para tener un buen aspirador sin cable: probamos cuatro modelos premium por menos de 300 euros",
+     "link": "https://elpais.com/escaparate/comparativas/mejores-aspiradores-sin-cable-pro-por-menos-de-300-euros.html",
+     "summary": "Analizamos su potencia de succión, autonomía, manejo y accesorios para descubrir si están a la altura de opciones más caras",
+     "published": "2026-12-20T04:30+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/JZZKR73ROJHF7NMSBTZJ3YMAZA.png?auth=09d7f095f141cf30aa5638be08fc0361e7871412037fc6d8988441501f836c86"
+    },
+    {
      "title": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
      "link": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
      "summary": "Los galardones de los productores confirman el buen año del audiovisual español. Raúl Arévalo y Carmen Machi ganan los premios de interpretación en televisión",
@@ -842,27 +863,6 @@
      "summary": "El preparador argentino firma hasta 2028 con el equipo ilicitano. Será su tercera aventura en España tras dirigir al Celta y el Alavés",
      "published": "2026-12-19T21:17+00:00",
      "image": "https://imagenes.elpais.com/resizer/v2/ZRIZGN3IOIZWV6YUFD5TJ223KQ.jpg?auth=26a51e9a4f2a6c12584864444d24ead1d6c590a7efb266a8eefb5bd25528d103"
-    },
-    {
-     "title": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-     "link": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
-     "summary": "El ex primer ministro llama “fascista” a Yair Golán, el ministro que ha sucedido a Ben Gvir, en una protesta que deja 11 arrestados y 10 policías heridos",
-     "published": "2026-12-19T21:13+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/JTIRZYCHZBIZRD5YIE3G3NWJ2I.jpg?auth=19f15dbbbffed649e74d9f858209c4b522e91efc95171fe5fe89f31dfcc80661"
-    },
-    {
-     "title": "Toda España menos Canarias y Navarra, bajo aviso por ‘Diane’, que ha dejado una ola de casi 19 metros",
-     "link": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-     "summary": "Lo peor está en Asturias, Cantabria y Galicia, que sufren un “temporal marítimo extraordinario, uno de los más adversos de los últimos años”, con avisos rojos por olas de hasta 12 metros",
-     "published": "2026-12-19T20:57+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/AKWDLUQBONGJFNXR6EDADKBOIM.jpg?auth=fd345c9112cd915543696eddc53486a9f3f79b4396ccde3b65b429c111d1daf7"
-    },
-    {
-     "title": "Los Mossos investigan un asalto de día a una joyería de La Maquinista de Barcelona",
-     "link": "https://elpais.com/espana/catalunya/2026-12-19/los-mossos-investigan-un-asalto-de-dia-a-una-joyeria-de-la-maquinista-de-barcelona.html",
-     "summary": "Un grupo encapuchados se han llevado todas las joyas que han podido en pocos minutos",
-     "published": "2026-12-19T20:43+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/FNJVV5VAHVPNPEAA5UYRWDYNDA.jpg?auth=bdbfa45ae9475a70f769376eeb29ebcf072e3390437e9436ddc2d41ea1f31697"
     }
    ]
   },
@@ -873,6 +873,27 @@
    "region": "espanha",
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
+    {
+     "title": "La alfombra roja valora los mejores trabajos de los nominados en los Premios Forqué de cine",
+     "link": "https://www.lavanguardia.com/gente/20261220/11713251/forque-actores-nominados-companeros-el-castillo-guitarricadelafuente.html",
+     "summary": "Pedimos a actrices y actores que escojan cuál es el trabajo que más les ha gustado o sorprendido de sus compañeros nominados: junto con ‘La bola negra’, Guitarricadelafuente y ‘El castillo’ son los ganadores",
+     "published": "2026-12-19T23:57+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/20/6b27183e0d586.jpeg"
+    },
+    {
+     "title": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+     "link": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+     "summary": "La policía cargó contra una multitud de personas que se manifestaban de manera violenta en Tel Aviv",
+     "published": "2026-12-19T23:36+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/20/6b270cfe5d504.jpeg"
+    },
+    {
+     "title": "Regalos de Navidad",
+     "link": "https://www.lavanguardia.com/opinion/20261220/11712834/regalos-navidad.html",
+     "summary": "Los expertos hacen cola para decirnos que se avecinan catástrofes a manos de la inteligencia artificial, incluso que el 2027 será el año en el que los robots nos reducirán a la condición de mascotas o, quizá mejor…",
+     "published": "2026-12-19T23:30+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b26942f37758.jpeg"
+    },
     {
      "title": "El ladrón está en el ordenador",
      "link": "https://www.lavanguardia.com/opinion/20261220/11712826/ladron-esta-ordenador.html",
@@ -907,27 +928,6 @@
      "summary": "El gobierno desgasta, como la lluvia moja o la vida mata: hay que asumirlo, Abascal",
      "published": "2026-12-19T23:30+00:00",
      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1eea2010d7e.r_d.957-571-0.jpeg"
-    },
-    {
-     "title": "Vedetes de tanatorio",
-     "link": "https://www.lavanguardia.com/opinion/20261220/11712835/vedetes-tanatorio.html",
-     "summary": "Hay quien ve en la muerte de otro una oportunidad para ganar notoriedad",
-     "published": "2026-12-19T23:30+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/16/6b226cb3dd8ed.jpeg"
-    },
-    {
-     "title": "Un alcalde global",
-     "link": "https://www.lavanguardia.com/opinion/20261220/11711956/alcalde-global.html",
-     "summary": "Maragall enamoraba, y no solo a los barceloneses; se notaba que disfrutaba, irradiaba energía",
-     "published": "2026-12-19T23:30+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1f26b1c4309.r_d.785-936-0.jpeg"
-    },
-    {
-     "title": "El pesebre y el calendario",
-     "link": "https://www.lavanguardia.com/opinion/20261220/11712839/pesebre-calendario.html",
-     "summary": "El tiempo, el calendario y el reloj tienen algo en común: organizan nuestras vidas; las ordenan",
-     "published": "2026-12-19T23:30+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b26bc44aed95.jpeg"
     }
    ]
   },
@@ -946,53 +946,53 @@
      "image": "https://static.eldiario.es/clip/b336931c-c94b-4437-bcf1-be48d38b40dc_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
+     "title": "Todo va mal. Pero, ¿quién sabe?",
+     "link": "https://www.eldiario.es/opinion/zona-critica/mal_129_13748458.html",
+     "summary": "En 2008 todo reventó: desde los patrones morales, considerados desmoralizantes, hasta la cordura macroeconómica, descartada porque lo urgente (la amenaza de colapso) siempre va antes que lo importante (la sostenibilidad…",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/87d3c46c-b384-40d2-abae-c0546d5bf093_16-9-discover-aspect-ratio_default_0_x1059y532.jpg"
+    },
+    {
+     "title": "La última mano gana el coche (y eso es lo que nos pasa)",
+     "link": "https://www.eldiario.es/opinion/zona-critica/ultima-mano-gana-coche-pasa_129_13748471.html",
+     "summary": "El juego consiste en que hay “personas que tratan de excluir a otras personas para evitar ser excluidas otras”. Algo así como los venezolanos en EEUU que votaron a Trump pensando que su ICE expulsaría a otros y no a…",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/9b1b1efc-36e4-4e89-9f8f-d1c4b04ce253_16-9-discover-aspect-ratio_default_0_x405y471.jpg"
+    },
+    {
+     "title": "La novela de una sociedad enferma",
+     "link": "https://www.eldiario.es/contracorriente/novela-sociedad-enferma_132_13748765.html",
+     "summary": "“Privatizar” prácticamente todo el Ministerio del Interior para evitar que llegue al poder judicial información incriminatoria de Mariano Rajoy sería la máxima expresión de la corrupción, si no fuera porque el caso…",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/02eceb85-38e4-41eb-827f-0c5061d1ac05_16-9-discover-aspect-ratio_default_0_x1144y450.jpg"
+    },
+    {
+     "title": "Madrid y el triunfo del espíritu evangélico",
+     "link": "https://www.eldiario.es/opinion/zona-critica/madrid-triunfo-espiritu-evangelico_129_13748338.html",
+     "summary": "En el Madrid actual tampoco hay tiempo ni energía para pensar en la mente humana ni en la belleza. El liderazgo de Isabel Díaz Ayuso es trumpista, antiintelectual, refractario al estilo y al buen gusto. Y es claramente…",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/683c1d85-28d8-49cb-959b-f9840a12199c_16-9-discover-aspect-ratio_default_0_x1145y632.jpg"
+    },
+    {
+     "title": "Diez apuntes sobre el debate en torno a la brecha de género en el voto",
+     "link": "https://www.eldiario.es/opinion/tribuna-abierta/diez-apuntes-debate-torno-brecha-genero-voto_129_13748646.html",
+     "summary": "Se ha abierto un intenso debate sobre la brecha de género en el voto. No estamos ante una discusión menor: habla de transformaciones culturales, de cómo nos relacionamos y de la necesidad de construir mayorías En los…",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/e483d6ee-f1f6-4918-9cb6-ef940c3bea7f_16-9-discover-aspect-ratio_default_0_x1163y495.jpg"
+    },
+    {
+     "title": "La plaga",
+     "link": "https://www.eldiario.es/opinion/plaga_131_13748806.html",
+     "summary": "Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos”",
+     "published": "2026-12-19T20:41+00:00",
+     "image": "https://static.eldiario.es/clip/d1c26f6d-7db0-4aad-a0d7-86e19af33e75_16-9-discover-aspect-ratio_default_0.jpg"
+    },
+    {
      "title": "Cancelan el preestreno de 'Dune 3' en varias ciudades de China tras unas referencias al dalái lama",
      "link": "https://www.eldiario.es/cultura/cancelan-preestrenos-dune-3-china-referencias-dalai-lama_1_13748893.html",
      "summary": "La revista especializada estadounidense 'The Hollywood Reporter', que cita a varias fuentes conocedoras del asunto en Pekín, atribuyó la decisión a una intervención de las autoridades cinematográficas chinas ‘Dune…",
      "published": "2026-12-19T19:41+00:00",
      "image": "https://static.eldiario.es/clip/e24a772b-c86c-4829-906e-4be2df057e3f_16-9-discover-aspect-ratio_default_0_x876y147.jpg"
-    },
-    {
-     "title": "Tenerife pausa el bullicio del odio con un sábado de encuentro entre vecinos y supervivientes de la ruta canaria",
-     "link": "https://www.eldiario.es/canariasahora/migraciones/tenerife-pausa-bullicio-odio-sabado-encuentro-vecinos-supervivientes-ruta-canaria_130_13748814.html",
-     "summary": "Familias de la isla se han desplazado este sábado hasta el exterior del campamento de Las Raíces para compartir comida, música e historias con los migrantes Hemeroteca - Artistas, periodistas, activistas e influencers…",
-     "published": "2026-12-19T19:12+00:00",
-     "image": "https://static.eldiario.es/clip/3083f8c0-5cfc-41c8-a353-9ae4644c9cf8_16-9-discover-aspect-ratio_default_1158311.jpg"
-    },
-    {
-     "title": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
-     "link": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
-     "summary": "La entidad es la encargada de impulsar la digitalización en España y gestionar los dominios de internet terminados en .es Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las…",
-     "published": "2026-12-19T18:16+00:00",
-     "image": "https://static.eldiario.es/clip/f3377236-a53b-4b22-b100-c99f18035480_16-9-discover-aspect-ratio_default_0_x1296y460.jpg"
-    },
-    {
-     "title": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
-     "link": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
-     "summary": "Las notificaciones de brechas de datos se triplican en el último año, en parte por el uso de la IA, aunque los expertos avisan de que muchas se habrían evitado \"arreglando cosas básicas\" GLS denuncia un ciberataque que…",
-     "published": "2026-12-19T17:15+00:00",
-     "image": "https://static.eldiario.es/clip/35bbd4be-8055-4358-8db4-b166353d1dcf_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "title": "El 54% de los municipios andaluces tendrá \"problemas de despoblación\" en 2027 al reunir menos de 3.000 habitantes",
-     "link": "https://www.eldiario.es/andalucia/54-municipios-andaluces-tendra-problemas-despoblacion-2027-reunir-3-000-habitantes_1_13748136.html",
-     "summary": "La cifra aumenta añadiéndose dos localidades con respecto al año pasado. La Junta publica una serie de deducciones fiscales aplicables en el impuesto de transmisiones patrimoniales o por nacimientos La despoblación…",
-     "published": "2026-12-19T16:45+00:00",
-     "image": "https://static.eldiario.es/clip/e5fb379b-1175-4bdd-821e-c01fa6151163_16-9-discover-aspect-ratio_default_0.jpg"
-    },
-    {
-     "title": "Rumanía derriba un dron que había violado su espacio aéreo sobre el mar Negro",
-     "link": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
-     "summary": "Este incidente se produce un día después de que tres barcos comerciales que navegaban en aguas territoriales rumanas sufrieran impactos de drones Polonia dice que dos misiles rusos y un dron que se dirigían contra…",
-     "published": "2026-12-19T16:03+00:00",
-     "image": "https://static.eldiario.es/clip/21416b32-6710-48d5-8823-a5eb6e9ff242_16-9-discover-aspect-ratio_default_0_x944y783.jpg"
-    },
-    {
-     "title": "El papa León XIV recibió en audiencia privada a Juan Carlos I",
-     "link": "https://www.eldiario.es/sociedad/papa-leon-xiv-recibio-audiencia-privada-juan-carlos-i_1_13748627.html",
-     "summary": "Es el primer encuentro del rey emérito con un papa desde su abdicación en junio de 2014 El Papa recibirá este sábado a Juan Carlos I en una audiencia privada a petición del emérito El papa León XIV recibió en el…",
-     "published": "2026-12-19T15:02+00:00",
-     "image": "https://static.eldiario.es/clip/50b63813-4ec0-4e3e-8c89-d6cb6a837a4f_16-9-discover-aspect-ratio_default_0_x1167y517.jpg"
     }
    ]
   },
@@ -1003,6 +1003,27 @@
    "region": "americas",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
+    {
+     "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+     "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+     "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+     "published": "2026-12-20T01:07+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+     "published": "2026-12-20T00:59+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+     "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+     "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+     "published": "2026-12-19T23:59+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00bujold-bpgq/00bujold-bpgq-mediumSquareAt3X.jpg"
+    },
     {
      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
@@ -1037,27 +1058,6 @@
      "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
      "published": "2026-12-19T15:37+00:00",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-     "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-     "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
-     "published": "2026-12-19T14:20+00:00",
-     "image": ""
-    },
-    {
-     "title": "Short Story",
-     "link": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-     "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
-     "published": "2026-12-19T11:23+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/19themorning-nl/19themorning-nl-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "The Canadian Books We Loved in 2026",
-     "link": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
-     "summary": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
-     "published": "2026-12-19T11:00+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-canada-letter-wtgp/19int-canada-letter-wtgp-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -1134,60 +1134,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "River Plate le gana 3-0 a Belgrano en la final del Trofeo de Campeones en Córdoba",
-     "link": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/",
-     "summary": "En el estadio Mario Alberto Kempes, el Millonario y el Pirata definen el último título local del año. Transmiten ESPN Premium y TNT Sports",
-     "published": "2026-12-19T23:51+00:00",
-     "image": "https://www.infobae.com/resizer/v2/ME2V4IHFTBG5FNO4IGQZZ3H5C4.JPG?auth=eacf8c7f723a3abbf4c3fe887eb19c3ab21c0cafe83d1a62d8946bfdc3272864&smart=true&width=3588&height=2018"
+     "title": "Predicción del clima: estas son las temperaturas en Zaragoza",
+     "link": "https://www.infobae.com/espana/2026/12/20/prediccion-del-clima-estas-son-las-temperaturas-en-zaragoza/",
+     "summary": "Los fenómenos meteorológicos y análisis de probabilidad permiten dar información sobre la temperatura, lluvias y vientos para las próximas horas",
+     "published": "2026-12-20T04:48+00:00",
+     "image": "https://www.infobae.com/resizer/v2/ROEZ55N4QFBO7GWC7V5PFYFNCA.png?auth=d56ee5315b40ed3e37843718fec236fb2d2ad46e8fb547e075f2cb2a068dbd36&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Galletas rústicas de avena molida, jengibre y piloncillo en sartén: listas en 18 minutos sin horno ni harina refinada",
-     "link": "https://www.infobae.com/mexico/2026/12/19/galletas-rusticas-de-avena-molida-jengibre-y-piloncillo-en-sarten-listas-en-18-minutos-sin-horno-ni-harina-refinada/",
-     "summary": "Esta opción es una excelente alternativa si deseas evitar azúcar refinada para lograr un postre rico y saludable",
-     "published": "2026-12-19T23:51+00:00",
-     "image": "https://www.infobae.com/resizer/v2/LKSWW4QMCNEOBCS6CQOJPYOPWI.png?auth=0731f55833e37032cd6cf0bff3c247167eed69f6476897ce048aedd56f5913fe&smart=true&width=2752&height=1536"
+     "title": "Predicción del clima: estas son las temperaturas en Mazatlán",
+     "link": "https://www.infobae.com/mexico/2026/12/20/prediccion-del-clima-estas-son-las-temperaturas-en-mazatlan/",
+     "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
+     "published": "2026-12-20T04:48+00:00",
+     "image": "https://www.infobae.com/resizer/v2/HJMB5EHFXJAFVEP6G54S6MDVPY.png?auth=1b59a030acc815aa514a55a1b77809e853ea9b5212908a05b00164551ecc8fa8&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Once Caldas vs. América de Cali - EN VIVO la gran final de la Copa BetPlay: minuto a minuto del partido en Palogrande",
-     "link": "https://www.infobae.com/colombia/deportes/2026/12/19/once-caldas-vs-america-en-vivo-la-gran-final-de-la-copa-betplay-minuto-a-minuto-del-partido-en-palogrande/",
-     "summary": "La “Mechita” se llevó la ventaja en el juego de ida disputado en Cali y ahora en Manizales enfrenta a un “Blanco Blanco” con la necesidad de empatar la serie y la motivación de su gente",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/AJCQLGOYCZFODIV36B5M22GNI4.jpg?auth=a91e8be4d725a347e16fda3ac334a7975883e82ecdf7e379c4b36f52d0973945&smart=true&width=900&height=601"
+     "title": "Predicción del estado del tiempo en Culiacán Rosales para este domingo 20 de diciembre",
+     "link": "https://www.infobae.com/mexico/2026/12/20/prediccion-del-estado-del-tiempo-en-culiacan-rosales-para-este-domingo-20-de-diciembre/",
+     "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
+     "published": "2026-12-20T04:48+00:00",
+     "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Temblor hoy en México: Se registran sismos en Chiapas y Oaxaca",
-     "link": "https://www.infobae.com/mexico/2026/12/19/temblor-hoy-en-mexico-noticias-actividad-sismica-19-de-diciembre-de-2026/",
-     "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/JVVEP6QTBREZXCGASEOJ4K4DBU.jpg?auth=cac3824dad5f613687f5cac23de396052b4a526422bd400907c85262aeffb8af&smart=true&width=1920&height=1080"
+     "title": "Clima: las temperaturas que predominarán este 20 de diciembre en Santiago Ixcuintla",
+     "link": "https://www.infobae.com/mexico/2026/12/20/clima-las-temperaturas-que-predominaran-este-20-de-diciembre-en-santiago-ixcuintla/",
+     "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
+     "published": "2026-12-20T04:47+00:00",
+     "image": "https://www.infobae.com/resizer/v2/V55K73VDGZGBJP3URF3KFHH7YQ.png?auth=9394ef9f492638265edb585b9d92cd7caf11c52de86ca61132dbed0926cb3a98&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Cómo cuidar a perros y gatos en Navidad y Año Nuevo: pirotecnia, calor y alimentos peligrosos",
-     "link": "https://www.infobae.com/perros-y-gatos/2026/12/19/como-cuidar-a-perros-y-gatos-en-navidad-y-ano-nuevo-pirotecnia-calor-y-alimentos-peligrosos/",
-     "summary": "Especialistas veterinarios dialogaron con Infobae y brindaron recomendaciones para reducir la ansiedad, prevenir intoxicaciones, evitar extravíos y resguardar el bienestar de los animales domésticos durante las…",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/UOKJUNJ5TNHPPDC4KXSWJGQQNM.jpg?auth=fbafc8dc1ba46377cc5baca29e38eba4ae7432b88918f5e23fa48ac84a8f36ab&smart=true&width=1456&height=816"
+     "title": "Clima en Ecatepec: conoce el pronóstico y prepárate antes de salir",
+     "link": "https://www.infobae.com/mexico/2026/12/20/clima-en-ecatepec-conoce-el-pronostico-y-preparate-antes-de-salir/",
+     "summary": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
+     "published": "2026-12-20T04:47+00:00",
+     "image": "https://www.infobae.com/resizer/v2/WHC4WVADFJFFZKHHRCTDSAEVOE.png?auth=dedba864f0a8bf1abeda6eae563dc5b7c72c7857103d8d1428e29833c20dd16a&smart=true&width=1920&height=1080"
     },
     {
-     "title": "La Justicia chilena ordenó detener por diez días las operaciones de una mina por la contaminación de un río de Santiago",
-     "link": "https://www.infobae.com/america/america-latina/2026/12/19/la-justicia-chilena-ordeno-detener-por-diez-dias-las-operaciones-de-una-mina-por-la-contaminacion-de-un-rio-de-santiago/",
-     "summary": "El Segundo Tribunal Ambiental acogió la solicitud de la Superintendencia del Medio Ambiente tras una nueva descarga de solución ácida con metales al estero San Francisco, afluente del río Mapocho",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/P2KQTGT3GZH4LCAX44CH22ZJXI.jpg?auth=3b93b91230da361daceeab55d87f944e62f7614626881c3835bfe40517ca4236&smart=true&width=1920&height=1080"
+     "title": "Clima en Acapulco de Juárez: cuál será la temperatura máxima y mínima este 20 de diciembre",
+     "link": "https://www.infobae.com/mexico/2026/12/20/clima-en-acapulco-de-juarez-cual-sera-la-temperatura-maxima-y-minima-este-20-de-diciembre/",
+     "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
+     "published": "2026-12-20T04:47+00:00",
+     "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080"
     },
     {
-     "title": "La boda de Tini Stoessel y Rodrigo De Paul, en vivo: se filtró la primera imagen de la ambientación",
-     "link": "https://www.infobae.com/teleshow/2026/12/19/la-boda-de-tini-stoessel-y-rodrigo-de-paul-en-vivo-la-llegada-de-los-famosos/",
-     "summary": "La cantante y el futbolista celebran su casamiento rodeados de familiares, amigos y figuras del espectáculo. Todos los detalles de un día soñado",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/PNR66F2KSFDUBF4743AMTBGKYY.png?auth=27390d5e0af1418c8c3502c4653b2ef19a1b0ef3b8c41038a835bd37a580f38a&smart=true&width=2752&height=1536"
+     "title": "Conoce el clima de este 20 de diciembre en Monterrey",
+     "link": "https://www.infobae.com/mexico/2026/12/20/conoce-el-clima-de-este-20-de-diciembre-en-monterrey/",
+     "summary": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
+     "published": "2026-12-20T04:46+00:00",
+     "image": "https://www.infobae.com/resizer/v2/M7AFGNJ4PBDE5NPOAHOJPNX3CA.png?auth=566ac7994b53ddb22982c4b1462dd63941d1dc4fdf4c481cd26a4ab6567c0a54&smart=true&width=1920&height=1080"
     },
     {
-     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy sábado 19 de diciembre: afectada la circulación en Paseo de la Reforma",
-     "link": "https://www.infobae.com/mexico/2026/12/19/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-sabado-19-de-diciembre/",
-     "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-     "published": "2026-12-19T23:50+00:00",
-     "image": "https://www.infobae.com/resizer/v2/HDMOYILQ3JBA5HERJL55LBVOWY.jpg?auth=34cea349940326c43264bbace8688473fe606f542d2ba4a87d2cbe7ac98fe535&smart=true&width=1920&height=1080"
+     "title": "Tijuana: la predicción del tiempo para este 20 de diciembre",
+     "link": "https://www.infobae.com/mexico/2026/12/20/tijuana-la-prediccion-del-tiempo-para-este-20-de-diciembre/",
+     "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
+     "published": "2026-12-20T04:46+00:00",
+     "image": "https://www.infobae.com/resizer/v2/WPARXUCXRBAUDOFWVSYF6BBGTU.png?auth=c94d658a5d0474ea3b4a07b4c9a910a1473dd7f169b06dbfb545d76ac024840b&smart=true&width=1920&height=1080"
     }
    ]
   },
@@ -1199,59 +1199,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "Deportivo Madryn conquista o acesso e estreará na primeira divisão argentina em 2027",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/deportivo-madryn-conquista-o-acesso-e-estreara-na-primeira-divisao-argentina-em-2027.shtml",
-     "summary": "O surpreendente Deportivo Madryn estreará em 2027 na primeira divisão do futebol argentino após vencer o Colón de Santa Fe por 3 a 2, neste sábado (19), na partida de volta da final do torneio Reducido (mata-mata de…",
-     "published": "2026-12-19T23:44+00:00",
+     "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+     "summary": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em…",
+     "published": "2026-12-20T02:27+00:00",
      "image": ""
     },
     {
-     "title": "Segurança ou discriminação: Leitores divergem sobre revistas para acessar praias",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/seguranca-ou-discriminacao-leitores-divergem-sobre-revistas-para-acessar-praias.shtml",
-     "summary": "Absurdo! Sou totalmente contra. Se for isso mesmo, é caso de a população se revoltar. Uma das medidas mais ultrajantes no que cerceia o direito de ir e vir. A praia é pública e das pessoas. Izabel Karolina Mello Furtado…",
-     "published": "2026-12-19T23:30+00:00",
+     "title": "A dívida indexada",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
+     "summary": "De tempos em tempos as pessoas procuram um culpado pelos juros elevados no Brasil , na esperança de que o problema possa ser solucionado sem maiores sacrifícios do governo ou da sociedade. A bola da vez é a indexação da…",
+     "published": "2026-12-20T02:10+00:00",
      "image": ""
     },
     {
-     "title": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
-     "summary": "A Raízen acertou a contratação dos bancos Moelis & Company e Citigroup para conduzir a venda de seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a operação. Procurados…",
-     "published": "2026-12-19T23:30+00:00",
+     "title": "Saiba como lavar e quando é preciso trocar dez utensílios usados na cozinha",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/comida/2026/12/saiba-como-lavar-e-quando-e-preciso-trocar-dez-utensilios-usados-na-cozinha.shtml",
+     "summary": "Na cozinha, a sujeira mais perigosa costuma ser a invisível. Um frango cru de aspecto saudável pode carregar salmonela , por exemplo, e contaminar tudo o que entrar em contato com ele. Leia mais (12/19/2026 - 23h00)",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Por fim do acordão da impunidade e pela reforma do Supremo",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/por-fim-do-acordao-da-impunidade-e-pela-reforma-do-supremo.shtml",
-     "summary": "A terceira passagem de Luiz Inácio Lula da Silva pela Presidência da República se encerra, na política, sem brilho ou marca que não seja a da acomodação a um estado de coisas institucional em degradação. Se restaurou a…",
-     "published": "2026-12-19T23:12+00:00",
+     "title": "Receita de campanha é maior que de última eleição com doação empresarial, e custo pode subir",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/receita-de-campanha-e-maior-que-de-ultima-eleicao-com-doacao-empresarial-e-custo-pode-subir.shtml",
+     "summary": "A arrecadação das campanhas eleitorais no Brasil supera, desde 2022, o patamar registrado em 2014, última eleição com financiamento empresarial. A volta das doações irrestritas de pessoas jurídicas , aprovada ao fim…",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     },
     {
-     "title": "O que se dizia no Natal de 2014, antes da explosão de crises que nos assombram até hoje",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
-     "summary": "O fantasma de Dilma 2 assombra Lula 4 e também quem se ocupe de modo ponderado de política e economia ou se preocupe com a vida comum, com um mínimo de paz e com a dureza que é ganhar o sustento. O primeiro ano do…",
-     "published": "2026-12-19T23:10+00:00",
+     "title": "Lula faz você achar que deve, mas entreguei além das expectativas, diz Haddad",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-faz-voce-achar-que-deve-mas-entreguei-alem-das-expectativas-diz-haddad.shtml",
+     "summary": "Fernando Haddad recebeu a Folha na semana passada em sua casa, em São Paulo , para uma entrevista -a primeira desde que, num encontro com Lula , ficou decidido que ele não participaria do quarto governo do petista. Leia…",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Morre Eliseu Alves, criador da Embrapa, aos 95 anos",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
-     "summary": "Morreu neste sábado (19), aos 95 anos, o engenheiro agrônomo Eliseu Alves , um dos fundadores da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e um dos responsáveis por idealizar o modelo de pesquisa que ajudou…",
-     "published": "2026-12-19T22:54+00:00",
+     "title": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nascidos-na-republica-velha-centenarios-dizem-continuar-votando-por-dever-civico.shtml",
+     "summary": "Apesar de o voto não ser obrigatório para quem já completou 70 anos, 3.313 centenários compareceram às urnas no segundo turno das eleições de 2026. A quantidade de eleitores com 100 anos ou mais foi a maior em qualquer…",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     },
     {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "summary": "Manifestantes entraram em confronto com a polícia neste sábado (19) em Tel Aviv , Israel , durante atos contra o novo governo do país. Milhares de pessoas participaram dos protestos incentivados pelo…",
-     "published": "2026-12-19T22:47+00:00",
+     "title": "Quase fui vítima de um golpe literário",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/quase-fui-vitima-de-um-golpe-literario.shtml",
+     "summary": "No dia 18 de novembro, recebi um email que despertou a minha atenção. Vinha de uma das editoras mais desejadas e respeitadas da Inglaterra , por onde já passaram T.S Eliot, Samuel Beckett e Sylvia Plath. Leia mais…",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     },
     {
-     "title": "'Duvido que todo o contingente do canal cumpra cegamente os comandos', diz leitora sobre grupo 'Exército do Lula'",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/duvido-que-todo-o-contingente-do-canal-cumpra-cegamente-os-comandos-diz-leitora-sobre-grupo-exercito-do-lula.shtml",
-     "summary": "'Exército do Lula' Leia mais (12/19/2026 - 19h40)",
-     "published": "2026-12-19T22:40+00:00",
+     "title": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
+     "summary": "Em meio a uma crise de popularidade e maus resultados econômicos, o presidente do Chile , José Antonio Kast , oficializou na sexta-feira (18) a sua quarta reforma ministerial em nove meses de mandato. A mais recente…",
+     "published": "2026-12-20T02:00+00:00",
      "image": ""
     }
    ]
@@ -1264,60 +1264,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Cinco dias após enchente, moradores do Jardim Pantanal seguem com casas alagadas e cobram soluções de subprefeito em SP",
-     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/cinco-dias-apos-enchente-moradores-do-jardim-pantanal-seguem-com-casas-alagadas-e-cobram-solucoes-de-subprefeito-em-sp.ghtml",
-     "summary": "Cinco dias após enchente, moradores do Jd. Pantanal seguem com casas alagadas e cobram soluções Cinco dias depois da enchente que atingiu o Jardim Pantanal, na Zona Leste de São Paulo, moradores ainda convivem com água…",
-     "published": "2026-12-19T23:47+00:00",
-     "image": "https://s2-g1.glbimg.com/JCspP4qSBmd1GhmVmBQgGGFA4Q4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/H/ocV3QHTA2fpmYQvbS72A/videoframe-1352455.png"
+     "title": "Previsão do tempo hoje para Turmalina (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "link": "https://g1.globo.com/mg/grande-minas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-turmalina-mg-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "summary": "Previsão do tempo hoje em Turmalina g1 A previsão do tempo para este domingo (20) para Turmalina (MG) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 34°C e…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/BNBIfoUTkvlgS8vsQqt6tWy77jA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/c/7yADwDTBmvUJvjMvcyfQ/previsao-tempo-turmalina-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "Conhecida como cidade da pesca, Luzilândia reúne história, fé e tradição natalina no Piauí",
-     "link": "https://g1.globo.com/pi/piaui/piaui-de-riquezas/noticia/2026/12/19/luzilandia-piaui.ghtml",
-     "summary": "Piauí de Riquezas - 19/12/2026 Íntegra O programa Piauí de Riquezas, exibido neste sábado (19), visitou Luzilândia, no Norte do Piauí, e mostrou as belezas, a cultura e a religiosidade do município, conhecido como a…",
-     "published": "2026-12-19T23:34+00:00",
-     "image": "https://s2-g1.glbimg.com/qSugIIXPKrdJ1is7XisF4vj-_gg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/T/w8AE0kQmqAeTC9cDC1Zg/edicao-imagens-g1-16-.jpg"
+     "title": "Previsão do tempo hoje para Ubaí (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "link": "https://g1.globo.com/mg/grande-minas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-ubai-mg-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "summary": "Previsão do tempo hoje em Ubaí g1 A previsão do tempo para este domingo (20) para Ubaí (MG) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 36°C e as…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/S2COGvnRX9WYGOzi0cGxmwj9YvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/G/lCMAq3SueR84c049xpAw/previsao-tempo-uba-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "Resultados das Loterias Caixa",
-     "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-     "summary": "",
-     "published": "2026-12-19T23:33+00:00",
-     "image": "https://s2-g1.glbimg.com/TYUj5G-ZAz5mYqN0uQwgnihJsmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png"
+     "title": "Previsão do tempo hoje para Tiros (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/mg/triangulo-mineiro/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-tiros-mg-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "summary": "Previsão do tempo hoje em Tiros g1 A previsão do tempo para este domingo (20) para Tiros (MG) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 31°C e as mínimas de…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/wFS49OLeQVh5i6-gBdvQfXwlr-8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/t/nJCwBOR9KrgPPahWzwIQ/previsao-tempo-tiros-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "VÍDEOS: NE2 de sábado, 19 de dezembro de 2026",
-     "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-19-de-dezembro-de-2026.ghtml",
-     "summary": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
-     "published": "2026-12-19T23:25+00:00",
-     "image": "https://s2-g1.glbimg.com/WKZ20-okz3N91JXgrbOFgpWzJV8=/s01.video.glbimg.com/deo/vi/18/96/15349618"
+     "title": "Previsão do tempo hoje para Uruana de Minas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "link": "https://g1.globo.com/mg/grande-minas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-uruana-de-minas-mg-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+     "summary": "Previsão do tempo hoje em Uruana de Minas g1 A previsão do tempo para este domingo (20) para Uruana de Minas (MG) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/MGbQzHvG2_2ehGQpGTz-A12S5_s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/A/9TRaIATtmwKSHYKkApZQ/previsao-tempo-uruana-de-minas-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 19 de dezembro de 2026",
-     "link": "https://g1.globo.com/go/goias/edicao/2026/12/19/videos-jornal-anhanguera-2-edicao-de-sabado-19-de-dezembro-de-2026.ghtml",
-     "summary": "Assista agora os vídeos do Jornal Anhanguera 2ª Edição",
-     "published": "2026-12-19T23:18+00:00",
-     "image": "https://s2-g1.glbimg.com/a-sB6JdtLKpFpTdAVsvXjHqC4vU=/s01.video.glbimg.com/deo/vi/91/95/15349591"
+     "title": "Previsão do tempo hoje para Turvolândia (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "link": "https://g1.globo.com/mg/sul-de-minas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-turvolandia-mg-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+     "summary": "Previsão do tempo hoje em Turvolândia g1 A previsão do tempo para este domingo (20) para Turvolândia (MG) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 28°C e as mínimas de…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/s8Oklzkrs-8aEDwrCOFXFJhfPGk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/q/3TNJwoSKe4ZG8GQc4Rsg/previsao-tempo-turvol-ndia-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "VÍDEOS: JL2 de sábado, 19 de dezembro de 2026",
-     "link": "https://g1.globo.com/pa/para/edicao/2026/12/19/videos-jl2-de-sabado-19-de-dezembro-de-2026.ghtml",
-     "summary": "Assista ao telejornal apresentado por Juliana Bessa.",
-     "published": "2026-12-19T23:16+00:00",
-     "image": "https://s2-g1.glbimg.com/I3Rk-OP7wFO_cb588oPpBL2RTIQ=/s01.video.glbimg.com/deo/vi/16/96/15349616"
+     "title": "Previsão do tempo hoje para Urucânia (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "link": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-urucania-mg-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+     "summary": "Previsão do tempo hoje em Urucânia g1 A previsão do tempo para este domingo (20) para Urucânia (MG) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 31°C e as mínimas de 22°C…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/S9J7UTXopewwxi0qx0ugDIBIVeE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/k/M0gmgCSN6pVEOD6xuCgA/previsao-tempo-uruc-nia-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "Maranhão recebe 500 doses da vacina contra a mpox; veja quem pode se imunizar",
-     "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/19/maranhao-recebe-vacina-contra-mpox-veja-quem-pode-se-imunizar.ghtml",
-     "summary": "Maranhão recebe 500 doses da vacina contra a mpox para grupos prioritários O Maranhão recebeu, neste sábado (19), 500 doses da vacina contra a mpox, enviadas pelo Ministério da Saúde. Segundo a Secretaria de Estado da…",
-     "published": "2026-12-19T23:11+00:00",
-     "image": "https://s2-g1.glbimg.com/DNGp2q7aVf1YyCH7LvCFDfM_Tgg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/D/mBvBaeRbesRWNAK1IefA/foto-e-montagem-vertical-3-.png"
+     "title": "Previsão do tempo hoje para Ubaporanga (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "link": "https://g1.globo.com/mg/vales-mg/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-ubaporanga-mg-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+     "summary": "Previsão do tempo hoje em Ubaporanga g1 A previsão do tempo para este domingo (20) para Ubaporanga (MG) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de 31°C e as…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/b5PJ2repO2pzkp-8kTM2OfAxpU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/c/BxCQeZTaOCtU3U9mdfxw/previsao-tempo-ubaporanga-2026-12-20-image-today.jpeg"
     },
     {
-     "title": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
-     "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
-     "summary": "Governador Tarcísio de Freitas anuncia ajuda e diz não ter 'solução' par enchentes O governador Tarcísio de Freitas (Republicanos) afirmou que não sabe como resolver o problema das enchentes na Grande São Paulo. A…",
-     "published": "2026-12-19T23:07+00:00",
-     "image": "https://s2-g1.glbimg.com/vmF6tVhZxt9M9iJ5HaRBedX4IbU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
+     "title": "Previsão do tempo hoje para Urucuia (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "link": "https://g1.globo.com/mg/grande-minas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-urucuia-mg-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+     "summary": "Previsão do tempo hoje em Urucuia g1 A previsão do tempo para este domingo (20) para Urucuia (MG) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de 36°C e as…",
+     "published": "2026-12-20T04:52+00:00",
+     "image": "https://s2-g1.glbimg.com/AQvmCJuVRpLNPFWlWpUu56qeJNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/b/NJ5n4lQlyjYB1m0Yy5Gw/previsao-tempo-urucuia-2026-12-20-image-today.jpeg"
     }
    ]
   },
@@ -1328,6 +1328,20 @@
    "region": "brasil",
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
+    {
+     "title": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
+     "summary": "Em meio a uma crise de popularidade e maus resultados econômicos, o presidente do Chile , José Antonio Kast , oficializou na sexta-feira (18) a sua quarta reforma ministerial em nove meses de mandato. A mais recente…",
+     "published": "2026-12-20T02:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Neofascistas reergueram a cabeça na Itália, diz escritor",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/neofascistas-reergueram-a-cabeca-na-italia-diz-escritor.shtml",
+     "summary": "No começo do mês, imagens de torcedores da Lazio, time de futebol italiano, com o braço esticado, em alusão à saudação romana fascista, e aos gritos de \"Mussolini\" viralizaram nas redes sociais. Era parte da torcida…",
+     "published": "2026-12-20T02:00+00:00",
+     "image": ""
+    },
     {
      "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
@@ -1369,20 +1383,6 @@
      "summary": "Em setembro de 2006, integrantes de um cartel lançaram cinco cabeças humanas na pista de dança de uma discoteca em Uruapan, no estado mexicano de Michoacán. O episódio expôs a violência das disputas entre criminosos…",
      "published": "2026-12-19T15:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Ataque mata família em Gaza; Israel diz ter 'atingido terrorista do Hamas'",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-mata-familia-em-gaza-israel-diz-ter-atingido-terrorista-do-hamas.shtml",
-     "summary": "Forças israelenses mataram um homem palestino, sua esposa e a sobrinha do casal neste sábado (19) , na região central da Faixa de Gaza, segundo um hospital local. O Exército de Israel , por sua vez, afirmou ter…",
-     "published": "2026-12-19T13:47+00:00",
-     "image": ""
-    },
-    {
-     "title": "Inundações agravadas pelo El Niño matam 11 e deixam 12 desaparecidos no Equador",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-agravadas-pelo-el-nino-matam-11-e-deixam-12-desaparecidos-no-equador.shtml",
-     "summary": "Ao menos 11 pessoas, incluindo duas crianças, morreram nesta sexta-feira (18) e 12 estão desaparecidas no Equador , após intensas chuvas associadas ao fenômeno El Niño, informaram as autoridades locais. Leia mais…",
-     "published": "2026-12-19T12:18+00:00",
-     "image": ""
     }
    ]
   },
@@ -1394,60 +1394,60 @@
    "url": "https://www.japantimes.co.jp/feed/",
    "items": [
     {
-     "title": "Amarone finds new home through ARK",
-     "link": "https://www.japantimes.co.jp/community/2026/12/20/amarone-new-home-ark/",
-     "summary": "A dapper fellow, Amarone came from the streets and has been given a new lease on life after being adopted by Tokyo resident Hana Afiff.",
-     "published": "2026-12-19T23:31+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580062.jpg"
+     "title": "No. 11 Iowa stuns No. 6 Tennessee in first round of College Football Playoff",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iowa-edges-tennessee-cfp/",
+     "summary": "Iowa (11-2) advanced to the College Football Playoff quarterfinals, where it will face No. 3 seed Notre Dame in the Cotton Bowl on Jan. 1 in Arlington, Texas.",
+     "published": "2026-12-20T03:05+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580098.jpg"
     },
     {
-     "title": "Japanese craft beer is in a ‘golden age’",
-     "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/japan-craft-beer-industry-progress/",
-     "summary": "Growing to 1,000 breweries from just 300 eight years ago, Japan's craft beer scene is now more vibrant than ever. We look at how the industry has changed.",
-     "published": "2026-12-19T23:30+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580053.jpg"
+     "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/",
+     "summary": "Followers of many minority and Indigenous religions complain of being sidelined, even targeted, and at least 15 people are behind bars for blasphemy convictions.",
+     "published": "2026-12-20T02:49+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580096.jpg"
     },
     {
-     "title": "Top pizza chef Pier Daniele Seu brings a slice of Rome to Tokyo",
-     "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/bulgari-hotel-tokyo-pier-daniele-seu-pizza/",
-     "summary": "The pizzaiolo's new venture at the Bulgari Hotel Tokyo pairs his trademark chewy-crust pizzas with creative cocktails.",
-     "published": "2026-12-19T23:15+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580032.jpg"
+     "title": "Video of assault on GSDF member who died found on smartphone",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/assault-video-on-gsdf-member-found/",
+     "summary": "The footage was recovered from a smartphone seized by the police departments of Nagano and Aomori prefectures.",
+     "published": "2026-12-20T01:36+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580079.jpg"
     },
     {
-     "title": "How the adzuki bean saved Christmas",
-     "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
-     "summary": "Pining for a properly dense Christmas cake instead of an airy Japanese shortcake? Make one with the help of the humble red bean.",
-     "published": "2026-12-19T23:00+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/579444.jpg"
+     "title": "U.S. adds three Japanese companies to export control list",
+     "link": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+     "summary": "The move effectively bans exports of U.S. goods and technology to the entities.",
+     "published": "2026-12-20T01:25+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580078.jpg"
     },
     {
-     "title": "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
-     "link": "https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/",
-     "summary": "Haaland netted a first-half header and slid in to bag a second in the 76th minute to take his tally to 15 league goals this season.",
-     "published": "2026-12-19T22:27+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580054.jpg"
+     "title": "Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+     "summary": "Ukraine needs around €17 billion ($18.1 billion) to cover its financial needs for 2027, Prime Minister Sergii Koretskyi said in November.",
+     "published": "2026-12-20T01:13+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580077.jpg"
     },
     {
-     "title": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future",
-     "link": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
-     "summary": "The Whitecaps are just the second Canadian side to lift the trophy after Toronto FC won in 2017.",
-     "published": "2026-12-19T05:48+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580052.jpg"
+     "title": "China protests Japan’s new security documents",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+     "summary": "China \"has lodged serious protests with the Japanese side,\" a ministry spokesperson said.",
+     "published": "2026-12-20T01:04+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580074.jpg"
     },
     {
-     "title": "BYU knocks off defending champion Indiana to open College Football Playoff",
-     "link": "https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/",
-     "summary": "BYU (11-2) advances to face top-seeded Georgia in a Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
-     "published": "2026-12-19T05:39+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580051.jpg"
+     "title": "Japan’s new security documents well-received in U.S.",
+     "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
+     "summary": "Still, some pointed to gaps between the views of Japan and the United States over the level of Tokyo's defense outlays.",
+     "published": "2026-12-20T00:54+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580073.jpg"
     },
     {
-     "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
-     "link": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
-     "summary": "The U.S. president said \"I don't know\" where the meeting with Kim Jong Un would be held.",
-     "published": "2026-12-19T04:55+00:00",
-     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580049.jpg"
+     "title": "Why your Japanese friends never invite you over",
+     "link": "https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/",
+     "summary": "The boundary between public and private life can be surprisingly important in Japanese culture.",
+     "published": "2026-12-20T00:40+00:00",
+     "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/578735.jpg"
     }
    ]
   },
@@ -1459,60 +1459,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
+     "title": "Spokane approves record $5M settlement over 2024 fatal police shooting of Joshua Musselman",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-washington-family-sued-spokane-over-the-fatal-police-shooting-of-joshua-musselman-in-2024-alleging-failures-in-the-response-to-his-mental-health-needs-the-city-has-now-approved-a-record-5-million-settlement/articleshow/136871594.cms",
+     "summary": "",
+     "published": "2026-12-20T04:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136871653,imgsize-207500.cms"
+    },
+    {
+     "title": "JD Vance booed at Turning Point USA event, calls hecklers 'ankle-biters', 'cowards'",
+     "link": "https://timesofindia.indiatimes.com/world/us/i-understand-the-frustration-jd-vance-booed-at-turning-point-usa-event/articleshow/136888788.cms",
+     "summary": "Vice President JD Vance was met with boos at Turning Point USA’s convention, where he dismissed hecklers as “ankle-biters” and “cowards.” After inviting one attendee to speak onstage, he was backed by supporters…",
+     "published": "2026-12-20T03:55+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136889080,imgsize-63364.cms"
+    },
+    {
+     "title": "Potato Rescue: Sharing Excess Rescues 17.5 Million Pounds; nine farms supply hunger-relief groups",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
+     "summary": "Sharing Excess grew from Drexel student Evan Ehlers’s effort to redirect unused meal-swipe food to people in need. Today, the Philadelphia nonprofit rescues surplus from farms, retailers and wholesalers for…",
+     "published": "2026-12-20T03:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136872766,imgsize-243392.cms"
+    },
+    {
+     "title": "Seattle woman loses $378,115 share of home as appeals court awards property to son's father",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-seattle-woman-who-never-married-her-sons-father-was-awarded-378115-from-the-west-seattle-house-they-shared-but-a-washington-appeals-court-has-reversed-it-and-given-him-the-entire-home/articleshow/136871632.cms",
+     "summary": "A Washington appeals court overturned Laura Keys’s property award, ruling Zachary Warren owns the California Avenue home. Warren bought the West Seattle house in 2013, before the couple lived together, using his own…",
+     "published": "2026-12-20T02:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136871675,imgsize-264620.cms"
+    },
+    {
+     "title": "Florida jury awards childhood abuse survivor $95 million in landmark civil verdict",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-survivor-of-childhood-abuse-sought-accountability-from-a-former-physician-through-a-florida-civil-lawsuit-a-jury-has-awarded-her-40-million-in-compensatory-damages-and-55-million-in-punitive-damages/articleshow/136860292.cms",
+     "summary": "A Bay County jury awarded $95 million to a woman who sued doctor Daniel Eugene Feitz over alleged abuse when she was 10 years old in 2018. The December 16 verdict includes $40 million in compensatory damages and $55…",
+     "published": "2026-12-20T01:31+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136860473,imgsize-235449.cms"
+    },
+    {
+     "title": "Iowa mother moves $50,000 to son's account before death; daughter loses appeal",
+     "link": "https://timesofindia.indiatimes.com/world/us/an-iowa-mother-transferred-50000-from-an-account-meant-for-both-children-into-one-naming-only-her-son-a-week-before-she-died-her-daughter-challenged-the-move-but-appeals-judges-have-upheld-the-transfer/articleshow/136859528.cms",
+     "summary": "An Iowa appeals court has upheld Ruth Needham’s $50,000 transfer naming her son, Michael Needham, as beneficiary, despite her daughter Rita DeLorenzo’s challenge. Ruth moved the funds before her death in December 2021…",
+     "published": "2026-12-20T00:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136859637,imgsize-834639.cms"
+    },
+    {
+     "title": "New York agrees to pay $250,000 to former official after plumber's visit led to criminal charge",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-official-faced-a-criminal-charge-after-a-municipal-plumber-spent-10-minutes-clearing-his-kitchen-sink-during-work-hours-the-charge-was-dismissed-and-the-city-has-approved-a-250000-settlement/articleshow/136870557.cms",
+     "summary": "A New York city has approved a $250,000 settlement with former public works commissioner Jason Golub, who faced an official misconduct charge after a municipal plumber briefly worked on his kitchen sink during office…",
+     "published": "2026-12-20T00:20+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136870808,imgsize-128488.cms"
+    },
+    {
      "title": "Virginia woman loses inheritance after lawyer pays court-ordered $750 fee seven days late",
      "link": "https://timesofindia.indiatimes.com/world/us/a-virginia-woman-challenged-a-copy-of-her-fathers-will-after-he-died-in-a-house-fire-her-lawyer-delivered-a-court-ordered-750-payment-seven-days-late-and-appeals-judges-have-upheld-the-loss-of-her-inheritance/articleshow/136853976.cms",
      "summary": "Virginia’s appeals court upheld a default judgment that cost Keyunta LeGrande her inheritance after her lawyer paid a required fee late. Following her father Garland’s death in a 2023 house fire, his mother presented a…",
      "published": "2026-12-19T23:25+00:00",
      "image": "https://static.toiimg.com/photo/msid-136854591,imgsize-1344255.cms"
-    },
-    {
-     "title": "Indian-origin man arrives in US with $8, builds 22-hotel empire and links UNC with IIT Madras",
-     "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-arrived-in-the-us-with-8-at-22-and-began-his-hotel-business-with-a-comfort-inn-his-group-grew-to-22-properties-and-he-helped-link-the-university-of-north-carolina-with-iit-madras/articleshow/136870622.cms",
-     "summary": "Arriving in America in 1976 with eight dollars, Vimal Kumar Kolappa built a hotel company now valued at $1 billion, with 22 hotels and over 550 employees. He has served on North Carolina boards and joined its India…",
-     "published": "2026-12-19T23:20+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136870843,imgsize-38987.cms"
-    },
-    {
-     "title": "A Florida father challenges a $200 fine after turning his boat to help his disabled daughter board",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-florida-father-turns-his-boat-around-to-carry-his-14-year-old-daughter-who-cannot-walk-through-its-side-door-a-neighbours-complaint-led-to-a-200-fine-and-he-is-now-challenging-it-in-court/articleshow/136844981.cms",
-     "summary": "Carey Wilkinson is challenging a $200 fine from Redington Beach for repositioning his boat so his daughter Emily can board. Emily has Rett syndrome and uses a wheelchair; she boards through a dock-facing side door. The…",
-     "published": "2026-12-19T22:30+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136845219,imgsize-1595677.cms"
-    },
-    {
-     "title": "84-year-old Australian woman wins legal battle after daughter refuses to return A$725,000 apartment",
-     "link": "https://timesofindia.indiatimes.com/world/australia/an-84-year-old-australian-woman-borrowed-against-her-own-home-to-buy-an-apartment-for-a725000-in-her-daughters-name-in-2021-five-years-later-a-judge-has-ordered-the-daughter-to-transfer-it-to-her/articleshow/136869914.cms",
-     "summary": "An 84-year-old Australian woman who borrowed against her home to buy a A$725,000 apartment in her daughter's name has won a court battle to recover it. The NSW Supreme Court ruled that the daughter must transfer the…",
-     "published": "2026-12-19T22:25+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136870424,imgsize-137026.cms"
-    },
-    {
-     "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
-     "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control…",
-     "published": "2026-12-19T21:25+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136845677,imgsize-69690.cms"
-    },
-    {
-     "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
-     "summary": "A California jury has awarded veterinarian Yolanda Cassidy $6 million after finding in her favour over a sheriff's department memo that falsely claimed she had examined a police dog that died in a hot patrol car…",
-     "published": "2026-12-19T21:20+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136871170,imgsize-81184.cms"
-    },
-    {
-     "title": "MacKenzie Scott donates $50 million to nonprofit after a $1,000 loan once helped her stay in college",
-     "link": "https://timesofindia.indiatimes.com/world/us/mackenzie-scott-nearly-dropped-out-of-college-before-a-roommate-lent-her-1000-she-has-now-donated-50-million-to-a-nonprofit-that-has-helped-more-than-100000-students-pursue-higher-education/articleshow/136781804.cms",
-     "summary": "MacKenzie Scott donated $50 million to College Possible through Yield Giving on December 3, 2026, to strengthen its long-term sustainability, organisational capacity and student programmes. Since 2000, the nonprofit has…",
-     "published": "2026-12-19T20:30+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136781869,imgsize-74995.cms"
-    },
-    {
-     "title": "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'",
-     "link": "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
-     "summary": "",
-     "published": "2026-12-19T20:28+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136884941,imgsize-97958.cms"
     }
    ]
   },
@@ -1524,60 +1524,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
-     "summary": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing…",
-     "published": "2026-12-19T23:28+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/45b02571-1fc1-41ff-9224-e3c95f964496_6b4e6d22.jpg?itok=lnWc2s5v&v=1797722900"
+     "title": "Dogged survival: Hong Kong animal shelter plans long-term stay after avoiding eviction",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378738/dogged-survival-hong-kong-animal-shelter-plans-long-term-stay-after-avoiding-eviction",
+     "summary": "Beyond the narrow roads in the mountains of Hong Kong’s Sai Kung, near a few stand-alone residential buildings in Tai Lam Wu, lies a 1,630-square-metre (17,500 square feet) kennel that is home to around 200 dogs. At the…",
+     "published": "2026-12-20T04:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/8051ff78-4f9c-4ef5-b0ed-3d386e42a5dc_f145f851.jpg?itok=l1EmTeBX&v=1797734692"
     },
     {
-     "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
-     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-     "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a…",
-     "published": "2026-12-19T23:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/26882997-d64b-4d05-845e-221be2c79513_fd2b7581.jpg?itok=JLKYvKkh&v=1797697611"
+     "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+     "link": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+     "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory…",
+     "published": "2026-12-20T04:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4783b4b1-3930-4909-9160-c9487694591e_fb01a56f.jpg?itok=y-rUuwgd&v=1797605410"
     },
     {
-     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-     "link": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-     "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled…",
-     "published": "2026-12-19T22:07+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/bb0fc430-09d8-4ba3-89f6-983774be15ac_90d5a45a.jpg?itok=SDRjbbdx&v=1797718027"
+     "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
+     "link": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+     "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn…",
+     "published": "2026-12-20T04:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4bd2a1f2-ef11-4f90-bf00-bbf7f9fed6c2_1f9ca04e.jpg?itok=nP9k0TFq&v=1797589220"
     },
     {
-     "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
-     "link": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-     "summary": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel…",
-     "published": "2026-12-19T22:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/9da7e617-fb08-46f8-88f9-970266fc903c_88c34292.jpg?itok=hlMYxs5I&v=1797588484"
+     "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
+     "link": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
+     "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a…",
+     "published": "2026-12-20T03:45+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/ffec2772-5069-48f9-8e08-a594a223f892_1fd96cfd.jpg?itok=aIRJstnW&v=1797736130"
     },
     {
-     "title": "Hong Kong is back. But it’s a reinvention, not a return",
-     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
-     "summary": "Returning to Hong Kong after more than a year away feels like walking into a city in mid-rehearsal for a different show. Leading a group of classmates from Oxford here not long ago, I found the city humming with a…",
-     "published": "2026-12-19T21:30+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f3a3e-a831-41c1-8871-4a440e87b66f_1213f4c9.jpg?itok=btau4tCn&v=1797499264"
+     "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+     "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The…",
+     "published": "2026-12-20T03:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4067d490-062d-4d3b-988d-09752689a032_79aa2476.jpg?itok=DwUOVSgJ&v=1797605240"
     },
     {
-     "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-     "link": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-     "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday…",
-     "published": "2026-12-19T20:19+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6c77f42b-93d3-4a05-86a6-abcce20d3234_b24f7853.jpg?itok=bCQE4jpn&v=1797711536"
+     "title": "Hong Kong records 10.3-degree winter low amid strong monsoon signal",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
+     "summary": "Temperatures in Hong Kong fell to a winter low of 10.3 degrees Celsius (50.5 Fahrenheit) on Sunday morning, with the weather expected to be cool over the Christmas period, according to the Observatory. Elsewhere, the…",
+     "published": "2026-12-20T02:31+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/904ac6ce-993d-46d8-91f3-089b7a840823_99758234.jpg?itok=8MGcrZpM&v=1797733802"
     },
     {
-     "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-     "link": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-     "summary": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression…",
-     "published": "2026-12-19T15:39+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760"
+     "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+     "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran…",
+     "published": "2026-12-20T02:24+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/ddea80d4-be5c-47ae-9f0e-fa44d82b2287_20550866.jpg?itok=vAlhzQen&v=1797733493"
     },
     {
-     "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
-     "summary": "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured, many reportedly with gunshot wounds, as tensions ran high ahead…",
-     "published": "2026-12-19T15:06+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0c81037f-f44c-4057-adea-043676146eac_960acbec.jpg?itok=F5-LLSDT&v=1797692751"
+     "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
+     "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+     "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of…",
+     "published": "2026-12-20T02:11+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/33ab609b-7664-4659-b164-e778460085a6_551370b7.jpg?itok=a4hjSB48&v=1797732704"
     }
    ]
   },
@@ -1589,60 +1589,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "Aged care homes warn of more hospital trips as rural GP service closes",
-     "link": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934",
-     "summary": "Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.",
-     "published": "2026-12-19T23:44+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/6706955f8cb6f17b2a7f6f3754976707?impolicy=wcms_crop_resize&cropH=1134&cropW=2016&xPos=0&yPos=0&width=862&height=485"
+     "title": "Jewish leader challenges Coalition over opposition to hate speech laws",
+     "link": "https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092",
+     "summary": "The federal government says it is open to reviving the legislation, but only with support from the federal opposition.",
+     "published": "2026-12-20T04:46+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/de9f996ed9efac0d1b5c672be07fb174?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=99&width=862&height=485"
     },
     {
-     "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
-     "link": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
-     "summary": "A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.",
-     "published": "2026-12-19T23:28+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/cdd2385d9114ae6e152ffc9f56b98ba1?impolicy=wcms_crop_resize&cropH=758&cropW=1348&xPos=286&yPos=0&width=862&height=485"
+     "title": "Space flight was 'never about funding one person's dream', Australian astronaut says",
+     "link": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
+     "summary": "Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training \"would be the beginning of something for Australia, rather than the…",
+     "published": "2026-12-20T04:45+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b4cee3be7d377f19a16ff372f1cc5f92?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485"
     },
     {
-     "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
-     "link": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200",
-     "summary": "The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.",
-     "published": "2026-12-19T23:12+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/b9588e8014969b869da521063ac21965?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "Elderly pair dead after rollover crash in rural Tasmania",
+     "link": "https://www.abc.net.au/news/2026-12-20/couple-80s-double-fatal-rollover-crash-buckland-tasmania/107521526",
+     "summary": "A man and woman in their 80s are dead after the car they were in ran off the road and rolled several times in a paddock in rural Tasmania.",
+     "published": "2026-12-20T04:37+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/96ef3a818c432c5413f4e61d95fe1438?impolicy=wcms_crop_resize&cropH=3304&cropW=5874&xPos=2390&yPos=2114&width=862&height=485"
     },
     {
-     "title": "Restaurant apologises for upset caused by AI images of guests and staff",
-     "link": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864",
-     "summary": "A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.",
-     "published": "2026-12-19T23:05+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/6e31af4cc7a2aba92b8fadec9eab8afe?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "Extended outage spoils Christmas trade in Harvey",
+     "link": "https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790",
+     "summary": "Small businesses in the town of Harvey say a five-day Telstra outage has spoiled holiday trade during their busiest time of year.",
+     "published": "2026-12-20T04:28+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b72f71fdd9116cd629fcfd44e9e0f65a?impolicy=wcms_crop_resize&cropH=682&cropW=1212&xPos=0&yPos=133&width=862&height=485"
     },
     {
-     "title": "When Christmas means spreading love and joy to those who need it most",
-     "link": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
-     "summary": "In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they…",
-     "published": "2026-12-19T23:00+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/ae850ed044067cf971a6059a84f8db29?impolicy=wcms_crop_resize&cropH=426&cropW=758&xPos=178&yPos=227&width=862&height=485"
+     "title": "Dampier's 60 years of cyclones, iron ore bustle and Red Dog",
+     "link": "https://www.abc.net.au/news/2026-12-20/dampier-famed-for-red-dog-and-iron-marks-60-years/107408662",
+     "summary": "In the WA mining town, there are three statues of Australia's most famous canine, but locals say this is just one tale of their remarkable home.",
+     "published": "2026-12-20T04:00+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/983538ab62e43e12253164b51bbe0eaa?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=209&width=862&height=485"
     },
     {
-     "title": "Eleven-year-old boy hailed a hero after saving dad's life",
-     "link": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
-     "summary": "Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.",
-     "published": "2026-12-19T22:56+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/a97079ee09ce7661f06a60c63c0e1cee?impolicy=wcms_crop_resize&cropH=2102&cropW=3737&xPos=298&yPos=675&width=862&height=485"
+     "title": "'Learn to tell the truth': Melania Trump hits back at Epstein files claim",
+     "link": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334",
+     "summary": "US First Lady accuses a Republican politician of spreading \"baseless lies\" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.",
+     "published": "2026-12-20T03:44+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/dae780c0dc3c14d6c1a317a0b32584be?impolicy=wcms_crop_resize&cropH=1880&cropW=3343&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Bishop urges compassion after fence installed around historic NT cathedral",
-     "link": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252",
-     "summary": "The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.",
-     "published": "2026-12-19T22:41+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/2d815ae51ef7fc0a14547909609c21e3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
+     "title": "Flights cancelled as QantasLink pilots begin week of industrial action",
+     "link": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+     "summary": "QantasLink pilots have begun a week-long period of industrial action, cancelling flights and throwing more into doubt.",
+     "published": "2026-12-20T02:09+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/ba72a8453fad6bc8500ed91fa156ca2e?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=38&width=862&height=485"
     },
     {
-     "title": "Experts warn of privacy concerns with AI toys targeted at children",
-     "link": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
-     "summary": "A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.",
-     "published": "2026-12-19T22:35+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/c9de920d68ca68e387e648fc2a97c422?impolicy=wcms_crop_resize&cropH=2747&cropW=4884&xPos=0&yPos=123&width=862&height=485"
+     "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+     "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+     "summary": "The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.",
+     "published": "2026-12-20T02:04+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/396416eaa9bce079a3452d5f50590583?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485"
     }
    ]
   },
@@ -1654,59 +1654,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "UN set for caretaker leader: Here’s what we know",
-     "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-     "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-     "published": "2026-12-19T23:11+00:00",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+     "published": "2026-12-20T04:32+00:00",
      "image": ""
     },
     {
-     "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-     "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-     "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-     "published": "2026-12-19T22:11+00:00",
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "summary": "Australia’s most powerful government department has come under cyber attack.",
+     "published": "2026-12-20T03:55+00:00",
      "image": ""
     },
     {
-     "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-     "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-     "published": "2026-12-19T22:00+00:00",
+     "title": "US Vice President JD Vance jeered at conservative convention",
+     "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+     "published": "2026-12-20T03:47+00:00",
      "image": ""
     },
     {
-     "title": "Police fire tear gas as anti-government protests sweep France",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-     "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-     "published": "2026-12-19T21:53+00:00",
+     "title": "Thief robs Brazilian reporter live on air",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+     "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+     "published": "2026-12-20T03:41+00:00",
      "image": ""
     },
     {
-     "title": "Three survivors rescued after US boat strike in Pacific",
-     "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-     "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-     "published": "2026-12-19T21:10+00:00",
+     "title": "5.7 magnitude earthquake hits eastern Turkiye",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+     "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+     "published": "2026-12-20T03:32+00:00",
      "image": ""
     },
     {
-     "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-     "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-     "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-     "published": "2026-12-19T20:56+00:00",
+     "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+     "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+     "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+     "published": "2026-12-20T03:14+00:00",
      "image": ""
     },
     {
-     "title": "Israel imposes sweeping movement restrictions across West Bank",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-     "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-     "published": "2026-12-19T20:52+00:00",
+     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+     "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+     "published": "2026-12-20T02:47+00:00",
      "image": ""
     },
     {
-     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-     "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-     "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-     "published": "2026-12-19T20:24+00:00",
+     "title": "Thousands join Israel’s biggest protest yet against new government",
+     "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+     "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+     "published": "2026-12-20T02:13+00:00",
      "image": ""
     }
    ]
@@ -1761,17 +1761,17 @@
      "image": ""
     },
     {
-     "title": "Uganda: Equity Group Surpasses 25 Million Customers, Uganda Accounts for 2.48 Million",
-     "link": "https://allafrica.com/stories/202612180419.html",
-     "summary": "[Nile Post] The financial services group achieved its 2026 customer target 17 days ahead of schedule, with Uganda contributing approximately 10 per cent of its total customer base.",
-     "published": "2026-12-18T16:21+00:00",
+     "title": "Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm",
+     "link": "https://allafrica.com/stories/202612180413.html",
+     "summary": "[263Chat] ZANU-PF Women's League Commissar Maybe Mbowa has been arrested on allegations of defrauding a property developer of US$70,000 in a disputed land deal involving Whitecliffe, Harare.",
+     "published": "2026-12-18T16:17+00:00",
      "image": ""
     },
     {
-     "title": "Uganda: Chief Justice Celebrates Dr Bigirimana's Legacy, Honours Ms Kasande and Welcomes New Secretary to the Judiciary",
-     "link": "https://allafrica.com/stories/202612180418.html",
-     "summary": "[Nile Post] The Chief Justice, Justice Dr. Flavian Zeija, yesterday hosted a farewell and welcome dinner at the Supreme Court Building Conference Hall in Kampala to celebrate the distinguished service of the outgoing…",
-     "published": "2026-12-18T16:21+00:00",
+     "title": "Nigeria: UK Sets Financial Requirements for Nigerians Seeking Student Visas",
+     "link": "https://allafrica.com/stories/202612180412.html",
+     "summary": "[Leadership] The United Kingdom has reminded Nigerians applying for Student visas of the financial requirements they must meet, warning those relying on funds provided by their parents or legal guardians to submit proof…",
+     "published": "2026-12-18T16:16+00:00",
      "image": ""
     }
    ]
