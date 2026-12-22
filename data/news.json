@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:44+00:00",
+ "updated": "2026-12-22T23:05+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -32,69 +32,17 @@
  ],
  "trending": [
   {
-   "topic": "Maradona",
+   "topic": "Trump",
    "sources": 11,
    "examples": [
     {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
-     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-     "source": "The Guardian"
-    },
-    {
-     "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-     "link": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-     "source": "France 24"
-    },
-    {
-     "title": "Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html",
-     "source": "Le Monde"
-    }
-   ]
-  },
-  {
-   "topic": "EUA",
-   "sources": 7,
-   "examples": [
-    {
-     "title": "China and EU criticise US move to restrict AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-     "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-     "source": "France 24"
-    },
-    {
-     "title": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/invasao-dos-eua-em-cuba-seria-convite-ao-desastre-diz-lider-democrata-a-bbc.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Trump",
-   "sources": 7,
-   "examples": [
-    {
-     "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
      "source": "The Guardian"
     },
     {
@@ -103,35 +51,113 @@
      "source": "NPR"
     },
     {
-     "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
-     "source": "Le Monde"
+     "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+     "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     }
    ]
   },
   {
-   "topic": "Irã",
-   "sources": 6,
+   "topic": "SpaceX",
+   "sources": 7,
    "examples": [
     {
-     "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
-     "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+     "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+     "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+     "source": "The Guardian"
+    },
+    {
+     "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+     "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "source": "France 24"
+    }
+   ]
+  },
+  {
+   "topic": "EUA",
+   "sources": 6,
+   "examples": [
+    {
+     "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
      "source": "The Guardian"
     },
     {
-     "title": "Iran vows revenge over 'assassinations' in Iraq",
-     "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+     "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+     "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
      "source": "Deutsche Welle"
     },
     {
-     "title": "Knesset to probe claims of Iran strike",
-     "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+     "title": "How the Nvidia scandal rattled the US in the AI race with China",
+     "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
      "source": "France 24"
+    },
+    {
+     "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+     "link": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Israel",
+   "sources": 6,
+   "examples": [
+    {
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "source": "The Guardian"
+    },
+    {
+     "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+     "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+     "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Starship",
+   "sources": 6,
+   "examples": [
+    {
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+     "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+     "source": "The Guardian"
+    },
+    {
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "source": "France 24"
+    },
+    {
+     "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
+     "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+     "source": "Le Monde"
     }
    ]
   },
@@ -140,76 +166,128 @@
    "sources": 5,
    "examples": [
     {
-     "title": "China and EU criticise US move to restrict AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
      "source": "NPR"
     },
     {
-     "title": "Sculptors build giant 'Lost Tomb' snow world on China's Changbai Mountain",
-     "link": "https://www.euronews.com/video/2026/12/22/sculptors-build-giant-lost-tomb-snow-world-on-chinas-changbai-mountain",
-     "source": "Euronews"
+     "title": "How the Nvidia scandal rattled the US in the AI race with China",
+     "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+     "source": "France 24"
     },
     {
-     "title": "What to Know About the Mysterious New MERS Cases in China",
-     "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-     "source": "The New York Times"
+     "title": "China registra três casos de Mers e confirma primeira morte em 11 anos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-registra-tres-casos-de-mers-e-confirma-primeira-morte-em-11-anos.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "China registra três casos de Mers e confirma primeira morte em 11 anos",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-registra-tres-casos-de-mers-e-confirma-primeira-morte-em-11-anos.shtml",
+     "source": "Folha — Mundo"
     }
    ]
   },
   {
-   "topic": "Diego",
+   "topic": "Christmas",
    "sources": 5,
    "examples": [
     {
-     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
      "source": "The Guardian"
     },
     {
-     "title": "Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html",
-     "source": "Le Monde"
+     "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
-     "title": "La historia de las 200 margaritas que se repartieron durante el juicio por la muerte de Diego Maradona",
-     "link": "https://www.infobae.com/deportes/rugby/2026/12/22/las-historia-de-las-200-margaritas-que-se-repartieron-durante-el-juicio-por-la-muerte-de-diego-maradona/",
-     "source": "Infobae"
-    },
-    {
-     "title": "Diego Maradona's medical team convicted over footballing great's death",
-     "link": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
-     "source": "ABC News"
+     "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
+     "link": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
+     "source": "Euronews"
     }
    ]
   },
   {
-   "topic": "Israel",
+   "topic": "House",
+   "sources": 5,
+   "examples": [
+    {
+     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+     "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+     "source": "Euronews"
+    },
+    {
+     "title": "Bill to reduce Lower House seats nears passage after Senate debate",
+     "link": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/seat-reduction-debate-start-senate/",
+     "source": "The Japan Times"
+    },
+    {
+     "title": "Trump says Red Cross building to become part of White House complex",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
+   "topic": "Eisenkot",
    "sources": 4,
    "examples": [
     {
-     "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
-     "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
      "source": "The Guardian"
     },
     {
-     "title": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
-     "link": "https://www.latimes.com/world-nation/story/2026-12-20/caught-between-ceasefire-israeli-fire-lebanese-village-waits-to-rebuild",
-     "source": "Los Angeles Times"
+     "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+     "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
-     "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Trump recibe a Eisenkot en su residencia de Mar-a-Lago para abrir una nueva etapa en la relación Estados Unidos-Israel",
+     "link": "https://www.infobae.com/america/mundo/2026/12/22/trump-recibe-a-eisenkot-en-su-residencia-de-mar-a-lago-para-abrir-una-nueva-etapa-en-la-relacion-estados-unidos-israel/",
+     "source": "Infobae"
+    }
+   ]
+  },
+  {
+   "topic": "Irã",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Knesset to probe claims of Iran strike",
+     "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+     "source": "France 24"
+    },
+    {
+     "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+     "link": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+     "source": "Euronews"
+    },
+    {
+     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+     "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -223,19 +301,19 @@
      "source": "BBC News"
     },
     {
-     "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-     "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-     "source": "France 24"
+     "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+     "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "source": "The Guardian"
     },
     {
-     "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-     "link": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-     "source": "South China Morning Post"
+     "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
-     "title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
-     "link": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
-     "source": "ABC News"
+     "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+     "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -249,82 +327,19 @@
      "source": "BBC News"
     },
     {
-     "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-     "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-     "source": "France 24"
+     "title": "Ukraine claims first successful use of its own ballistic missile",
+     "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
     },
     {
-     "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-     "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-     "source": "The New York Times"
+     "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
+     "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+     "source": "Le Monde"
     },
     {
      "title": "Zelenski confirma indicação de embaixadora da Ucrânia no Brasil",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/zelenski-confirma-indicacao-de-embaixadora-da-ucrania-no-brasil.shtml",
      "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Argentina",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
-     "link": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
-     "source": "El País"
-    },
-    {
-     "title": "La Justicia argentina condena a seis miembros del equipo médico de Maradona en el juicio por su muerte",
-     "link": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html",
-     "source": "elDiario.es"
-    },
-    {
-     "title": "Lula convida vice-presidente da Argentina para a posse em vez de Milei",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-convida-vice-presidente-da-argentina-para-a-posse-em-vez-de-milei.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Christmas",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
-     "link": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
-     "source": "Euronews"
-    },
-    {
-     "title": "US storm disrupts over 1000 flights, leaves 200,000 without power ahead of Christmas",
-     "link": "https://timesofindia.indiatimes.com/world/us/us-storm-disrupts-over-1000-flights-leaves-200000-without-power-ahead-of-christmas/articleshow/136956240.cms",
-     "source": "Times of India"
-    }
-   ]
-  },
-  {
-   "topic": "Congress",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
-     "source": "The Guardian"
-    },
-    {
-     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-     "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-     "source": "NPR"
-    },
-    {
-     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-     "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-     "source": "France 24"
     }
    ]
   }
@@ -339,60 +354,60 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
-     "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-     "published": "2026-12-22T16:34+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
-    },
-    {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-     "published": "2026-12-22T16:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+     "published": "2026-12-22T22:17+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
     },
     {
      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-     "published": "2026-12-22T15:18+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
+     "published": "2026-12-22T21:32+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-     "title": "China and EU criticise US move to restrict AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-     "published": "2026-12-22T14:38+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+     "published": "2026-12-22T21:08+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg"
     },
     {
-     "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-     "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-     "published": "2026-12-22T14:07+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+     "published": "2026-12-22T20:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
     },
     {
-     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-     "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-     "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-     "published": "2026-12-22T12:57+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"
+     "title": "What we know about Ukraine's new ballistic missile",
+     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+     "published": "2026-12-22T20:04+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-     "title": "Iran blames US for deadly drone strike in Iraq",
-     "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-     "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-     "published": "2026-12-22T12:47+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
+     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+     "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+     "published": "2026-12-22T18:05+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg"
     },
     {
-     "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-     "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-     "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-     "published": "2026-12-22T12:25+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+     "published": "2026-12-22T17:58+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+    },
+    {
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+     "published": "2026-12-22T17:38+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
     }
    ]
   },
@@ -404,60 +419,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
-     "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
-     "summary": "Former Colorado congresswoman is charging $333 for videos averaging 37 seconds Former Colorado congresswoman Lauren Boebert has started selling personalized video greetings on Cameo hours after abruptly resigning from…",
-     "published": "2026-12-22T16:29+00:00",
-     "image": "https://i.guim.co.uk/img/media/ce7c8a9808d9b00f2a657996d128337c95e8e5c1/229_0_2283_1827/master/2283.jpg?width=140&quality=85&auto=format&fit=max&s=12d13f63cbe10fb289479ab63c077471"
+     "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister…",
+     "published": "2026-12-22T22:55+00:00",
+     "image": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc"
     },
     {
-     "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+     "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+     "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Substantial rain and a cool change…",
+     "published": "2026-12-22T22:52+00:00",
+     "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7"
+    },
+    {
+     "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-     "summary": "In Eisenkot’s first appearance on the world stage, he carries Israel’s battered reputation and strained ties with Washington into this first meeting with the US president Sign up for the Breaking News US email Another…",
-     "published": "2026-12-22T16:23+00:00",
-     "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=a57bf1e7f191c96d921c0da9b96cb3ed"
+     "summary": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald…",
+     "published": "2026-12-22T22:51+00:00",
+     "image": "https://i.guim.co.uk/img/media/a7ccc336ead766dcaee9abe3aa67b484bfd548d6/49_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=1003db6df6227cec89f974fe264a1d7f"
     },
     {
-     "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
-     "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-     "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ Andy Burnham has said that he despises Westminster’s culture of unattributable…",
-     "published": "2026-12-22T16:15+00:00",
-     "image": "https://i.guim.co.uk/img/media/4b6c84f3ee3354c1740c3dd1af174ee7c1d83462/430_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=34c2126f150b15fa7dbc9f3e8d5ced46"
+     "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+     "summary": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in…",
+     "published": "2026-12-22T22:32+00:00",
+     "image": "https://i.guim.co.uk/img/media/fb5cb079ef887188cd92d3a14c65b01d98f43060/32_0_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=a7407c44ead7c0d1cf750129e3b840be"
     },
     {
-     "title": "US plan to tackle deadly measles outbreak fails to prioritize vaccination",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-     "summary": "Head of CDC unveils outline to eliminate disease that puts ‘rebuilding population immunity’ as third of five pillars The US announced on Tuesday the outline of its plan to eliminate measles again as the nationwide…",
-     "published": "2026-12-22T16:05+00:00",
-     "image": "https://i.guim.co.uk/img/media/871f663fc5c799a92f719400762c6084a6253c81/461_0_4875_3901/master/4875.jpg?width=140&quality=85&auto=format&fit=max&s=fefcf1f5d53d53afc5f44e81ec2160ca"
+     "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+     "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine…",
+     "published": "2026-12-22T21:33+00:00",
+     "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f"
     },
     {
-     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-     "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings…",
-     "published": "2026-12-22T15:57+00:00",
-     "image": "https://i.guim.co.uk/img/media/7e110df696c6febddc146b97788d06d7ab5a8b47/570_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=0cf986017b9456049a7fc38685921e47"
+     "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+     "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+     "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of…",
+     "published": "2026-12-22T21:31+00:00",
+     "image": "https://i.guim.co.uk/img/media/8126191c9f46ea3fcfaa3017e4c02dbc0d7443f5/688_533_3870_3097/master/3870.jpg?width=140&quality=85&auto=format&fit=max&s=411be91c40f8a925a6a7b5e605156b29"
     },
     {
-     "title": "‘Mr SantaCon’ accused of $1.4m fraud expected to plead guilty on tax charge",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
-     "summary": "Man behind New York City’s festive bar crawl is expected to place himself on the naughty list by admitting lesser charge A man accused of defrauding SantaCon , the annual festive bacchanalia that descends on US cities…",
-     "published": "2026-12-22T15:52+00:00",
-     "image": "https://i.guim.co.uk/img/media/ee9d16e62ce2b52e98633b38e248d3bace77cf55/0_0_2704_2164/master/2704.jpg?width=140&quality=85&auto=format&fit=max&s=233a2b0eae7be7d8bea52f0548e997b0"
+     "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+     "link": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+     "summary": "Rapper and actor – real name Curtis Jackson – ‘deeply grateful’ to Kathy Hochul over offenses when he was 19 New York’s governor, Kathy Hochul, has pardoned the rapper and actor Curtis “50 Cent” Jackson for drug…",
+     "published": "2026-12-22T21:22+00:00",
+     "image": "https://i.guim.co.uk/img/media/541c452597d18f5d84407558c8e2f08399173f9b/513_0_3334_2668/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=8f1b71d70a667b34bfa157d9141d4711"
     },
     {
-     "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-     "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-     "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of…",
-     "published": "2026-12-22T15:49+00:00",
-     "image": "https://i.guim.co.uk/img/media/ca221238ffa016233a7c11a5779054736ac5d325/537_171_4786_3829/master/4786.jpg?width=140&quality=85&auto=format&fit=max&s=97b22120c2cb3b9d790a514b9ec9c280"
-    },
-    {
-     "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-     "link": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-     "summary": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in…",
-     "published": "2026-12-22T15:49+00:00",
-     "image": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_1574/master/1968.jpg?width=140&quality=85&auto=format&fit=max&s=92cb8ccc1b04b93dbdd6e4d3c0f411e0"
+     "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+     "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+     "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will…",
+     "published": "2026-12-22T21:15+00:00",
+     "image": "https://i.guim.co.uk/img/media/e26a9afad424b5404cf70fdbca2c86c206c81a44/775_0_6203_4964/master/6203.jpg?width=140&quality=85&auto=format&fit=max&s=c9a0ad4daa9d27dcda16b782e4500fd9"
     }
    ]
   },
@@ -504,13 +519,6 @@
      "image": ""
     },
     {
-     "title": "UN Security Council backs interim secretary-general",
-     "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-     "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
-     "published": "2026-12-22T04:12+00:00",
-     "image": ""
-    },
-    {
      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
@@ -523,6 +531,13 @@
      "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
      "published": "2026-12-21T09:51+00:00",
      "image": ""
+    },
+    {
+     "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+     "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+     "published": "2026-12-20T22:28+00:00",
+     "image": ""
     }
    ]
   },
@@ -534,59 +549,59 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
     {
-     "title": "UN appoints first interim secretary-general in 65 years",
-     "link": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-     "summary": "The United Nations has appointed Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She also becomes the first woman to lead the world body, even if briefly.",
-     "published": "2026-12-22T16:16+00:00",
+     "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+     "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "summary": "The two leaders meet for the first time since Eisenkot took over as Israel's leader.",
+     "published": "2026-12-22T22:22+00:00",
      "image": ""
     },
     {
-     "title": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
-     "link": "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf",
-     "summary": "The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.",
-     "published": "2026-12-22T15:24+00:00",
+     "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "summary": "Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
+     "published": "2026-12-22T21:59+00:00",
      "image": ""
     },
     {
-     "title": "Can West fend off North Korea's cryptocurrency hackers?",
-     "link": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
-     "summary": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.",
-     "published": "2026-12-22T14:39+00:00",
-     "image": ""
-    },
-    {
-     "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-     "link": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
-     "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
-     "published": "2026-12-22T14:39+00:00",
+     "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+     "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+     "summary": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.",
+     "published": "2026-12-22T21:25+00:00",
      "image": ""
     },
     {
      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
      "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
      "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-     "published": "2026-12-22T13:58+00:00",
+     "published": "2026-12-22T20:41+00:00",
      "image": ""
     },
     {
-     "title": "Germany: Two arrested over plot to attack weapons factory",
-     "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
-     "summary": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.",
-     "published": "2026-12-22T10:55+00:00",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+     "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+     "published": "2026-12-22T20:38+00:00",
      "image": ""
     },
     {
-     "title": "Iran vows revenge over 'assassinations' in Iraq",
-     "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-     "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
-     "published": "2026-12-22T10:48+00:00",
+     "title": "Christmas comes early for Spain's El Gordo lottery winners",
+     "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+     "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
+     "published": "2026-12-22T20:34+00:00",
      "image": ""
     },
     {
-     "title": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
-     "link": "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
-     "summary": "Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.",
-     "published": "2026-12-22T09:55+00:00",
+     "title": "Ukraine claims first successful use of its own ballistic missile",
+     "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+     "summary": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.",
+     "published": "2026-12-22T19:58+00:00",
+     "image": ""
+    },
+    {
+     "title": "EU pushes back against new US export controls on AI chips",
+     "link": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+     "summary": "The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.",
+     "published": "2026-12-22T19:35+00:00",
      "image": ""
     }
    ]
@@ -599,60 +614,60 @@
    "url": "https://www.france24.com/en/rss",
    "items": [
     {
+     "title": "Nigeria partially shuts Niger border over refugee influx",
+     "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+     "summary": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And…",
+     "published": "2026-12-22T21:45+00:00",
+     "image": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1024/p:16x9/DL00006260-VOD-00023722-01.jpg"
+    },
+    {
+     "title": "France faces drug 'crisis' amid record cocaine seizures",
+     "link": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+     "summary": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
+     "published": "2026-12-22T20:21+00:00",
+     "image": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1024/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg"
+    },
+    {
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "summary": "",
+     "published": "2026-12-22T20:17+00:00",
+     "image": ""
+    },
+    {
+     "title": "How the Nvidia scandal rattled the US in the AI race with China",
+     "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+     "summary": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national…",
+     "published": "2026-12-22T19:25+00:00",
+     "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png"
+    },
+    {
+     "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+     "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "summary": "SpaceX safely landed the upper stage of its massive Starship rocket back at its launchpad on Tuesday, completing a historic double \"catch\" after the first-stage booster had already successfully touched down. The…",
+     "published": "2026-12-22T17:51+00:00",
+     "image": "https://s.france24.com/media/display/52cfdcfc-fe30-11f1-9f75-c96e65c7c051/w:1024/p:16x9/7da5658fbcea628852902f8b490d815d261abca5.jpg"
+    },
+    {
+     "title": "Lebanon: French president has vowed to support government",
+     "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+     "summary": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops…",
+     "published": "2026-12-22T17:12+00:00",
+     "image": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1024/p:16x9/EN-20261222-170229-170545-CS.jpg"
+    },
+    {
+     "title": "Macron pledges support for Lebanese reconstruction",
+     "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
+     "summary": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers…",
+     "published": "2026-12-22T16:46+00:00",
+     "image": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:1024/p:16x9/Macron-Sot-Lebanon.png"
+    },
+    {
      "title": "Knesset to probe claims of Iran strike",
      "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
      "summary": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was…",
      "published": "2026-12-22T16:10+00:00",
      "image": "https://s.france24.com/media/display/def8cdd8-fe21-11f1-8fba-93f4f5b28d02/w:1024/p:16x9/EN-20261222-160451-160629-CS-01.jpg"
-    },
-    {
-     "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-     "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-     "summary": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions race to move their collections to safety…",
-     "published": "2026-12-22T15:48+00:00",
-     "image": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:1024/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg"
-    },
-    {
-     "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-     "link": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-     "summary": "",
-     "published": "2026-12-22T15:46+00:00",
-     "image": ""
-    },
-    {
-     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-     "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-     "summary": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing.",
-     "published": "2026-12-22T15:19+00:00",
-     "image": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1024/p:16x9/Nvidia-EN-vignette.jpg"
-    },
-    {
-     "title": "US pacific northwest hit by snowstorm",
-     "link": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
-     "summary": "Seattle has been hit by an unusually severe snowstorm, with nearly a year's worth of snow falling in a single day. The extreme weather caused widespread disruption, with more than 500 flights cancelled or delayed at the…",
-     "published": "2026-12-22T13:18+00:00",
-     "image": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:1024/p:16x9/EN-20261222-132231-132412-CS.jpg"
-    },
-    {
-     "title": "Increasing data breaches in France",
-     "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
-     "summary": "Your name, date of birth and home address – just some of the personal information hackers have been getting their hands on in France. Cyberattacks have become increasingly common in 2026, while growing more…",
-     "published": "2026-12-22T13:02+00:00",
-     "image": "https://s.france24.com/media/display/ce733ecc-fdfd-11f1-9d31-dda51d11c6f2/w:1024/p:16x9/EN-20261222-120725-120918-CS.jpg"
-    },
-    {
-     "title": "Egyptologists uncover site linked to Ramses II's son",
-     "link": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son",
-     "summary": "Egyptian authorities announced the discovery of an archaeological site linked to a son of Ramses II in Saqqara, south of Cairo. Secretary-General of the Egyptian Supreme Council of Antiquities, Hisham El-Leithy, says…",
-     "published": "2026-12-22T13:00+00:00",
-     "image": "https://s.france24.com/media/display/4d8327b4-fe02-11f1-8ed5-c96e65c7c051/w:1024/p:16x9/vignette-11.png"
-    },
-    {
-     "title": "Ecuador: Town buried in mud after flash flood",
-     "link": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
-     "summary": "🇪🇨 The town of San Vicente in #Ecuador remains covered in mud and debris after a flash #flood caused by heavy rain linked to this year’s #ElNiño climate phenomenon.",
-     "published": "2026-12-22T11:29+00:00",
-     "image": "https://s.france24.com/media/display/6cf3fccc-fdfd-11f1-b04d-216aed18483f/w:1024/p:16x9/Montage-916-00-00-02-19-Still001.png"
     }
    ]
   },
@@ -664,60 +679,60 @@
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
     {
-     "title": "En Corée du Sud, un professeur crée la polémique en évoquant les dates de naissance d’anciens dirigeants nord-coréens",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/en-coree-du-sud-un-professeur-cree-la-polemique-en-evoquant-les-dates-de-naissance-d-anciens-dirigeants-nord-coreens_6824533_3210.html",
-     "summary": "Une loi sur l’éducation à la réunification permet de parler de l’histoire de la Corée du Nord, à condition de « protéger les fondements de la démocratie libérale ». Une autre interdit tout éloge du régime de Pyongyang…",
-     "published": "2026-12-22T16:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/22/0/0/4000/2000/644/322/60/0/4919774_upload-1-ydtbed0uskx7-afp-20261102-d64j3t3-v4-highres-topshotskoreankoreamilitaryborder.jpg"
+     "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+     "summary": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
+     "published": "2026-12-22T21:52+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/189/0/4000/2000/644/322/60/0/83990bc_ftp-1-66mjxlmt5g1r-afp-e39j3zq.jpg"
     },
     {
-     "title": "Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html",
-     "summary": "L’ancien footballeur est mort à l’âge de 60 ans le 25 novembre 2020, après avoir été pris en charge pour un arrêt cardiorespiratoire et un œdème pulmonaire.",
-     "published": "2026-12-22T15:56+00:00",
-     "image": "https://img.lemde.fr/2026/12/22/720/0/8640/4320/644/322/60/0/325903d_ftp-1-abforqghe6st-48d5253805c748b787ffd4fc15314a63-0-2134503238954a59b4933d341916dc05.jpg"
+     "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+     "summary": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
+     "published": "2026-12-22T21:05+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/263/0/527/263/644/322/60/0/e2680bd_ftp-1-0uw62f4x6gqn-afp-e39c7t3.jpg"
     },
     {
-     "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
-     "summary": "Le nouveau chef du gouvernement israélien, qui a succédé le 10 décembre à Benyamin Nétanyahou, effectue son premier voyage chez son allié américain, espérant faire perdurer leur lien.",
-     "published": "2026-12-22T15:53+00:00",
-     "image": "https://img.lemde.fr/2026/12/20/435/0/5216/2608/644/322/60/0/021892c_ftp-1-l2si5vzesz5d-5fefbc1e929e4f29afe7937a636a200d-0-79cefc962dd047559e1511225d8c3e67.jpg"
+     "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
+     "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+     "summary": "Cette double récupération pourrait permettre à l’entreprise d’Elon Musk de réduire les coûts de ses lancements et d’en augmenter la fréquence, à condition que les deux étages puissent être remis en état et réutilisés…",
+     "published": "2026-12-22T20:55+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/520/0/6240/3120/644/322/60/0/b8662fc_ftp-1-0zgnuguib5y0-afp-e39g6v6.jpg"
     },
     {
-     "title": "La Guinée, forte de ses gisements immenses d’or, de fer et de bauxite, s’impose comme un acteur incontournable du grand jeu minier",
-     "link": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html",
-     "summary": "La concentration de gisements de métaux dans le pays attire les faveurs des partenaires étrangers. « Le Monde » a obtenu un accès inédit à la première raffinerie d’or du pays, située dans la capitale.",
-     "published": "2026-12-22T15:30+00:00",
-     "image": "https://img.lemde.fr/2026/12/21/350/0/4200/2100/644/322/60/0/d28f97e_upload-1-y3qr2viqayho-afp-20250905-73jq3kv-v2-highres-topshotguineaeconomyminingtransport.jpg"
+     "title": "Flavio Bolsonaro visé par une opération de police contre le blanchiment, au Brésil",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/flavio-bolsonaro-vise-par-une-operation-de-police-contre-le-blanchiment-au-bresil_6824565_3210.html",
+     "summary": "Après sa défaite face à Lula, le 25 octobre, lors de l’élection présidentielle, Flavio Bolsonaro avait fui aux Etats-Unis, où il se trouve toujours.",
+     "published": "2026-12-22T20:10+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/381/0/4579/2289/644/322/60/0/1db6c11_upload-1-h6auzvqel6ap-2026-11-13t010558z-1988343107-rc2lmoa1m2if-rtrmadp-3-brazil-election-bolsonaro.JPG"
     },
     {
-     "title": "Egypte : à la découverte d’une tombe liée à la famille de Ramsès II",
-     "link": "https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html",
-     "summary": "La mise au jour a eu lieu à Saqqara, l’un des sites archéologiques les plus importants du pays, situé dans le gouvernorat de Gizeh, à environ 30 kilomètres au sud de la capitale.",
-     "published": "2026-12-22T15:01+00:00",
-     "image": "https://img.lemde.fr/2026/12/21/343/0/3200/1600/644/322/60/0/ed1d660_ftp-1-ldvvcwy967vi-afp-e36n8ud.jpg"
+     "title": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html",
+     "summary": "Le texte vise à interdire la participation des organisations de la société civile aux campagnes des élections ou des référendums en cas de financements extérieurs à la Slovénie. L’« autoritarisme » du premier ministre…",
+     "published": "2026-12-22T19:58+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/605/0/7444/3722/644/322/60/0/3c2fa41_upload-1-18cpran9bv4r-2026-05-22t160403z-1358519613-rc2gelar0o8v-rtrmadp-3-slovenia-primeminister-vote.JPG"
     },
     {
-     "title": "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html",
-     "summary": "L’explosion, survenue le dimanche 13 décembre dans une houillère du Bengale-Occidental, a fait au moins 42 morts. Alors que les secours poursuivent leurs opérations, les circonstances du drame soulèvent des questions…",
-     "published": "2026-12-22T15:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/22/551/0/6611/3305/644/322/60/0/f36b2db_ftp-1-o5je2cm8ova0-afp-e38h33k.jpg"
+     "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
+     "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+     "summary": "Des explosions ont été entendues dans la capitale ukrainienne, a annoncé, mardi dans la soirée, son maire. Et selon le Service d’Etat pour les situations d’urgence (DSNS) ukrainien, Zaporijia a subi des frappes russes…",
+     "published": "2026-12-22T19:55+00:00",
+     "image": "https://img.lemde.fr/2026/12/20/516/0/6192/3096/644/322/60/0/a62a74b_ftp-1-eeykmmmarz5v-2026-12-20t152448z-551481597-rc2nbpa432jk-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG"
     },
     {
-     "title": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html",
-     "summary": "L’ancien chef de l’Etat libanais, visé par une procédure judiciaire inédite liée à sa responsabilité présumée dans l’explosion survenue en août 2020, dénonce une décision couvrant « un arrangement » aux dépens des…",
-     "published": "2026-12-22T14:59+00:00",
-     "image": "https://img.lemde.fr/2020/08/09/646/0/5470/2735/644/322/60/0/e541f48_5115375-01-06.jpg"
+     "title": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
+     "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
+     "summary": "Cette vente, annoncée par le « Washington Post » lundi et dénoncée par la Croix-Rouge et des parlementaires démocrates, donnerait au milliardaire une implantation durable au cœur de la capitale, à quelques centaines de…",
+     "published": "2026-12-22T18:59+00:00",
+     "image": "https://img.lemde.fr/2026/12/21/573/0/6876/3438/644/322/60/0/a28586f_ftp-1-wsmgpo2o2jze-afp-e36z4at.jpg"
     },
     {
-     "title": "Sénégal : le FMI donne son approbation définitive pour débloquer une aide de 2 milliards de dollars",
-     "link": "https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html",
-     "summary": "Le déblocage de l’aide dépendait de Dakar et du vote d’un budget pour l’année 2027, alors que le pays fait face à un fort endettement. Le Sénégal bénéficiera également de « 3 milliards de dollars d’appuis budgétaires »…",
-     "published": "2026-12-22T14:12+00:00",
-     "image": "https://img.lemde.fr/2026/12/03/927/0/7056/3528/644/322/60/0/ae2513b_ftp-1-2zvh18uwylzc-5f85bee2e1d2480298fa7dc9d75bceb7-0-57b63fd010494da793a7e401e67cc54d.jpg"
+     "title": "Affaire Joanne Young : « Il nous faut un changement de culture », affirme Andy Burnham après la condamnation de son ex-mari et d’autres hommes pour viols et/ou agressions sexuelles",
+     "link": "https://www.lemonde.fr/international/video/2026/12/22/affaire-joanne-young-il-nous-faut-un-changement-de-culture-affirme-andy-burnham-apres-la-condamnation-de-son-ex-mari-et-d-autres-hommes-pour-viols-et-ou-agressions-sexuelles_6824558_3210.html",
+     "summary": "Comme Gisèle Pelicot, cette mère de trois enfants âgée de 49 ans a renoncé à son anonymat pour témoigner en justice. Cette affaire de viols par soumission chimique est la première au Royaume-Uni à connaître un…",
+     "published": "2026-12-22T18:45+00:00",
+     "image": "https://img.lemde.fr/2026/12/22/60/0/1920/960/644/322/60/0/151cd93_upload-1-jtv8bnuakx8w-h-montage-00-00-01-24-still003.jpg"
     }
    ]
   },
@@ -728,6 +743,41 @@
    "region": "europa",
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
+    {
+     "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+     "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+     "summary": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
+     "published": "2026-12-22T21:21+00:00",
+     "image": ""
+    },
+    {
+     "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+     "link": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+     "summary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
+     "published": "2026-12-22T18:32+00:00",
+     "image": ""
+    },
+    {
+     "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+     "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+     "summary": "Democratic congressional leaders have pledged to block the deal, describing it as an abuse of presidential power.",
+     "published": "2026-12-22T18:28+00:00",
+     "image": ""
+    },
+    {
+     "title": "Aerial footage shows Ecuadorian town buried in mud after deadly slides",
+     "link": "https://www.euronews.com/video/2026/12/22/aerial-footage-shows-ecuadorian-town-buried-in-mud-after-deadly-slides",
+     "summary": "Mudslides in San Vicente, Ecuador killed 19, left homes buried in debris and one person missing, as residents and rescuers struggle in a state of emergency.",
+     "published": "2026-12-22T17:30+00:00",
+     "image": ""
+    },
+    {
+     "title": "Latest news bulletin | December 22nd, 2026 – Evening",
+     "link": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "published": "2026-12-22T17:00+00:00",
+     "image": ""
+    },
     {
      "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
      "link": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
@@ -748,41 +798,6 @@
      "summary": "Dressed as Santa Claus, Jorge Alberto Barrozo brings toys and handmade gifts by boat to remote riverside children near Manaus, Brazil.",
      "published": "2026-12-22T12:01+00:00",
      "image": ""
-    },
-    {
-     "title": "Sculptors build giant 'Lost Tomb' snow world on China's Changbai Mountain",
-     "link": "https://www.euronews.com/video/2026/12/22/sculptors-build-giant-lost-tomb-snow-world-on-chinas-changbai-mountain",
-     "summary": "At Changbai Mountain’s Cloud Top Heavenly Palace, workers unwind by sliding down snow slopes while shaping a vast ‘The Lost Tomb’ ice world for a 2026 festival.",
-     "published": "2026-12-22T11:30+00:00",
-     "image": ""
-    },
-    {
-     "title": "Latest news bulletin | December 22nd, 2026 – Midday",
-     "link": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "published": "2026-12-22T11:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-     "link": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-     "summary": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about…",
-     "published": "2026-12-22T10:40+00:00",
-     "image": ""
-    },
-    {
-     "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-     "link": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-     "summary": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
-     "published": "2026-12-22T10:10+00:00",
-     "image": ""
-    },
-    {
-     "title": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-     "link": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-     "summary": "In a significant geopolitical move, Azerbaijan and the UK sign a joint 2027 defence plan covering military training, cybersecurity and capability development.",
-     "published": "2026-12-22T09:51+00:00",
-     "image": ""
     }
    ]
   },
@@ -794,60 +809,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "La nueva Serbia hace limpieza con la detención del alcalde de Belgrado y un ex primer ministro por fraude fiscal y corrupción",
-     "link": "https://elpais.com/internacional/2026-12-22/la-nueva-serbia-hace-limpieza-con-la-detencion-del-alcalde-de-belgrado-y-un-ex-primer-ministro-por-fraude-fiscal-y-corrupcion.html",
-     "summary": "Los dos pertenecen al partido del expresidente Vucic, que fue derrotado en las urnas en octubre por la Lista Estudiantil",
-     "published": "2026-12-22T16:14+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/KW3WPOXUDRPYVKWDQWA2HUZI4I.jpg?auth=b164d3e37274a3773f9c656548eb1689681520fa6e3f842b693ef480d536d590"
+     "title": "Los trabajadores de los controles de seguridad del aeropuerto de Barcelona desconvocan la huelga",
+     "link": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
+     "summary": "La empresa gestora de seguridad y el sindicato convocante llegan a un acuerdo antes de Navidad",
+     "published": "2026-12-22T22:22+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/NJOLZ25EARFK7BXCYPMPQQZ7OE.jpg?auth=213f5b6b9b7cf91c55790018a374a3157a5d0562dcbde8ec327ecad720e0b2a3"
     },
     {
-     "title": "Sueño, frío, panteras rosas y activistas por la educación pública frente a los bombos del Teatro Real",
-     "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sueno-frio-panteras-rosas-y-activistas-por-la-educacion-publica-frente-a-los-bombos-del-teatro-real.html",
-     "summary": "El sorteo regala un minuto de fama a los personajes más distópicos de la Navidad",
-     "published": "2026-12-22T16:12+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/6KSM6MNHEBGBFC3ZVQOBNB3GGU.jpg?auth=f4e548759906cf9fcba381e9eabd1f98580dc8c3ca4ca744054a77dd07c34ebe"
+     "title": "El Barça puede con el colista Asvel y corta la sangría europea",
+     "link": "https://elpais.com/deportes/baloncesto/2026-12-22/el-barca-puede-con-el-colista-asvel-y-corta-la-sangria-europea.html",
+     "summary": "El equipo de Sekulic para en siete las derrotas en la Euroliga (85-93) al tiempo que el Madrid cae con la Virtus (113-105)",
+     "published": "2026-12-22T22:05+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/7I3PF2KWYFJLBJA54U274YR5QU.jpg?auth=5d2388ffd1a4befb874b200efca42d92fe17731a5c08c014e621cdb0fd87739e"
     },
     {
-     "title": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
-     "link": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
-     "summary": "También están experimentando problemas otras plataformas como Microsoft Store, EA, Roblox, Minecraft, Fortnite o GTA",
-     "published": "2026-12-22T16:12+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/AZ4LEWPUCRJPBDDDNAVV5W5UAM.jpg?auth=99ab7f6692a44ee020898a7b3a396e3914ca2b4f8a6e4f4ef3238db5a488d841"
+     "title": "Evacuadas 20 personas de un tren de Rodalies que ha chocado contra un árbol en Ribes de Freser",
+     "link": "https://elpais.com/espana/catalunya/2026-12-22/evacuadas-20-personas-de-un-tren-de-rodalies-que-ha-chocado-contra-un-arbol-en-ribes-de-freser.html",
+     "summary": "Los pasajeros han sido trasladado a un albergue cercano porque está nevando en la zona. No hay heridos",
+     "published": "2026-12-22T21:47+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/NQTMDVSW5NMQPJU6QJZMY4ZQ3M.jpg?auth=bf7f57721b1e0d7f0f7522bd097de9d86845ed5a2e3ec8afc386fe6e4ccee116"
     },
     {
-     "title": "La represión de Bukele en El Salvador llega a los despachos en Europa",
-     "link": "https://elpais.com/internacional/2026-12-22/la-represion-de-bukele-en-el-salvador-llega-a-los-despachos-en-europa.html",
-     "summary": "Familiares de dos abogados encarcelados, uno de ellos ya en libertad, exponen sus casos para dar a conocer el régimen de excepción impuesto por el mandatario centroamericano",
-     "published": "2026-12-22T16:11+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/SYID6XL2TFD6VCOOZVHQGRX5HY.jpeg?auth=60a1724ff50ba4f85b55013e72e9c0a7727d4a5d143625334ad1a7b18f4c53f8"
+     "title": "EE UU alerta de que tardará hasta siete años en erradicar el sarampión, pero no prioriza la vacunación",
+     "link": "https://elpais.com/us/2026-12-22/ee-uu-alerta-de-que-tardara-hasta-siete-anos-en-erradicar-el-sarampion-pero-no-prioriza-la-vacunacion.html",
+     "summary": "El país experimenta el mayor número de casos notificados en 35 años en medio de los mensajes antivacunas de la Administración Trump",
+     "published": "2026-12-22T21:30+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/NTSZJOXX35PBLNYVOD54VKCH2M.jpg?auth=991d3843dd53ea56296a8c42906b72bfe95cbf62f59c622d75abe503a9fe1297"
     },
     {
      "title": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
      "link": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
      "summary": "“Una mujer no está obligada a soportar que, por el solo hecho de sentirse contentos, cuantos mantienen con ella un trato cordial la besen en la boca sin su consentimiento”, señala el alto tribunal",
-     "published": "2026-12-22T15:56+00:00",
+     "published": "2026-12-22T20:52+00:00",
      "image": "https://imagenes.elpais.com/resizer/v2/M6JEQ6MJ4BBIZFEK2FCNG2HPZ4.jpg?auth=53f027ca1d7e3b3dfb93d1be179e08debd1ee738e068916e078edc1d2605079b"
     },
     {
-     "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
-     "link": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
-     "summary": "Los seis acusados reciben penas de entre tres y diez años, aunque ninguno entrará en prisión ahora",
-     "published": "2026-12-22T15:52+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/SYOSXFMWUZOYPPMGAZDMN3CVSY.jpg?auth=b6f58ccfff9f471cb4969760fc40219cd1468c6f2657c756dcb2a88dfb5a3131"
+     "title": "Un terremoto de 4,7 con epicentro en el oeste granadino se deja sentir en buena parte de Andalucía oriental",
+     "link": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
+     "summary": "A las 17.33 horas, un temblor del que no se han reportado daños ha recordado a los granadinos el episodio de este verano y ha obligado a la Junta andaluza a activar el plan de preemergencia",
+     "published": "2026-12-22T20:42+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/JLVWJSZX5BB7TMPY4325T3E6LQ.jpg?auth=6e69337db85870fa8c2ba2334bb41d8cc7eb6e2b9583a0e6fdf077c1882dfb49"
     },
     {
-     "title": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-     "link": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-     "summary": "El actual presidente del Senado, Pedro Rollán, continuará al frente de la Cámara alta",
-     "published": "2026-12-22T15:46+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/SG35GOAUQNDGDGNB5GZ7EGDLNY.jpg?auth=2c2fa71262913cfa228ff321dd16b3da1e5f8653c3ed38c1883ef5139de67acf"
+     "title": "Cupón diario de la ONCE: comprobar sorteo del martes 22 de diciembre",
+     "link": "https://elpais.com/sorteos/2026-12-22/cupon-diario-de-la-once-comprobar-sorteo-del-martes-22-de-diciembre.html",
+     "summary": "La ONCE reparte un primer premio de 500.000 euros a las cinco cifras más la serie en su sorteo diario de lunes a jueves",
+     "published": "2026-12-22T20:27+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/E6E43AL5XZBIRNORD3HN235XQY.png?auth=6c6573c7c6305d817bd0d49d0fed4aeaefe8e52dfc2768376b3e606a799343ac"
     },
     {
-     "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
-     "link": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-     "summary": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios",
-     "published": "2026-12-22T15:36+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/F5JWBK34T5EHDMCVPU7NQWGSTY.png?auth=8f5aebe9787df981506ff54dce40a58891afaf36ad95c6aa0181a982843ce38b"
+     "title": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
+     "link": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
+     "summary": "La empresa SpaceX, propiedad de Elon Musk, ha logrado un hito inédito: recuperar tanto el propulsor como la nave de una lanzadera espacial, que además es la mayor y más potente jamás construida",
+     "published": "2026-12-22T19:55+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/TVZC6BRZGVA2HK275JKIBRVAJU.png?auth=23ad6150165d2334b49050692ca7dcbf3f231ec338bbee673e402fce32fd2645"
     }
    ]
   },
@@ -859,60 +874,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "Borja Alonso, Míster España 2005, a prisión por amañar exámenes de conducir",
-     "link": "https://www.lavanguardia.com/gente/20261222/11715117/borja-alonso-mister-espana-2005-ingresa-prision-presunto-fraude-examenes-conducir.html",
-     "summary": "El gallego, funcionario de la DGT en La Palma, habría facilitado que unos 200 aspirantes superasen las pruebas teóricas de manera fraudulenta",
-     "published": "2026-12-22T15:54+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a9c7c1ef99.r_d.342-225-7059.jpeg"
+     "title": "Un muerto y dos heridos muy graves en un tiroteo entre clanes en Madrid",
+     "link": "https://www.lavanguardia.com/local/madrid/20261222/11715282/muerto-dos-heridos-graves-tiroteo-clanes-madrid.html",
+     "summary": "Los autores, buscados por la Guardia Civil, han huido del lugar de los hechos, un bar de Rivas Vaciamadrid",
+     "published": "2026-12-22T21:48+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2aeab2c2ed7.r_d.811-518-2806.jpeg"
     },
     {
-     "title": "El 11076, el Gordo de la Lotería de Navidad, deja 800 millones de euros en Aranda de Duero",
-     "link": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
-     "summary": "Comprobar los décimos premiados del sorteo de El Gordo de Navidad",
-     "published": "2026-12-22T15:43+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2a6b73578b0.jpeg"
+     "title": "Los trabajadores de los filtros de seguridad de El Prat desconvocan la huelga",
+     "link": "https://www.lavanguardia.com/local/baix-llobregat/20261222/11715284/trabajadores-filtros-seguridad-prat-desconvocan-huelga-cerrar-acuerdo-i-sec.html",
+     "summary": "La entente llega después de una nueva jornada de colas en el aeropuerto de Barcelona",
+     "published": "2026-12-22T21:41+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b28f390c50ff.r_d.2786-1832-820.jpeg"
     },
     {
-     "title": "Condenado a diez años de prisión el médico de Maradona por la muerte del futbolista",
-     "link": "https://www.lavanguardia.com/deportes/futbol/20261222/11715109/condenado-medico-maradona-diez-anos-muerte.html",
-     "summary": "El tribunal dicta penas de entre tres y diez años de cárcel para los seis profesionales sanitarios juzgados por el fallecimiento del argentino en noviembre del 2020",
-     "published": "2026-12-22T15:42+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a995e77b51.r_d.4733-2445-560.jpeg"
+     "title": "Dainja indulta a Sekulic liderando la victoria del Barça en casa del colista",
+     "link": "https://www.lavanguardia.com/deportes/baloncesto/20261222/11715278/asvel-villeurbanne-barca-euroliga-resumen.html",
+     "summary": "Los azulgrana corrigen un pésimo inicio y cortan su racha de derrotas en la Euroliga",
+     "published": "2026-12-22T20:57+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/22/6b2ae155c1f50.jpeg"
     },
     {
-     "title": "Estos son todos los productos afectados en España por la alerta por semillas tóxicas",
-     "link": "https://www.lavanguardia.com/vida/20261222/11715082/son-todos-productos-afectados-espana-alerta-semillas-altamente-toxicas.html",
-     "summary": "La AESAN recomienda a todas las personas que tengan alguno de los artículos afectados en sus domicilios que se abstengan de consumirlos como medida preventiva para evitar posibles riesgos para la salud",
-     "published": "2026-12-22T15:22+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/18/6b2539d5041d0.jpeg"
+     "title": "Evacúan en Ribes de Freser un tren de la R-3 que ha chocado con la catenaria",
+     "link": "https://www.lavanguardia.com/local/girona/20261222/11715274/cortada-r3-ribes-freser-choque-tren-arbol-caido.html",
+     "summary": "Un árbol cayó sobre la infraestructura y obligó a cortar la línea",
+     "published": "2026-12-22T20:43+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/03/05/67c790bdd8624.r_d.934-550-0.jpeg"
     },
     {
-     "title": "Las mejores máquinas de coser Singer de 2027: comparativa y guía para elegir modelo",
-     "link": "https://www.lavanguardia.com/comprar/hogar-cocina/20230228/8789183/mejores-maquinas-coser-singer-comparativa-guia-compra-mkt-nrt.html",
-     "summary": "Comparamos los modelos más interesantes de Singer según tu experiencia, el tipo de tejido y tus necesidades de costura",
-     "published": "2026-12-22T14:31+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2023/02/28/63fdd4c6351b0.r_d.332-912-0.jpeg"
+     "title": "La licitación de obras del plan de Rodalies cae en picado tras cinco años a buen ritmo",
+     "link": "https://www.lavanguardia.com/local/barcelona/20261222/11715264/licitacion-obras-plan-rodalies-caida-picado-2026.html",
+     "summary": "La ejecución presupuestaria, en cambio, apunta a cifras récord este 2026",
+     "published": "2026-12-22T20:08+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2ad76783b31.r_d.2040-1169-1173.jpeg"
     },
     {
-     "title": "La valenciana Beatriz Fernández-Aucejo, nueva directora titular de la Banda de Barcelona",
-     "link": "https://www.lavanguardia.com/cultura/20261222/11715049/valenciana-beatriz-fernandez-aucejo-nueva-directora-titular-banda-barcelona.html",
-     "summary": "La que fue subdirectora entre 2017 y 2019 toma el relevo de José Rafael Pascual-Vilaplana en otoño de 2027",
-     "published": "2026-12-22T14:20+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a836af04b9.r_d.7243-2349-573.jpeg"
+     "title": "SpaceX hace historia al lograr la primera recuperación completa de un cohete orbital",
+     "link": "https://www.lavanguardia.com/ciencia/20261222/11715263/spacex-starship-historia-lograr-primera-recuperacion-completa-cohete-orbital.html",
+     "summary": "La nave Starship regresa de un viaje de 22 horas en órbita y desciende hasta los brazos mecánicos de la torre de lanzamiento, completando el hito tras la captura previa del propulsor Super Heavy en la misma misión",
+     "published": "2026-12-22T20:07+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2ad8018e1b3.r_d.342-218-7446.jpeg"
     },
     {
-     "title": "Italia desactiva el impuesto que inquietaba a los grandes patrimonios extranjeros",
-     "link": "https://www.lavanguardia.com/internacional/20261222/11715036/italia-desactiva-impuesto-inquietaba-grandes-patrimonios-extranjeros.html",
-     "summary": "El Gobierno de Meloni da marcha atrás y restringe la aplicación de la ‘exit tax’ a los traslados a paraísos fiscales",
-     "published": "2026-12-22T14:19+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/22/6b0371c4b3b71.jpeg"
+     "title": "Catalunya rebaja de trece a nueve meses la espera de la ayuda por dependencia",
+     "link": "https://www.lavanguardia.com/vida/20261222/11714970/catalunya-rebaja-trece-nueve-meses-espera-ayuda-dependencia.html",
+     "summary": "Las valoraciones telemáticas y la simplificación de los trámites permiten agilizar un sistema anticuado que no podía dar respuesta al auge de demanda por el envejecimiento de la sociedad",
+     "published": "2026-12-22T19:51+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2aa404ef6b3.r_d.824-523-2749.jpeg"
     },
     {
-     "title": "El naufragio que probaría que los vikingos llegaron a Cuba 500 años antes que Colón",
-     "link": "https://www.lavanguardia.com/historiayvida/20261222/11715035/llegaron-vikingos-cuba-barco-hallado-cerca-habana-confirmaria-teoria.html",
-     "summary": "La nave fue descubierta en la década de 1950, pero se le perdió el rastro durante la Revolución Cubana",
-     "published": "2026-12-22T14:09+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a82c71cc60.r_d.1958-1131-1113.jpeg"
+     "title": "Tini Stoessel y Rodrigo de Paul comparten las primeras imágenes de su boda",
+     "link": "https://www.lavanguardia.com/gente/20261222/11715250/tini-stoessel-rodrigo-paul-comparten-primeras-imagenes-boda.html",
+     "summary": "La celebración, que tuvo lugar el pasado 19 de diciembre, estuvo inspirada en la película de Disney 'Enredados'",
+     "published": "2026-12-22T19:49+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/05/01/681349b42e10d.r_d.4158-2434-0.jpeg"
     }
    ]
   },
@@ -924,60 +939,60 @@
    "url": "https://www.eldiario.es/rss/",
    "items": [
     {
-     "title": "La jueza decreta una nueva prórroga del secreto de sumario del accidente ferroviario de Urda",
-     "link": "https://www.eldiario.es/castilla-la-mancha/social/jueza-decreta-nueva-prorroga-secreto-sumario-accidente-ferroviario-urda_1_13754425.html",
-     "summary": "Ha sido solicitada por el Ministerio Fiscal y se extenderá por tiempo de un mes, hasta el próximo 28 de enero Tras el desembarco navideño de Ayuso en Urda, Nacho Cano en Nochevieja: el músico repite homenaje a las…",
-     "published": "2026-12-22T16:23+00:00",
-     "image": "https://static.eldiario.es/clip/6ba951e3-543b-4d6c-b99d-21f766b8faa8_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "El dueño de Forestalia, al director del Inaga de Jorge Azcón por su papel con la eólica: \"Luis, contigo al fin del mundo\"",
+     "link": "https://www.eldiario.es/aragon/politica/dueno-forestalia-director-inaga-jorge-azcon-papel-eolica-luis-mundo_1_13754856.html",
+     "summary": "Un nuevo atestado de la Guardia Civil desvela más de 500 mensajes en siete años entre Fernando Samper y Luis Simal, en los que el empresario le agradece su papel en el despegue de sus parques eólicos Los hermanos Pérez…",
+     "published": "2026-12-22T21:03+00:00",
+     "image": "https://static.eldiario.es/clip/1e517054-09dc-4afc-82d5-fd1491d30821_16-9-discover-aspect-ratio_default_0_x1316y197.jpg"
     },
     {
-     "title": "El PP recorta las vacaciones de la Asamblea de Murcia para forzar la reforma de la Ley del Mar Menor",
-     "link": "https://www.eldiario.es/murcia/politica/pp-recorta-vacaciones-asamblea-murcia-forzar-reforma-ley-mar-menor_1_13754288.html",
-     "summary": "La modificación, que se votará el 29 de diciembre con el apoyo de dos exdiputados de Vox, rebaja las multas y elimina la retirada automática de subvenciones a los infractores Abonado, análisis de suelos y balsas de…",
-     "published": "2026-12-22T16:22+00:00",
-     "image": "https://static.eldiario.es/clip/abfb55d8-68bd-4464-bf5b-de940cb8cc45_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Elon Musk intenta reinventar el modelo de negocio de Tesla con el Cybercab",
+     "link": "https://www.eldiario.es/motor/novedades/elon-musk-reinventar-modelo-negocio-tesla-cybercab_1_13681474.html",
+     "summary": "El primer coche 100% autónomo del fabricante norteamericano se destinará a flotas de robotaxis y también a clientes particulares mediante un sistema híbrido de compra y suscripción obligatoria de pago que supone una…",
+     "published": "2026-12-22T20:30+00:00",
+     "image": "https://static.eldiario.es/clip/af1ec606-db97-4968-92b5-e00c22e8bb94_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "La Justicia madrileña admite recursos contra las órdenes de \"neutralidad\" a centros educativos del Gobierno de Ayuso",
-     "link": "https://www.eldiario.es/madrid/justicia-madrilena-admite-recursos-ordenes-neutralidad-centros-educativos-gobierno-ayuso_1_13753407.html",
-     "summary": "El TSJM tramita diferentes recursos de sindicatos como CGT y CCOO, que pelean en los tribunales contra las instrucciones enviadas por el Gobierno de Ayuso a los centros educativos no universitarios para controlar…",
-     "published": "2026-12-22T16:21+00:00",
-     "image": "https://static.eldiario.es/clip/3dd53251-c28b-49c5-b069-50dd8cd1b804_16-9-discover-aspect-ratio_default_0_x1031y293.jpg"
+     "title": "La sentencia de la Trama Eólica protagoniza el Pleno en Castilla y León",
+     "link": "https://www.eldiario.es/castilla-y-leon/politica/sentencia-trama-eolica-protagoniza-pleno-castilla-leon_1_13754819.html",
+     "summary": "La resolución judicial en la que se condenó a excargos de la Junta y empresarios ha centrado las preguntas de control Los jueces de la Trama Eólica dejan en libertad al ex alto cargo de Castilla y León condenado a 15…",
+     "published": "2026-12-22T20:24+00:00",
+     "image": "https://static.eldiario.es/clip/eb852c7a-4554-44bd-8dbc-7d623a48bf54_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Varios heridos por las cargas de los Mossos durante la huelga de limpieza en Badalona: \"Las cosas no se solucionan así\"",
-     "link": "https://www.eldiario.es/catalunya/heridos-cargas-mossos-durante-huelga-limpieza-badalona-cosas-no-solucionan_1_13754090.html",
-     "summary": "La actuación policial termina también con un detenido y un expediente abierto por la Inspección de Trabajo Albiol, el 'sheriff' de Badalona con el que Feijóo quiere taponar el auge de Vox Una actuación de los Mossos…",
-     "published": "2026-12-22T16:13+00:00",
-     "image": "https://static.eldiario.es/clip/f6b727c4-6713-48a6-9455-04cc785c7430_16-9-discover-aspect-ratio_default_0_x516y329.jpg"
+     "title": "El consejero de Agricultura de Vox en Castilla y León desata una guerra contra los trabajadores de gestión ambiental",
+     "link": "https://www.eldiario.es/castilla-y-leon/politica/consejero-agricultura-vox-castilla-leon-desata-guerra-trabajadores-gestion-ambiental_1_13754624.html",
+     "summary": "El pasado viernes, el director general de Caza, Pesca y Medio Rural, acudió a la sede de la Fundación Patrimonio Natural y anunció que los trabajos vinculados a su departamento los llevará a cabo Tragsa La división de…",
+     "published": "2026-12-22T19:42+00:00",
+     "image": "https://static.eldiario.es/clip/f7f2d50b-512a-46b2-b439-ebbf7b10722b_16-9-discover-aspect-ratio_default_0_x1016y276.jpg"
     },
     {
-     "title": "La Justicia argentina condena a seis miembros del equipo médico de Maradona en el juicio por su muerte",
-     "link": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html",
-     "summary": "Entre los condenados está Leopoldo Luque, el médico de cabecera del futbolista, que ha sido sentenciado a 10 años de cárcel y 10 de inhabilitación profesional por el delito de homicidio simple con dolo eventual El…",
-     "published": "2026-12-22T16:10+00:00",
-     "image": "https://static.eldiario.es/clip/331b01f4-efa9-4cdd-b467-5cc9e1defcbf_16-9-discover-aspect-ratio_default_0_x934y476.jpg"
+     "title": "La Fiscalía llevará al juzgado al exlíder de Vox en Murcia por sus declaraciones sobre Torre Pacheco",
+     "link": "https://www.eldiario.es/murcia/sociedad/fiscalia-llevara-juzgado-exlider-vox-murcia-declaraciones-torre-pacheco_1_13754721.html",
+     "summary": "Fuentes fiscales confirman a este medio que el caso de José Ángel Antelo se enviará a los juzgados de San Javier La Fiscalía prevé llevar a los juzgados de San Javier el caso de José Ángel Antelo , exlíder de Vox en la…",
+     "published": "2026-12-22T19:15+00:00",
+     "image": "https://static.eldiario.es/clip/931933a7-2cc4-43c0-adf2-dbb2082a5ac4_16-9-discover-aspect-ratio_default_0_x540y273.jpg"
     },
     {
-     "title": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
-     "link": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html",
-     "summary": "La entidad financiera reduce en un 25% el número de salidas previstas en una primera propuesta, en un plan de bajas que rechazan UGT y CGT El Supremo zanja el fichaje frustrado de Andrea Orcel por Banco Santander y…",
-     "published": "2026-12-22T15:45+00:00",
-     "image": "https://static.eldiario.es/clip/961ea7e6-6f25-4502-8b8f-5b951df799ea_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "El rechazo a los presupuestos para 2027 frustra la segunda reforma fiscal del Gobierno del PP en Cantabria",
+     "link": "https://www.eldiario.es/cantabria/rechazo-presupuestos-2027-frustra-segunda-reforma-fiscal-gobierno-pp-cantabria_1_13754768.html",
+     "summary": "Vox propone al Ejecutivo de Buruaga que registre mañana mismo un proyecto de ley \"limpio, sin tasas ni trampas\", de artículo único, y tendrá su voto favorable \"de manera inmediata\" Antecedentes - Cantabria tendrá que…",
+     "published": "2026-12-22T19:02+00:00",
+     "image": "https://static.eldiario.es/clip/183e68c8-a7e6-4866-9080-c784b5ac1942_16-9-discover-aspect-ratio_default_1158535.jpg"
     },
     {
-     "title": "Hallan un enorme mosaico en el lugar donde Aristóteles enseñó a Alejandro Magno",
-     "link": "https://www.eldiario.es/spin/hallan-enorme-mosaico-lugar-aristoteles-enseno-alejandro-magno-pm_1_13754273.html",
-     "summary": "El suelo permaneció sepultado durante más de 2.000 años tras la destrucción romana del gimnasio de Mieza y solo se ha excavado parcialmente El pueblo de Granada donde aparecieron restos de los primeros europeos esconde…",
-     "published": "2026-12-22T15:41+00:00",
-     "image": "https://static.eldiario.es/clip/f56dcf21-8dd7-472e-8c4c-cb258fe67aae_16-9-discover-aspect-ratio_default_1158518.jpg"
+     "title": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
+     "link": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
+     "summary": "La presidenta de la gestora socialista se muestra orgullosa del \"legado\" del Gobierno y del que deja ella como presidenta de la Cámara Baja y promete que el partido lo defenderá \"con uñas y dientes\" Armengol decide…",
+     "published": "2026-12-22T18:37+00:00",
+     "image": "https://static.eldiario.es/clip/23af5464-9571-4473-a4cb-46a8d8544922_16-9-discover-aspect-ratio_default_0_x807y1020.jpg"
     },
     {
-     "title": "El orden de los platos importa: una nutricionista explica cómo afrontar las comidas festivas sin empacharse",
-     "link": "https://www.eldiario.es/consumoclaro/orden-platos-importa-nutricionista-explica-afrontar-comidas-festivas-empacharse-xp_1_13724141.html",
-     "summary": "Leticia Garnica cuenta que comer verduras y proteínas antes que los carbohidratos puede reducir el pico de glucosa en sangre y regular el apetito para que la comida no acabe sentando mal Consumo amplía la alerta…",
-     "published": "2026-12-22T15:39+00:00",
-     "image": "https://static.eldiario.es/clip/534ee3b7-14cc-4f49-b7f0-a778ada88563_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Aragón aprueba unas cuentas marcadas por la agenda ultra, con la prioridad nacional y la rebaja fiscal como banderas",
+     "link": "https://www.eldiario.es/aragon/politica/aragon-aprueba-cuentas-marcadas-agenda-ultra-prioridad-nacional-rebaja-fiscal-banderas_1_13754679.html",
+     "summary": "Los presupuestos de 2027 ascienden a 9.594,7 millones de euros y crecen un 12,3% sobre las últimas aprobadas, las de 2024. PSOE, CHA, Aragón-Teruel Existe e Izquierda Unida han votado en contra Azcón sube desde su…",
+     "published": "2026-12-22T18:09+00:00",
+     "image": "https://static.eldiario.es/clip/01e77a20-26cf-4284-85af-1428191b5d59_16-9-discover-aspect-ratio_default_0_x652y718.jpg"
     }
    ]
   },
@@ -989,60 +1004,60 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
     {
-     "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-     "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-     "summary": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-     "published": "2026-12-22T16:21+00:00",
-     "image": ""
+     "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+     "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+     "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+     "published": "2026-12-22T21:23+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg"
     },
     {
-     "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
-     "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-     "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
-     "published": "2026-12-22T15:48+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg"
+     "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+     "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+     "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+     "published": "2026-12-22T21:00+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-mexico-author-pmlq/22int-mexico-author-pmlq-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+     "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+     "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+     "published": "2026-12-22T21:00+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+     "published": "2026-12-22T20:41+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "A.I. vs. a Killer Disease",
+     "link": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+     "summary": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
+     "published": "2026-12-22T20:41+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-theworld-tb-ai-01-ktmp-promo/23int-theworld-tb-ai-01-ktmp-promo-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+     "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+     "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+     "published": "2026-12-22T19:28+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg"
     },
     {
      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
      "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-     "published": "2026-12-22T15:28+00:00",
+     "published": "2026-12-22T19:28+00:00",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg"
     },
     {
-     "title": "What to Know About the Mysterious New MERS Cases in China",
-     "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-     "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-     "published": "2026-12-22T14:28+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-     "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-     "summary": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-     "published": "2026-12-22T14:13+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-     "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-     "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
-     "published": "2026-12-22T13:26+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22beirut-port-swap-wfhl/22beirut-port-swap-wfhl-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-     "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-     "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-     "published": "2026-12-22T13:04+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
-     "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-     "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-     "published": "2026-12-22T12:04+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/21/world/asia/india-farmers-drought-cover-2/india-farmers-drought-cover-2-mediumSquareAt3X.jpg"
+     "title": "Small Solar Hits a Big Roadblock",
+     "link": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+     "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+     "published": "2026-12-22T18:46+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -1054,10 +1069,10 @@
    "url": "https://www.latimes.com/world-nation/rss2.0.xml",
    "items": [
     {
-     "title": "After midterm rout, some Republicans weigh whether GOP can win in 2028",
-     "link": "https://www.latimes.com/politics/story/2026-12-22/after-midterm-rout-some-republicans-weigh-whether-gop-can-win-in-2028",
-     "summary": "After last month's stinging midterm losses, some Republicans are quietly asking whether 2028 is a year the GOP can win the White House.",
-     "published": "2026-12-22T11:00+00:00",
+     "title": "Trump's chip export dilemma pits allies against Congress",
+     "link": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
+     "summary": "Legislation passed unanimously on Monday would crack down on China's pursuit of powerful U.S. chips through existing loopholes.",
+     "published": "2026-12-22T19:43+00:00",
      "image": ""
     },
     {
@@ -1066,6 +1081,13 @@
      "summary": "A Los Angeles fashion billionaire has ambitious plans for a downtown makeover.",
      "published": "2026-12-22T11:00+00:00",
      "image": "https://ca-times.brightspotcdn.com/dims4/default/6dec7c3/2147483647/strip/false/crop/6144x4096+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F95%2F15%2F5143acb8451aa54a4f8e490cca04%2F1582382-fi-dtla-skyscraper-sold-ajs-02.jpg"
+    },
+    {
+     "title": "After midterm rout, some Republicans weigh whether GOP can win in 2028",
+     "link": "https://www.latimes.com/politics/story/2026-12-22/after-midterm-rout-some-republicans-weigh-whether-gop-can-win-in-2028",
+     "summary": "After last month's stinging midterm losses, some Republicans are quietly asking whether 2028 is a year the GOP can win the White House.",
+     "published": "2026-12-22T11:00+00:00",
+     "image": ""
     },
     {
      "title": "How the son of L.A. professors built a $3-billion battleground for AI supremacy",
@@ -1086,13 +1108,6 @@
      "link": "https://www.latimes.com/world-nation/story/2026-12-21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
      "summary": "The shift marks one of the administration's boldest efforts to advance its pronatalist agenda. The administration aims to encourage more Americans to marry younger, have children and pursue what it views as a…",
      "published": "2026-12-21T16:39+00:00",
-     "image": ""
-    },
-    {
-     "title": "Climate change and a super El Niño are bringing deadly drought to Central America",
-     "link": "https://www.latimes.com/world-nation/story/2026-12-20/climate-change-super-el-nino-are-bringing-deadly-drought-to-central-america",
-     "summary": "This year's El Niño weather system, the strongest in memory, has withered crops in Central America, sparking fears of mass hunger",
-     "published": "2026-12-20T11:00+00:00",
      "image": ""
     },
     {
@@ -1119,60 +1134,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "La historia de las 200 margaritas que se repartieron durante el juicio por la muerte de Diego Maradona",
-     "link": "https://www.infobae.com/deportes/rugby/2026/12/22/las-historia-de-las-200-margaritas-que-se-repartieron-durante-el-juicio-por-la-muerte-de-diego-maradona/",
-     "summary": "La agrupación Justicia X D10S utilizó un símbolo de culto que representó una foto tomada en 1989, cuando Dalma Maradona decoró las medias de su papá antes de un entrenamiento con el Napoli",
-     "published": "2026-12-22T16:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/JGAADEQDGJADBAAX2FPJI2RWN4.JPG?auth=823571e5b2e2ed5e2fd8d1523d0bc7561b4b6d4429274cab6664fc0ad5b558ba&smart=true&width=6000&height=4000"
+     "title": "Captan a Jason Momoa como fan en el concierto de su suegro Ricardo Arjona en México",
+     "link": "https://www.infobae.com/mexico/2026/12/22/captan-a-jason-momoa-como-fan-en-el-concierto-de-su-suegro-ricardo-arjona-en-mexico/",
+     "summary": "Jason Momoa causó revuelo en el Estadio Banorte al acudir al concierto de Ricardo Arjona y celebrar el espectáculo junto a Adria Arjona",
+     "published": "2026-12-22T22:58+00:00",
+     "image": "https://www.infobae.com/resizer/v2/W6EAZDO4JJDKBP4CYSIYPXIVIE.png?auth=bf3408f1a07c3d1f2ae7d800172babcb9d4a40b6ef9d2a259e3ea181f02a1783&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Este es el futbolista mexicano que podría impedir que Messi juegue contra Cruz Azul en el Estadio Azteca en 2027",
-     "link": "https://www.infobae.com/mexico/deportes/2026/12/22/este-es-el-futbolista-mexicano-que-podria-impedir-que-messi-juegue-contra-cruz-azul-en-el-estadio-azteca-en-2027/",
-     "summary": "El futbolista mexicano tendrá una oportunidad de medirse ante el campeón del mundo y eliminar al Inter Miami en la primera ronda",
-     "published": "2026-12-22T16:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/JGGO4FGALFBDLGWQAUOLLD3764.webp?auth=27b61645a12d4cf02f92f9f8a80fe862c1d2075b958cc13b51e2a07e59526442&smart=true&width=1920&height=1080"
+     "title": "Eva Ferrer aseguró que Verónica Alcocer y Gustavo Petro no querían salir con las “manos vacías” de la Casa de Nariño: “Son una banda de criminales”",
+     "link": "https://www.infobae.com/colombia/2026/12/22/eva-ferrer-aseguro-que-veronica-alcocer-y-gustavo-petro-no-querian-salir-con-las-manos-vacias-de-la-casa-de-narino-son-una-banda-de-criminales/",
+     "summary": "La catalana retomó su declaración ante la Corte del Distrito Sur de Nueva York, donde expuso señalamientos sobre presuntas actividades ilegales relacionadas con el entorno del expresidente y la ex primera dama",
+     "published": "2026-12-22T22:58+00:00",
+     "image": "https://www.infobae.com/resizer/v2/KY2TIGHSRFHKHKW7V4MFDVKJHQ.png?auth=5ee1cb1310d220f4045201a88d1fb7bd447fe178d63acbd8c82132bdde4b4274&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Universitario anunció la salida de Caín Fara: las 5 bajas confirmadas para el 2027",
-     "link": "https://www.infobae.com/peru/deportes/2026/12/22/universitario-anuncio-la-salida-de-cain-fara-las-5-bajas-confirmadas-para-el-2027/",
-     "summary": "El club ‘merengue’ hizo oficial la partida del defensor argentino que destacó en el Torneo Apertura 2026",
-     "published": "2026-12-22T16:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/ML5FQSJGIZGOZJXKOUREGTDMQU.jpg?auth=cebbd9fe72a75af3bb45de18f6ff449710c800b073242fcc6d40fdecbc6ea007&smart=true&width=1201&height=629"
+     "title": "Inter perdió ante Lazio en la final de la Supercopa de Italia: el gesto del Pupi Zanetti con Lautaro Martínez tras la derrota",
+     "link": "https://www.infobae.com/deportes/2026/12/22/inter-perdio-ante-lazio-en-la-final-de-la-supercopa-de-italia-el-gesto-del-pupi-zanetti-con-lautaro-martinez-tras-la-derrota/",
+     "summary": "El dirigente del club de Milán consoló al Toro en medio del dolor por la caída 2-1 ante los Biancocelesti",
+     "published": "2026-12-22T22:57+00:00",
+     "image": "https://www.infobae.com/resizer/v2/3GGHSNDXVRAFTMULLOVLXTIHQQ.jpg?auth=67a82e1a73f18fbf3dfd4d7ac784e27bfddf4d75efbf0986e7d9d76c1a626224&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Respuesta a Trump en el G20 sobre mi pasado en el ballet “se me ocurrió en el momento”, asegura Sheinbaum",
-     "link": "https://www.infobae.com/mexico/2026/12/22/respuesta-a-trump-en-el-g20-sobre-mi-pasado-en-el-ballet-se-me-ocurrio-en-el-momento-asegura-sheinbaum/",
-     "summary": "El presidente estadounidense ha cuestionado en más de una ocasión cómo la mandataria mexicana ‘pasó de ser bailarina a presidenta’",
-     "published": "2026-12-22T16:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/QEAFGX33N5D57MRRHSOQZG4YOQ.png?auth=50ea67ffaf43c18b07864ce2c8a586ac026f7769a4bad7cb7428552db0b7997d&smart=true&width=1920&height=1080"
+     "title": "Trump recibe a Eisenkot en su residencia de Mar-a-Lago para abrir una nueva etapa en la relación Estados Unidos-Israel",
+     "link": "https://www.infobae.com/america/mundo/2026/12/22/trump-recibe-a-eisenkot-en-su-residencia-de-mar-a-lago-para-abrir-una-nueva-etapa-en-la-relacion-estados-unidos-israel/",
+     "summary": "La cita a puerta cerrada en la residencia de Florida es la primera conversación directa inédita desde la salida de Benjamín Netanyahu",
+     "published": "2026-12-22T22:57+00:00",
+     "image": "https://www.infobae.com/resizer/v2/P6GTLGTEEVALRKIAA33JMMPI5U.JPG?auth=672df04ae0336be9f0fff2ee2e126e2093713d6da2f468132c9784957eb7240f&smart=true&width=3240&height=1823"
     },
     {
-     "title": "Villa navideña dispara las visitas al Centro Histórico de San Salvador",
-     "link": "https://www.infobae.com/el-salvador/2026/12/22/villa-navidena-dispara-las-visitas-al-centro-historico-de-san-salvador/",
-     "summary": "La programación de fin de año combina espectáculos, comercio, emprendimientos y recorridos culturales en distintos puntos de la capital salvadoreña",
-     "published": "2026-12-22T16:43+00:00",
-     "image": "https://www.infobae.com/resizer/v2/SQEUBFMFUBEWRFOAPZE5YVKFFM.JPG?auth=f91d62601d32b62e9961fe72af01c1925b37647d545b5f4047e6f7fd5be00f54&smart=true&width=4496&height=3000"
+     "title": "Cómo evitar fotos granuladas con el iPhone en Navidad: ajustes clave de la cámara",
+     "link": "https://www.infobae.com/tecno/2026/12/22/como-evitar-fotos-granuladas-con-el-iphone-en-navidad-ajustes-clave-de-la-camara/",
+     "summary": "Apple indica que, si las fotos salen borrosas, se deben limpiar los lentes delantero y trasero con un paño de microfibra",
+     "published": "2026-12-22T22:56+00:00",
+     "image": "https://www.infobae.com/resizer/v2/HGHCMMGSVFG7JDXAGV4KXQPRJQ.JPG?auth=f535796de222f404529ff31dc965fda9d9b4303bc73c49464b9022fd7261b754&smart=true&width=6865&height=4480"
     },
     {
-     "title": "Fuertes combates entre el Ejército y las disidencias en el Valle del Cauca habría dejado abatido a presunto cabecilla: de quién se trataría",
-     "link": "https://www.infobae.com/colombia/2026/12/22/fuertes-combates-entre-el-ejercito-y-las-disidencias-en-el-valle-del-cauca-habria-dejado-abatido-a-presunto-cabecilla-de-quien-se-trataria/",
-     "summary": "Los enfrentamientos comenzaron hacia las 5:00 a. m. del 22 de diciembre, con tropas terrestres y helicópteros desplegados en un corredor del suroccidente colombiano",
-     "published": "2026-12-22T16:42+00:00",
-     "image": "https://www.infobae.com/resizer/v2/I42PN5FYVJCRDMHBITA7WN7KJI.jpg?auth=2de1ecae061abfd2220c41363ac73b52e46cb76e6a61958fa8803e42915989ee&smart=true&width=1200&height=675"
+     "title": "Sport Boys se queda sin administrador: Martín Noriega renunció en medio de la crisis institucional",
+     "link": "https://www.infobae.com/peru/deportes/2026/12/22/sport-boys-se-queda-sin-administrador-martin-noriega-renuncio-en-medio-de-la-crisis-institucional/",
+     "summary": "La salida del dirigente se produce mientras el club busca revertir ante el TAS la decisión que le impide competir en la Liga 1 del próximo año y necesita regularizar sus obligaciones financieras",
+     "published": "2026-12-22T22:56+00:00",
+     "image": "https://www.infobae.com/resizer/v2/JH3UJGJZW5BETNIZW5Y6IQ7HUM.png?auth=ab1b997d0a49064649682efa764e54cd483bd6b5ff25b4a8f915ea8eb4ee9377&smart=true&width=2752&height=1536"
     },
     {
-     "title": "El Salvador activa un plan navideño con vigilancia en 354 intersecciones para agilizar el tráfico en corredores viales críticos",
-     "link": "https://www.infobae.com/el-salvador/2026/12/22/el-salvador-activa-un-plan-navideno-con-vigilancia-en-354-intersecciones-para-agilizar-el-trafico-en-corredores-viales-criticos/",
-     "summary": "Más de 15 mil elementos de distintas instituciones participarán en un operativo que combina videovigilancia, sincronización remota de semáforos y controles en carretera para reducir siniestros en las festividades",
-     "published": "2026-12-22T16:42+00:00",
-     "image": "https://www.infobae.com/resizer/v2/TDNVGEA4Y5A4NC7WE3ZEV4RGKU.JPG?auth=f90c0e1b4cc55cbc2db8664f878a11f2f6135ac534ac7a1d5d915a58a9abaef6&smart=true&width=4496&height=3000"
+     "title": "Choque fatal en la Vía Expresa en Miraflores: conductor pierde la vida tras impactar contra estación 28 de Julio del Metropolitano",
+     "link": "https://www.infobae.com/peru/2026/12/22/choque-fatal-en-la-via-expresa-en-miraflores-conductor-pierde-la-vida-tras-impactar-contra-estacion-28-de-julio-del-metropolitano/",
+     "summary": "Las causas del accidente aún no fueron esclarecidas. El automóvil quedó con la parte delantera completamente destrozada y severos daños en la parte posterior tras el impacto contra la infraestructura del Metropolitano",
+     "published": "2026-12-22T22:55+00:00",
+     "image": "https://www.infobae.com/resizer/v2/IZGF4E2YQ5GZRLJHLOIHRSUNQY.png?auth=ae10fa39b3d661c2fafc2538e7bb07dc5873612e94c6226b6d603bd71545dc1f&smart=true&width=2752&height=1536"
     },
     {
-     "title": "Roban credenciales de IA y las revenden con hasta 97% de descuento",
-     "link": "https://www.infobae.com/tecno/2026/12/22/roban-credenciales-de-ia-y-las-revenden-con-hasta-97-de-descuento/",
-     "summary": "Google documentó facturas fraudulentas de hasta USD 1 millón para empresas víctimas, mientras intermediarios clandestinos ofrecen planes ilimitados por una fracción del precio legal",
-     "published": "2026-12-22T16:42+00:00",
-     "image": "https://www.infobae.com/resizer/v2/QVA2YR4WYJFOHOOTXXDGPMXWBI.png?auth=e81613709d15ab2e7e2b04d550c7160615f488044d2835c923c58fac258905bd&smart=true&width=2752&height=1536"
+     "title": "La gobernadora de Nueva York indultó al rapero 50 Cent por dos condenas de drogas de hace 32 años",
+     "link": "https://www.infobae.com/estados-unidos/2026/12/22/la-gobernadora-de-nueva-york-indulto-a-50-cent-por-dos-condenas-de-drogas-de-hace-32-anos/",
+     "summary": "Curtis Jackson, quien tenía 19 al recibir las sentencias no violentas, agradeció la resolución estatal y sostuvo que las restricciones afectaban sus viajes, emprendimientos y labores filantrópicas en el extranjero",
+     "published": "2026-12-22T22:55+00:00",
+     "image": "https://www.infobae.com/resizer/v2/AREZIGMITJGKNMSI7DXSUPAZNE.png?auth=775941a540573e19c2a2ba142976a2760f3187c11a792caf51ad254bfbd755b3&smart=true&width=900&height=600"
     }
    ]
   },
@@ -1184,59 +1199,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "Quaest: 19 governadores têm aprovação acima de 50%; Fonteles marca 77%, e Tarcísio, 65%",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quaest-19-governadores-tem-aprovacao-acima-de-50-fonteles-marca-77-e-tarcisio-65.shtml",
-     "summary": "A aprovação do trabalho de 19 dos 27 governadores do país supera 50%, segundo pesquisa Quaest divulgada nesta terça-feira (22). Leia mais (12/22/2026 - 13h36)",
-     "published": "2026-12-22T16:36+00:00",
+     "title": "Lula deveria implorar por Marina",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml",
+     "summary": "Tem algo muito errado quando artistas precisam gravar vídeos em defesa da volta de Marina Silva ao Ministério do Meio Ambiente . Wagner Moura , Taís Araújo , Angélica e outros entraram numa campanha, somada a um…",
+     "published": "2026-12-22T23:00+00:00",
      "image": ""
     },
     {
-     "title": "Homem morre após ser contido por GCMs com gás lacrimogêneo e algemas em terminal de São Paulo",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/homem-morre-apos-ser-contido-por-gcms-com-gas-lacrimogeneo-e-algemas-em-terminal-de-sao-paulo.shtml",
-     "summary": "Um homem de 38 anos morreu após uma abordagem de guardas-civis metropolitanos no terminal Pinheiros, na zona oeste de São Paulo , na manhã desta terça-feira (22). A Polícia Civil registrou o caso como morte suspeita…",
-     "published": "2026-12-22T16:32+00:00",
+     "title": "Coleção Brasiliana do Itaú Cultural receberá 50 novas obras",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/colecao-brasiliana-do-itau-cultural-recebera-50-novas-obras.shtml",
+     "summary": "O Itaú Cultural prepara a incorporação de mais de 50 obras à coleção Brasiliana, exposição permanente mais visitada da instituição. Leia mais (12/22/2026 - 20h00)",
+     "published": "2026-12-22T23:00+00:00",
      "image": ""
     },
     {
-     "title": "Bombas de produtividade",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/bruno-gualano/2026/12/bombas-de-produtividade.shtml",
-     "summary": "Numa revisão recente do nosso grupo, com estudos majoritariamente brasileiros, as estimativas de uso de esteroides anabolizantes saltaram de 9%, nas pesquisas publicadas até 2014, para 19% nas mais recentes. Os números…",
-     "published": "2026-12-22T16:30+00:00",
+     "title": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-e-cvm-vao-atuar-em-conjunto-na-supervisao-de-ativos-tokenizados.shtml",
+     "summary": "O Banco Central e a CVM (Comissão de Valores Mobiliários) vão coordenar ações de regulação e supervisão de ativos tokenizados e criptoativos. A iniciativa, anunciada nesta terça-feira (22), prevê o compartilhamento de…",
+     "published": "2026-12-22T22:58+00:00",
      "image": ""
     },
     {
-     "title": "'Jesus não pode nascer com pendências no Excel': memes ironizam trabalho na semana do Natal",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/hashtag/2026/12/jesus-nao-pode-nascer-com-pendencias-no-excel-memes-ironizam-trabalho-na-semana-do-natal.shtml",
-     "summary": "O ano só termina na próxima semana, mas a disposição para trabalhar parece já ter se esgotado. Desde domingo (20), circulam nas redes sociais memes de quem ainda precisa trabalhar às vésperas das festas de fim de ano …",
-     "published": "2026-12-22T16:24+00:00",
+     "title": "China registra três casos de Mers e confirma primeira morte em 11 anos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-registra-tres-casos-de-mers-e-confirma-primeira-morte-em-11-anos.shtml",
+     "summary": "Esta é a edição da newsletter China , terra do meio desta terça-feira (22). Quer recebê-la toda semana no seu email? Inscreva-se abaixo: Leia mais (12/22/2026 - 19h50)",
+     "published": "2026-12-22T22:50+00:00",
      "image": ""
     },
     {
-     "title": "Huang diz a funcionários que decepcionou eles e promete ser 'líder melhor'",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/huang-diz-a-funcionarios-que-decepcionou-eles-e-promete-ser-lider-melhor.shtml",
-     "summary": "O CEO da Nvidia , Jensen Huang, afirmou aos funcionários da empresa que decepcionou eles e prometeu ser um líder melhor, aceitando mudanças na estrutura da fabricante de chips . Leia mais (12/22/2026 - 13h21)",
-     "published": "2026-12-22T16:21+00:00",
+     "title": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
+     "summary": "A diretoria da Petrobras aprovou nesta terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no…",
+     "published": "2026-12-22T22:49+00:00",
      "image": ""
     },
     {
-     "title": "Sucesso de audiência na Netflix, 'Rauls' é renovada para segunda temporada",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sucesso-de-audiencia-na-netflix-rauls-e-renovada-para-segunda-temporada.shtml",
-     "summary": "A Netflix confirmou nesta terça-feira (22) que vai produzir uma segunda temporada de \"Rauls\" , lançada no início do mês pela plataforma de streaming. A produção continuará por causa de seu grande sucesso em audiência…",
-     "published": "2026-12-22T16:20+00:00",
+     "title": "Sandra Annenberg revela diagnóstico de câncer ósseo; entenda o condrossarcoma",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/sandra-annenberg-revela-diagnostico-de-cancer-osseo-entenda-o-condrossarcoma.shtml",
+     "summary": "O condrossarcoma, tipo raro de câncer ósseo diagnosticado na jornalista Sandra Annenberg , 58, acomete principalmente adultos acima dos 40 anos e pode apresentar diferentes graus de agressividade. Leia mais (12/22/2026…",
+     "published": "2026-12-22T22:47+00:00",
      "image": ""
     },
     {
-     "title": "'Não somos hoje a única voz religiosa', diz dom Odilo sobre desafios do próximo arcebispo",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nao-somos-hoje-a-unica-voz-religiosa-diz-dom-odilo-sobre-desafios-do-proximo-arcebispo.shtml",
-     "summary": "De saída da Arquidiocese de São Paulo quase 20 anos após assumir, o agora arcebispo emérito dom Odilo Scherer diz que o maior desafio de seu sucessor, o cardeal Sérgio da Rocha , é fazer com que a Igreja Católica tenha…",
-     "published": "2026-12-22T16:14+00:00",
+     "title": "Trabuco escolhe equipe eclética, com ideias divergentes, que não indica caminho na Fazenda",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-escolhe-equipe-ecletica-com-ideias-divergentes-que-nao-indica-caminho-na-fazenda.shtml",
+     "summary": "Lula 4 anunciou que Luiz Trabuco seria ministro da Fazenda em uma quinta, 26 de novembro. Dias antes, houvera início de pânico financeiro. O dólar beirava os R$ 6, as taxas de juros estavam nas alturas e subindo. A mera…",
+     "published": "2026-12-22T22:47+00:00",
      "image": ""
     },
     {
-     "title": "Ministro do Planejamento, Bruno Moretti vai a show de Xuxa no Maracanã; veja video",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/ministro-do-planejamento-bruno-moretti-vai-a-show-de-xuxa-no-maracana-veja-video.shtml",
-     "summary": "O ministro do Planejamento e Orçamento do governo Lula, Bruno Moretti , esteve no show de Xuxa no domingo (20), no Rio de Janeiro. Leia mais (12/22/2026 - 13h05)",
-     "published": "2026-12-22T16:05+00:00",
+     "title": "Batatas fritas, caixões, carros: um segundo choque chinês alarma a Europa",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/batatas-fritas-caixoes-carros-um-segundo-choque-chines-alarma-a-europa.shtml",
+     "summary": "As batatas fritas foram inventadas na Bélgica , mas são cada vez mais produzidas na China . Leia mais (12/22/2026 - 19h38)",
+     "published": "2026-12-22T22:38+00:00",
      "image": ""
     }
    ]
@@ -1249,60 +1264,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Rio entra no nível 4 de calor",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/rio-sistema-alerta-rio-calor.ghtml",
-     "summary": "Rio entra no nível 3 de calor no começo da tarde deste sábado (19) Reprodução A cidade do Rio de Janeiro entrou no nível 4 de calor às 13h desta terça-feira (22), segundo o Centro de Operações e Resiliência da…",
-     "published": "2026-12-22T16:37+00:00",
-     "image": "https://s2-g1.glbimg.com/ghMQES3LfL7i6QaECBRBScEna4s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/H/Kb6VksQByzcy9DAK5tDg/calor8.jpg"
+     "title": "Calor pode chegar a 42°C em MT durante a semana do Natal; veja previsão",
+     "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/22/calor-pode-chegar-a-42c-em-mt-durante-a-semana-do-natal-veja-previsao.ghtml",
+     "summary": "Cuiabá bate recorde de calor dos últimos 100 anos e registra 42,7ºC e umidade de 7%, diz Inmet Fablicio Rodrigues Quem pretende aproveitar o Natal em Mato Grosso deve se preparar para dias de bastante calor. A previsão…",
+     "published": "2026-12-22T22:53+00:00",
+     "image": "https://s2-g1.glbimg.com/6tJH9sIvnHutAVhsPfHWXo4s4yo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/o/6/p87dBcRyusKVEHnsyrOw/whatsapp-image-2020-09-14-at-09.42.24.jpeg"
     },
     {
-     "title": "VÍDEOS: EPTV 1 Sul de Minas de terça-feira, 22 de dezembro de 2026",
-     "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/22/videos-eptv-1-sul-de-minas-de-terca-feira-22-de-dezembro-de-2026.ghtml",
+     "title": "Homem morre e mulher fica ferida após carreta bater em barreira de pedras na BR-423, em Saloá",
+     "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/22/homem-morre-e-mulher-fica-ferida-apos-carreta-bater-barreira-de-pedras-na-br-423-em-saloa.ghtml",
+     "summary": "Motorista perde controle de caminhão e bate em barreira de pedras em Saloá Reprodução/PRF Um homem morreu e uma mulher ficou ferida após um acidente registrado na BR-423, em Saloá, no Agreste de Pernambuco. O sinistro…",
+     "published": "2026-12-22T22:52+00:00",
+     "image": "https://s2-g1.glbimg.com/l-3khwN-CYCHTOHe2GTvYW4_1Ks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/U/TshrA7R2egAI1io9CuBA/whatsapp-image-2026-12-22-at-15.37.17.jpeg"
+    },
+    {
+     "title": "Feriado de Natal e Ano-Novo: veja o que abre e o que fecha em Belém",
+     "link": "https://g1.globo.com/pa/para/noticia/2026/12/22/feriado-de-natal-e-ano-novo-veja-o-que-abre-e-o-que-fecha-em-belem.ghtml",
+     "summary": "Confira o que abre e fecha durante feriado em Belém. Bruno Cruz / Ag. Pará O feriado de Natal é comemorado nesta sexta-feira (25), e o de Ano Novo ocorre na sexta-feira, 1º de janeiro de 2027. Em Belém, alguns serviços…",
+     "published": "2026-12-22T22:48+00:00",
+     "image": "https://s2-g1.glbimg.com/nc5Ne3jdWHLFN9wtR-knQKOampA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/L/k/HyRNfiTMe7ZAs3ZgbGVg/20251206215236-gf00025809-f00475895.webp"
+    },
+    {
+     "title": "Motorista de 'amarelinho' preso após matar homem em acidente de trânsito é solto pela Justiça em Manaus",
+     "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/22/motorista-de-amarelinho-preso-apos-matar-homem-em-acidente-de-transito-e-solto-pela-justica-em-manaus.ghtml",
+     "summary": "Motorista teria ficado desatento no momento em que colidiu com uma moto, na Zona Norte de Manaus. Reprodução/Redes Sociais O motorista do transporte alternativo conhecido como 'amarelinho', Edvino Júnior Borges da…",
+     "published": "2026-12-22T22:46+00:00",
+     "image": "https://s2-g1.glbimg.com/J5CHjF0TbqvXvkP8M2P69l3fdVI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/B/rvYsN9Tjy4l4PLAplInw/acidente-amarelinho-e-moto.png"
+    },
+    {
+     "title": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+     "link": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
      "summary": "",
-     "published": "2026-12-22T16:36+00:00",
-     "image": "https://s2-g1.glbimg.com/8rgpUW8ma-_jaVQ9MIZ2HzNoW4U=/s01.video.glbimg.com/deo/vi/10/60/15356010"
+     "published": "2026-12-22T22:46+00:00",
+     "image": ""
     },
     {
-     "title": "Suspeito de matar a facadas homem em situação de rua perto do Terminal Rodoviário é preso em Presidente Prudente",
-     "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/suspeito-de-matar-a-facadas-homem-em-situacao-de-rua-perto-do-terminal-rodoviario-e-preso-em-presidente-prudente.ghtml",
-     "summary": "Vítima buscou ajuda no Terminal Rodoviário e foi levada na Santa Casa, mas não resistiu Polícia Civil/Divulgação Um homem de 28 anos, suspeito de matar um homem em situação de rua de 32 anos a facadas próximo ao…",
-     "published": "2026-12-22T16:36+00:00",
-     "image": "https://s2-g1.glbimg.com/cdSXBX_iSppAuLdK8V2BIH_Uf9c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/d/ElkrXdQNKiSKePG94USQ/pp-5-.png"
-    },
-    {
-     "title": "'Não esperem o tempo passar', disse professor em discurso de formatura antes de morrer; leia na íntegra",
-     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/nao-esperem-o-tempo-passar-disse-professor-em-discurso-de-formatura-antes-de-morrer-leia-na-integra.ghtml",
-     "summary": "Vídeo mostra discurso de professor momentos antes de morrer em formatura no litoral de SP João Gilberto Gonçalves Clementino, o professor que morreu após sofrer uma parada cardíaca na cerimônia de formatura de uma…",
-     "published": "2026-12-22T16:35+00:00",
-     "image": "https://s2-g1.glbimg.com/xhd4Dm5_o80vDegVCkjFU7y9BOI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/m/zWpTNhTtSG8YFnr5V1rw/professor-olga-santos-1-.jpg"
-    },
-    {
-     "title": "Homem é preso suspeito de matar vizinho a pauladas durante briga na Bahia",
-     "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/crime-na-bahia.ghtml",
+     "title": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
+     "link": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
      "summary": "",
-     "published": "2026-12-22T16:35+00:00",
-     "image": "https://s2-g1.glbimg.com/OEnoYcoT5lzko7qZQBewJFpQpCI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/0/bf3yfqSJOYAsPvSQ7Amw/pauladas.png"
+     "published": "2026-12-22T22:44+00:00",
+     "image": ""
     },
     {
-     "title": "Guarda Municipal registra ocorrência após suposto comentário racista de jornalista em Poços de Caldas, MG",
-     "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/22/guarda-municipal-registra-ocorrencia-apos-suposto-comentario-racista-de-jornalista-em-pocos-de-caldas-mg.ghtml",
+     "title": "TV Integração de Uberaba ao vivo: assista aos telejornais",
+     "link": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
      "summary": "",
-     "published": "2026-12-22T16:30+00:00",
-     "image": "https://s2-g1.glbimg.com/dfaPxq-Pz9hszcTCohfrSiYUP3s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/E/vHgRGKSRaVwaLeK2KDAw/denuncia-racismo.png"
+     "published": "2026-12-22T22:43+00:00",
+     "image": ""
     },
     {
-     "title": "Goiabatone e chocotone de cupuaçu: ingredientes brasileiros reinventam clássicos do Natal",
-     "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/22/goiabatone-e-chocotone-de-cupuacu-ingredientes-brasileiros-reinventam-classicos-do-natal.ghtml",
-     "summary": "Goiabatone leva pedaços de goiabada na massa e é uma das apostas de uma padaria de Valinhos para o Natal Vaner Santos/EPTV Panetone de frutas cristalizadas e chocotone já são figurinhas carimbadas no Natal. Mas que tal…",
-     "published": "2026-12-22T16:26+00:00",
-     "image": "https://s2-g1.glbimg.com/N_k8xQbO3x9YdcITHErClhYoeis=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/R/p2pWq0T6mxJAswaMqu6Q/eptv1-2212-vendas-panet-cp004pmy-2026-12-22-12-39-11.mxf-snapshot-00.58.169.jpg"
-    },
-    {
-     "title": "Vídeo flagra assalto em que adolescente de 13 anos mata mecânico no interior de SP",
-     "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/video-flagra-assalto-em-que-adolescente-de-13-anos-mata-mecanico-no-interior-de-sp.ghtml",
-     "summary": "Vídeo flagra assalto em que menor de 13 anos mata mecânico em São Carlos Imagens de câmeras de segurança registraram o momento em que o mecânico Bruno Hilário Ferreira, de 40 anos, foi surpreendido por quatro suspeitos…",
-     "published": "2026-12-22T16:23+00:00",
-     "image": "https://s2-g1.glbimg.com/Uz6DeEdE9Swi0BWQhpwsI47Uy4g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/Q/9pFp6qQRa0R4sXwKq1Gg/tamanho-post-materia.jpg"
+     "title": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
+     "link": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberlandia.ghtml",
+     "summary": "",
+     "published": "2026-12-22T22:43+00:00",
+     "image": ""
     }
    ]
   },
@@ -1313,6 +1328,41 @@
    "region": "brasil",
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
+    {
+     "title": "China registra três casos de Mers e confirma primeira morte em 11 anos",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-registra-tres-casos-de-mers-e-confirma-primeira-morte-em-11-anos.shtml",
+     "summary": "Esta é a edição da newsletter China , terra do meio desta terça-feira (22). Quer recebê-la toda semana no seu email? Inscreva-se abaixo: Leia mais (12/22/2026 - 19h50)",
+     "published": "2026-12-22T22:50+00:00",
+     "image": ""
+    },
+    {
+     "title": "Quase 4.000 menores desacompanhados permanecem em Ceuta, diz governo da Espanha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quase-4000-menores-desacompanhados-permanecem-em-ceuta-diz-governo-da-espanha.shtml",
+     "summary": "Quase 4.000 menores desacompanhados permanecem em Ceuta -exclave espanhol no norte da África - após a travessia em massa ocorrida em julho. Leia mais (12/22/2026 - 17h02)",
+     "published": "2026-12-22T20:02+00:00",
+     "image": ""
+    },
+    {
+     "title": "Como os controles de exportação de chips dos EUA afetam a Nvidia e o mundo",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/como-os-controles-de-exportacao-de-chips-dos-eua-afetam-a-nvidia-e-o-mundo.shtml",
+     "summary": "O Congresso dos Estados Unidos enviou nesta segunda-feira (21) ao presidente Donald Trump um pacote de leis de controle de exportações destinado a limitar o acesso da China a chips avançados de inteligência artificial e…",
+     "published": "2026-12-22T18:07+00:00",
+     "image": ""
+    },
+    {
+     "title": "Merz diz ser contra tentativa de proibir AfD na Alemanha",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/merz-diz-ser-contra-tentativa-de-proibir-afd-na-alemanha.shtml",
+     "summary": "Friedrich Merz , primeiro-ministro da Alemanha , afirmou que seu governo não participará da ofensiva pela proibição da AfD , o partido de extrema direita do país. Nesta terça-feira (22), em entrevista a um podcast, o…",
+     "published": "2026-12-22T17:42+00:00",
+     "image": ""
+    },
+    {
+     "title": "Novo deslizamento no Peru mata ao menos 23, cinco dias após tragédia semelhante",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-deslizamento-no-peru-mata-ao-menos-23-cinco-dias-apos-tragedia-semelhante.shtml",
+     "summary": "Pelo menos 23 pessoas morreram em um novo deslizamento de lama e pedras que soterrou vários veículos que trafegavam por uma estrada nos Andes, no sudeste do Peru , informou o governo nesta terça-feira (22). Leia mais…",
+     "published": "2026-12-22T16:54+00:00",
+     "image": ""
+    },
     {
      "title": "Centro-esquerda da Itália sela aliança para desafiar Meloni nas eleições de 2027",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/centro-esquerda-da-italia-sela-alianca-para-desafiar-meloni-nas-eleicoes-de-2027.shtml",
@@ -1332,41 +1382,6 @@
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-convida-vice-presidente-da-argentina-para-a-posse-em-vez-de-milei.shtml",
      "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou a vice-presidente da Argentina , Victoria Villarruel , para sua posse em vez do chefe de governo e Estado do país vizinho , Javier Milei . Leia mais (12/22/2026 …",
      "published": "2026-12-22T13:30+00:00",
-     "image": ""
-    },
-    {
-     "title": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa'",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-no-iraque-mata-comandante-de-faccao-pro-ira-e-teera-promete-vinganca-dolorosa.shtml",
-     "summary": "Um ataque no sul do Iraque matou nesta segunda-feira (21) um comandante da poderosa facção pró- Irã Kataeb Hezbollah e três iranianos, segundo fontes próximas ao grupo, uma autoridade iraquiana e um diplomata iraniano…",
-     "published": "2026-12-22T13:11+00:00",
-     "image": ""
-    },
-    {
-     "title": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/invasao-dos-eua-em-cuba-seria-convite-ao-desastre-diz-lider-democrata-a-bbc.shtml",
-     "summary": "Qualquer tentativa do presidente dos Estados Unidos , Donald Trump , de tomar medidas militares em Cuba pode levar a uma ocupação prolongada, com um custo elevado para os contribuintes americanos, afirma o senador…",
-     "published": "2026-12-22T11:40+00:00",
-     "image": ""
-    },
-    {
-     "title": "EUA realizam exercícios militares perto de Cuba em meio a escalada de tensões",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes.shtml",
-     "summary": "As Forças Armadas dos Estados Unidos realizaram uma série de exercícios de treinamento marítimo e anfíbio no Caribe, inclusive nas proximidades da base naval americana na Baía de Guantánamo, em Cuba , informou um…",
-     "published": "2026-12-22T11:19+00:00",
-     "image": ""
-    },
-    {
-     "title": "Pequim deve entrar em envelhecimento severo em 2035",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/pequim-deve-entrar-em-envelhecimento-severo-em-2035.shtml",
-     "summary": "A capital da China , Pequim , prevê que sua população poderá ser classificada como em envelhecimento severo a partir de 2035. Segundo estimativa recente da gestão municipal, aqueles que têm 60 anos ou mais serão cerca…",
-     "published": "2026-12-22T07:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "O Brasil e o maior acordo contra as armas biológicas em meio século",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-brasil-e-o-maior-acordo-contra-as-armas-biologicas-em-meio-seculo.shtml",
-     "summary": "Relógios parados acertam duas vezes ao dia. A hora de agir, bem o sabia Maquiavel, pode soar uma só vez. Leia mais (12/22/2026 - 04h00)",
-     "published": "2026-12-22T07:00+00:00",
      "image": ""
     }
    ]
@@ -1444,60 +1459,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "Czech mechanic's homemade 'Freedom Tank' returns home after decades in Michigan",
-     "link": "https://timesofindia.indiatimes.com/world/europe/a-czech-mechanic-rebuilt-a-burned-out-military-vehicle-in-his-yard-and-drove-eight-people-through-the-iron-curtain-in-1953-after-decades-in-michigan-his-homemade-freedom-tank-has-finally-returned-to-czechia/articleshow/136955759.cms",
-     "summary": "After a failed escape attempt in 1952, Václav Uhlík transformed a Saurer transporter into an armoured vehicle and led seven others out of Czechoslovakia in 1953. They crossed barbed wire and marshland near Lísková…",
-     "published": "2026-12-22T16:35+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136955900,imgsize-121633.cms"
+     "title": "North Carolina woman wins defamation case over remarks about father's 1992 killing",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-woman-told-a-reporter-she-believed-a-paroled-man-had-a-role-in-her-fathers-1992-killing-he-sued-her-for-defamation-and-the-states-top-court-has-now-ruled-her-words-were-protected/articleshow/136925378.cms",
+     "summary": "North Carolina’s Supreme Court ruled Childress’s comments about Lucas were protected by qualified privilege. She told a reporter she believed Lucas helped kill her father in Wilson in 1992. Lucas was charged but never…",
+     "published": "2026-12-22T22:30+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136925472,imgsize-117718.cms"
     },
     {
-     "title": "DNA from a 1931 specimen solves the century-old mystery of Africa’s spotted lion",
-     "link": "https://timesofindia.indiatimes.com/science/wildlife/dna-from-a-spotted-big-cat-collected-in-1931-solves-a-century-old-african-mystery-the-elusive-marozi-was-neither-a-hybrid-nor-a-new-big-cat/articleshow/136943937.cms",
+     "title": "British man loses appeal over £856,000 estate, rent-free farmhouse and £1,500 coffin fee",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-british-man-questioned-his-brothers-rent-free-stay-at-their-late-mothers-farmhouse-and-a-1500-charge-for-her-coffin-while-challenging-an-856000-estate-the-high-court-has-now-rejected-his-appeal/articleshow/136939732.cms",
+     "summary": "After Frances Dale died with an estate worth £856,000, her sons clashed over management, property use and executor decisions. Thomas Dale asked the High Court to remove his brother Samuel and co-executor Anne Fall. The…",
+     "published": "2026-12-22T22:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136939811,imgsize-984859.cms"
+    },
+    {
+     "title": "Polish study sheds light on old myths linking storks to birth and owls to death",
+     "link": "https://timesofindia.indiatimes.com/science/wildlife/old-tales-say-storks-bring-babies-and-barn-owls-bring-death-a-study-in-poland-found-a-grain-of-truth-in-both-beliefs-but-the-landscape-may-explain-why/articleshow/136950010.cms",
      "summary": "",
-     "published": "2026-12-22T16:35+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136944159,imgsize-1726542.cms"
+     "published": "2026-12-22T22:15+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136950212,imgsize-1467960.cms"
     },
     {
-     "title": "Eisenkot lands in US to meet Trump for first time since taking office - what’s on agenda",
-     "link": "https://timesofindia.indiatimes.com/world/us/israel-pm-gadi-eisenkot-lands-in-us-to-meet-trump-for-first-time-since-taking-office-whats-on-agenda-top-developments/articleshow/136956469.cms",
-     "summary": "Eisenkot will meet Trump in Florida to discuss Iran, Gaza and security arrangements along Israel’s borders on Tuesday. The leaders are expected to review Trump’s Gaza plan, including reconstruction, governance and Hamas…",
-     "published": "2026-12-22T15:57+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136956957,imgsize-886943.cms"
+     "title": "Neighbours Consider Home Sale: Couple face £61,500 debt; £1.3m home at risk",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
+     "summary": "A south London couple accumulated about £61,500 in liabilities after ignoring a court order to replace gutters estimated to cost £500. The dispute followed a 2021 loft conversion that disrupted drainage and flooded a…",
+     "published": "2026-12-22T21:30+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136918041,imgsize-1101278.cms"
     },
     {
-     "title": "Watch: Towering fireball, thick smoke as explosion rocks Indonesia electric station",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-towering-fireball-thick-smoke-as-explosion-rocks-indonesia-electric-station/articleshow/136956213.cms",
-     "summary": "Explosion rocked a state-owned electricity substation in Sentul, West Java, on Tuesday evening, December 22. The blast occurred at 6:59 pm WIB, startling residents and sending flames and smoke skyward. Social media…",
-     "published": "2026-12-22T15:45+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136956244,imgsize-4983724.cms"
+     "title": "Right-of-Way Ruling: Council ordered to pay £32,810; legal spending may go to Information Commissioner",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
+     "summary": "After decades of using a passageway from her Matlock home, 81-year-old Helene Ball has been awarded £32,810 in her dispute with Derbyshire County Council. The council blocked the route in 2023, but a tribunal recognised…",
+     "published": "2026-12-22T21:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136937753,imgsize-1388017.cms"
     },
     {
-     "title": "US storm disrupts over 1000 flights, leaves 200,000 without power ahead of Christmas",
-     "link": "https://timesofindia.indiatimes.com/world/us/us-storm-disrupts-over-1000-flights-leaves-200000-without-power-ahead-of-christmas/articleshow/136956240.cms",
+     "title": "Footage of five bat species reveals a shared technique for catching insects mid-air",
+     "link": "https://timesofindia.indiatimes.com/science/wildlife/researchers-filmed-five-species-of-bats-catching-insects-in-flight-footage-reveals-a-remarkably-consistent-wing-to-tail-to-mouth-hunting-technique/articleshow/136949661.cms",
      "summary": "",
-     "published": "2026-12-22T15:43+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136956261,imgsize-123301.cms"
+     "published": "2026-12-22T21:15+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136949828,imgsize-1180768.cms"
     },
     {
-     "title": "California neighbours win $1.4 million damages, but judges overturn separate award",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-california-couple-sued-their-neighbours-over-landscaping-floodlights-and-tennis-noise-judges-kept-a-ban-on-tennis-after-sundown-and-about-1-4-million-in-compensatory-damages-but-reversed-another-1-4-million-award/articleshow/136955949.cms",
-     "summary": "A California appeals court has upheld restrictions on neighbours’ tennis playing and compensatory damages in a dispute that grew from landscaping complaints. The court rejected a separate punitive damages award, making…",
-     "published": "2026-12-22T15:36+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136956335,imgsize-1630928.cms"
+     "title": "New Jersey grandmother wins court battle after unknowingly signing away her home for $1",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-grandmother-says-she-signed-what-she-thought-was-a-30000-loan-note-but-actually-deeded-her-home-of-30-years-away-for-1-an-appeals-court-has-now-voided-the-466814-foreclosure-and-sheriffs-sale/articleshow/136918958.cms",
+     "summary": "A New Jersey appeals court erased Rosa Ortega’s foreclosure judgment after lenders omitted mandatory notice. Ortega says her grandson secured a deed by telling her she was signing a promissory note. Despite knowing her…",
+     "published": "2026-12-22T20:30+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136919041,imgsize-183711.cms"
     },
     {
-     "title": "Masked man who chased Andrew says childhood crush on Catherine drove royal searches; convicted",
-     "link": "https://timesofindia.indiatimes.com/world/uk/a-masked-man-chased-andrew-mountbatten-windsor-on-the-kings-sandringham-estate-claiming-he-wanted-answers-about-his-dog-in-court-he-revealed-a-childhood-crush-on-princess-catherine-before-being-convicted/articleshow/136955920.cms",
-     "summary": "Alex Jenkinson was convicted after chasing Andrew Mountbatten-Windsor on the Sandringham estate in a masked confrontation. During his trial, he claimed online searches about the Royal Family were partly driven by a…",
-     "published": "2026-12-22T15:36+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136956323,imgsize-76108.cms"
-    },
-    {
-     "title": "California judges uphold $180,000 award for work on 65 Washington homes",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-man-worked-on-a-project-involving-65-distressed-houses-in-washington-state-for-over-two-years-after-an-investor-turned-down-a-5-7-million-offer-california-judges-have-now-upheld-his-180000-award-for-the-work/articleshow/136954823.cms",
-     "summary": "A California appeals court upheld a $180,000 jury award to Fred Rudat for coordinating repairs on Washington properties. Investor Gary Sauter said Rudat could not be paid without a contractor licence. The judges ruled…",
-     "published": "2026-12-22T15:11+00:00",
-     "image": "https://static.toiimg.com/photo/msid-136954944,imgsize-1513191.cms"
+     "title": "Rolls-Royce bought in UAE for Dh1.3 million turns out to be stolen from Canada; buyer ordered to refund $347,000",
+     "link": "https://timesofindia.indiatimes.com/world/middle-east/a-man-bought-a-rolls-royce-from-a-dubai-dealer-and-resold-it-not-knowing-it-was-stolen-in-canada-and-after-police-seized-it-a-court-ordered-him-to-refund-the-buyer-about-347000-while-he-still-chases-the-dealer/articleshow/136938205.cms",
+     "summary": "",
+     "published": "2026-12-22T20:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-136938231,imgsize-1727865.cms"
     }
    ]
   },
@@ -1509,60 +1524,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
+     "title": "How will Australia’s extension of ban and higher rates affect Chinese demand for homes?",
+     "link": "https://www.scmp.com/business/article/3378931/how-will-australias-extension-ban-and-higher-rates-affect-chinese-demand-homes",
+     "summary": "Australia’s extension of a ban on foreigners buying homes and higher interest rates are poised to further dent Chinese demand for property Down Under, according to analysts. In the financial year that ended in June…",
+     "published": "2026-12-22T23:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/2e6a0ede-14d5-42e5-ad76-7c16d585ff2b_f6934ff3.jpg?itok=_uzit1B9&v=1797910000"
+    },
+    {
+     "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+     "summary": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed…",
+     "published": "2026-12-22T22:42+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/9dc9e24a-240a-4874-a489-e35d87fa0818_f194405e.jpg?itok=n4Kcp6cD&v=1797979343"
+    },
+    {
+     "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+     "summary": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial…",
+     "published": "2026-12-22T22:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/ded854b7-c9ee-486a-9e6a-efc16da123a2_64dc648b.jpg?itok=1r-YfkMQ&v=1797926480"
+    },
+    {
+     "title": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+     "summary": "China’s top diplomat and his European Union (EU) counterpart spoke by phone on Tuesday about ongoing Russian attacks on the Black Sea and the need to restore freedom of navigation, strengthen strategic communication and…",
+     "published": "2026-12-22T20:37+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0a412814-ae21-48ce-b722-7f3965270571_63f39635.jpg?itok=QJgdDkiZ&v=1797971953"
+    },
+    {
+     "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+     "summary": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the…",
+     "published": "2026-12-22T20:31+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/02dd33f4-ec74-455b-b303-10f3f33ad6a3_cae09b56.jpg?itok=kUosURtL&v=1797971472"
+    },
+    {
+     "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+     "link": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+     "summary": "A landslide killed at least 23 people in the southern Peruvian department of Puno on Monday night, the second major landslide in as many weeks ‌to strike the Andean nation, which has been battered by the El Nino weather…",
+     "published": "2026-12-22T19:52+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/6a756aed-acfb-457b-9934-409ab4ba9ee4_1b3bbb22.jpg?itok=W3nxTv3z&v=1797969148"
+    },
+    {
+     "title": "Trump says Red Cross building to become part of White House complex",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "summary": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation ‌he has set up to…",
+     "published": "2026-12-22T17:42+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/7fa9dff8-f2af-4ed3-ac83-be69140fe87f_efdbfba2.jpg?itok=P8y3T5Uj&v=1797961333"
+    },
+    {
      "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
      "link": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
      "summary": "An Argentine court on Tuesday sentenced Diego Maradona’s doctor, psychiatrist and medical coordinator to prison terms of between eight and 10 years after convicting them of criminal responsibility for his death. The…",
      "published": "2026-12-22T16:30+00:00",
      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/32cb5b15-f1b0-4a5c-ae71-e1a385adb3d3_f89e0baa.jpg?itok=9y0oPSzY&v=1797957006"
-    },
-    {
-     "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-     "link": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-     "summary": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in a significant milestone in Ukraine’s…",
-     "published": "2026-12-22T16:03+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/c57142ee-6366-4c32-881a-5e567eabaf6a_1d837afe.jpg?itok=jq7QKQCy&v=1797955414"
-    },
-    {
-     "title": "East Timor to review Asean-backed trade centre deal after founder’s US fraud case",
-     "link": "https://www.scmp.com/news/hong-kong/politics/article/3379039/east-timor-review-hong-kong-trade-centre-deal-after-founders-us-fraud-case",
-     "summary": "East Timor’s cabinet will discuss on Wednesday whether to move ahead on an agreement with an Asean-backed Hong Kong trade centre to develop hotel and convention facilities, after revelations that one of the…",
-     "published": "2026-12-22T15:39+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/8bff650f-0def-43c8-bfa0-469df1e633a5_8e684aad.jpg?itok=PCUGktdb&v=1797952838"
-    },
-    {
-     "title": "Chinese scientists combine more than 10,000 laser beams in world first",
-     "link": "https://www.scmp.com/news/china/science/article/3378994/chinese-scientists-combine-more-10000-laser-beams-world-first",
-     "summary": "In Star Wars, eight laser beams converge at a single point above the Death Star’s giant dish to form a powerful beam capable of destroying an entire planet. Chinese military scientists have now pushed the number far…",
-     "published": "2026-12-22T14:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/3c89af22-4c74-4904-9ce1-6225fdd322cc_32962535.jpg?itok=t8HenhcT&v=1797929850"
-    },
-    {
-     "title": "‘Rest in peace, Manong’: Filipino driver, 62, mourned after tragic car park plunge",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3379036/rest-peace-manong-filipino-driver-62-mourned-after-tragic-car-park-plunge",
-     "summary": "Friends and acquaintances have paid tribute to a Filipino man who died after the seven-seater he was driving crashed through a car park barrier and plunged onto a street in Hong Kong’s Mid-Levels on Tuesday. Online…",
-     "published": "2026-12-22T13:49+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/fc47863d-cdc9-4503-8618-169236a5367e_80b52ff8.jpg?itok=LwYczGP3&v=1797947192"
-    },
-    {
-     "title": "Future of Hong Kong’s iconic Swiss Chalet uncertain after owner Max Liechti dies",
-     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379031/future-hong-kongs-iconic-swiss-chalet-uncertain-after-owner-max-liechti-dies",
-     "summary": "The fate of an iconic Swiss restaurant in Hong Kong has been thrown into the air after its chef and owner died unexpectedly, leaving loyal patrons mourning. Max Liechti felt unwell and was rushed to hospital, where he…",
-     "published": "2026-12-22T13:06+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/5cb9abff-00bd-4ecb-8ca7-1a1879b64d45_06dbe964.jpg?itok=tfmH3sg_&v=1797943512"
-    },
-    {
-     "title": "Crowds flock to Hong Kong’s AIA Carnival, but only 4 rides run after shipping delays",
-     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379032/crowds-flock-hong-kongs-aia-carnival-only-4-rides-run-after-shipping-delays",
-     "summary": "Crowds descended on Hong Kong’s annual AIA Carnival as it opened on Tuesday, although some visitors expressed disappointment that only four rides were operating after delayed shipments left insufficient time for safety…",
-     "published": "2026-12-22T13:01+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/aae95886-9ad0-4913-a5ed-57c02b54d3e1_e02956c8.jpg?itok=nGApjcI2&v=1797944344"
-    },
-    {
-     "title": "China and Central Asian nations vow to boost mineral supply chain links",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links",
-     "summary": "Foreign ministers from China and five Central Asian nations met in the Chinese coastal city of Quanzhou on Monday, pledging mutual support and deeper cooperation across the entire mineral supply chain. The Quanzhou…",
-     "published": "2026-12-22T13:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/6a6a3600-b7d8-42d6-8f7b-e201f7e9b6bc_de5d508f.jpg?itok=DFIvVOAj&v=1797925823"
     }
    ]
   },
@@ -1574,60 +1589,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
-     "link": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304",
-     "summary": "Rights groups have expressed \"grave concern\" over Lai's \"rapidly worsening\" condition and \"serious fears for his life\".",
-     "published": "2026-12-22T16:17+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/1be4481e49225dc97501d9bf102bb832?impolicy=wcms_crop_resize&cropH=1173&cropW=2085&xPos=0&yPos=109&width=862&height=485"
+     "title": "The 'beauty comes out' as an all-abilities orchestra debuts new work",
+     "link": "https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264",
+     "summary": "The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.",
+     "published": "2026-12-22T23:00+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/89cd0762f128790a3bde91bc3431abf0?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Diego Maradona's medical team convicted over footballing great's death",
-     "link": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
-     "summary": "Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.",
-     "published": "2026-12-22T15:48+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/0f0d0303945431691f4921cba825799b?impolicy=wcms_crop_resize&cropH=1919&cropW=3412&xPos=0&yPos=1540&width=862&height=485"
+     "title": "Tensions rise over nursing change in isolated community",
+     "link": "https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992",
+     "summary": "Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.",
+     "published": "2026-12-22T22:31+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/db7c734414bd01217a828135b6fde0b8?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=175&width=862&height=485"
     },
     {
-     "title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
-     "link": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
-     "summary": "A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.",
-     "published": "2026-12-22T14:05+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/a943927e33698e566a2f1340e50a5311?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485"
+     "title": "South Gippsland boy excited to finally feel earthquake after months of tremors",
+     "link": "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626",
+     "summary": "While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.",
+     "published": "2026-12-22T22:29+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b753b9e9ca57c60c15acaf34c80ee5ef?impolicy=wcms_crop_resize&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "More sellers walk away without a profit amid Australia's housing downturn",
-     "link": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
-     "summary": "Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.",
-     "published": "2026-12-22T14:01+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/592030fdc4d7ae61d31302491fc22796?impolicy=wcms_crop_resize&cropH=2784&cropW=4949&xPos=0&yPos=476&width=862&height=485"
+     "title": "Durant 'heartbroken' after Nike split, reports LeBron James could be next",
+     "link": "https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716",
+     "summary": "Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.",
+     "published": "2026-12-22T22:24+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/44116efdfd2e7b131396473da3e15d1b?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=462&width=862&height=485"
     },
     {
-     "title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
-     "link": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
-     "summary": "US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.",
-     "published": "2026-12-22T13:32+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/dca587ac8ff0fde42924bff86ed419de?impolicy=wcms_crop_resize&cropH=1956&cropW=3478&xPos=0&yPos=0&width=862&height=485"
+     "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+     "link": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+     "summary": "US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.",
+     "published": "2026-12-22T22:05+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/062001f32b24a13b020721e2f2f9d7d3?impolicy=wcms_crop_resize&cropH=1821&cropW=3237&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Bushfire threat to Launceston suburbs on Tasmania's hottest day since 2020",
-     "link": "https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172",
-     "summary": "Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.",
-     "published": "2026-12-22T12:31+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/19f1d9240848b0d75315805d3d2915ed?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=180&width=862&height=485"
+     "title": "Seabed sand mining plan still worrying locals despite minister's sign-off",
+     "link": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
+     "summary": "Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.",
+     "published": "2026-12-22T22:00+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/e28140d4a2cb12d0b4a42742b2de9b38?impolicy=wcms_crop_resize&cropH=2676&cropW=4757&xPos=0&yPos=248&width=862&height=485"
     },
     {
-     "title": "Greenwich not giving up after tribunal quashes Latham vilification decision",
-     "link": "https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000",
-     "summary": "The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.",
-     "published": "2026-12-22T12:24+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/dcca424fec6bc37db6ca37f70da0b511?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=21&width=862&height=485"
+     "title": "Launceston historic mill damaged in overnight bushfire emergency",
+     "link": "https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484",
+     "summary": "Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.",
+     "published": "2026-12-22T21:38+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/fd73c81daffe1700e94c3c55e90d9555?impolicy=wcms_crop_resize&cropH=1936&cropW=3442&xPos=153&yPos=729&width=862&height=485"
     },
     {
-     "title": "Renegades's Fraser-McGurk hits 32-ball century to break BBL record",
-     "link": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
-     "summary": "The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.",
-     "published": "2026-12-22T12:22+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/fa4657873e37394c6037f19888d4550e?impolicy=wcms_crop_resize&cropH=1956&cropW=3477&xPos=0&yPos=223&width=862&height=485"
+     "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
+     "link": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
+     "summary": "Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.",
+     "published": "2026-12-22T21:34+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/b274a25e0f56c3fa83a138badd3a1f72?impolicy=wcms_crop_resize&cropH=2187&cropW=3888&xPos=0&yPos=0&width=862&height=485"
     }
    ]
   },
@@ -1639,59 +1654,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "Diego Maradona: The people’s anti-colonial footballer",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-     "summary": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-     "published": "2026-12-22T16:03+00:00",
+     "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+     "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+     "published": "2026-12-22T22:36+00:00",
      "image": ""
     },
     {
-     "title": "India’s coal mine disaster: Families clash with government over delays",
-     "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-     "summary": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-     "published": "2026-12-22T15:55+00:00",
+     "title": "Crane falls onto six-storey apartment building in Istanbul",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+     "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+     "published": "2026-12-22T22:17+00:00",
      "image": ""
     },
     {
-     "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-     "summary": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-     "published": "2026-12-22T15:50+00:00",
+     "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+     "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+     "published": "2026-12-22T22:13+00:00",
      "image": ""
     },
     {
-     "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-     "summary": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-     "published": "2026-12-22T15:22+00:00",
+     "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+     "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+     "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+     "published": "2026-12-22T22:06+00:00",
      "image": ""
     },
     {
-     "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-     "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-     "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-     "published": "2026-12-22T15:06+00:00",
+     "title": "Maradona’s medical team sentenced over football legend’s death",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+     "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+     "published": "2026-12-22T21:34+00:00",
      "image": ""
     },
     {
-     "title": "Grieving families receive bodies of miners killed in India blast",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-     "summary": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
-     "published": "2026-12-22T14:58+00:00",
+     "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+     "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+     "published": "2026-12-22T21:31+00:00",
      "image": ""
     },
     {
-     "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-     "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-     "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-     "published": "2026-12-22T14:54+00:00",
+     "title": "Are Hezbollah protests an existential fight?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+     "summary": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+     "published": "2026-12-22T21:26+00:00",
      "image": ""
     },
     {
-     "title": "Chilean police use water cannons against river pollution protesters",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-     "summary": "",
-     "published": "2026-12-22T14:46+00:00",
+     "title": "Blackouts and high prices dim Christmas in Cuba",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+     "summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+     "published": "2026-12-22T21:21+00:00",
      "image": ""
     }
    ]
