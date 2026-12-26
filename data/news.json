@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:56+00:00",
+ "updated": "2026-12-26T17:39+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -33,16 +33,11 @@
  "trending": [
   {
    "topic": "Christmas",
-   "sources": 9,
+   "sources": 8,
    "examples": [
     {
-     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-     "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+     "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
      "source": "The Guardian"
     },
     {
@@ -51,9 +46,14 @@
      "source": "NPR"
     },
     {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
+     "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+     "source": "France 24"
+    },
+    {
+     "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
+     "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
+     "source": "Euronews"
     }
    ]
   },
@@ -62,8 +62,8 @@
    "sources": 8,
    "examples": [
     {
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
@@ -72,72 +72,20 @@
      "source": "NPR"
     },
     {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
      "source": "Deutsche Welle"
     },
     {
-     "title": "Suspected Russian plane near Porvoo",
-     "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-     "source": "France 24"
-    }
-   ]
-  },
-  {
-   "topic": "Boko",
-   "sources": 7,
-   "examples": [
-    {
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-     "source": "France 24"
-    }
-   ]
-  },
-  {
-   "topic": "Haram",
-   "sources": 7,
-   "examples": [
-    {
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+     "title": "Russia restarts strikes across Ukraine",
+     "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
      "source": "France 24"
     }
    ]
   },
   {
    "topic": "Ucrânia",
-   "sources": 6,
+   "sources": 8,
    "examples": [
     {
      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -150,20 +98,124 @@
      "source": "NPR"
     },
     {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
      "source": "Deutsche Welle"
     },
     {
-     "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
      "source": "France 24"
     }
    ]
   },
   {
+   "topic": "EUA",
+   "sources": 7,
+   "examples": [
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+     "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+     "source": "France 24"
+    },
+    {
+     "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+     "link": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Cuba",
+   "sources": 6,
+   "examples": [
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+     "source": "France 24"
+    },
+    {
+     "title": "Deported from Florida to Cuba, a mother now wonders if U.S. will invade",
+     "link": "https://www.latimes.com/world-nation/story/2026-12-26/deported-from-florida-to-cuba-mother-wonders-if-u-s-will-invade",
+     "source": "Los Angeles Times"
+    },
+    {
+     "title": "Navio de guerra dos EUA é avistado na costa de Cuba em meio a temor de ação militar",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
+     "source": "Folha — Mundo"
+    }
+   ]
+  },
+  {
+   "topic": "Boko",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "source": "NPR"
+    },
+    {
+     "title": "Boko Haram attacks kill 56 in Chad",
+     "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "source": "France 24"
+    },
+    {
+     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Brasil",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "title": "Catorce muertos en el incendio en una residencia de ancianos en Brasil",
+     "link": "https://www.lavanguardia.com/sucesos/20261226/11717194/catorce-muertos-incendio-residencia-ancianos-brasil.html",
+     "source": "La Vanguardia"
+    },
+    {
+     "title": "Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms",
+     "source": "Times of India"
+    },
+    {
+     "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+     "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
    "topic": "China",
-   "sources": 5,
+   "sources": 4,
    "examples": [
     {
      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
@@ -176,92 +228,92 @@
      "source": "Los Angeles Times"
     },
     {
+     "title": "Científicos revelan por qué se selló una de las bibliotecas más antiguas de la historia, oculta durante casi un milenio en China",
+     "link": "https://www.infobae.com/cultura/2026/12/25/cientificos-revelan-por-que-se-sello-una-de-las-bibliotecas-mas-antiguas-de-la-historia-oculta-durante-casi-un-milenio-en-china/",
+     "source": "Infobae"
+    },
+    {
      "title": "Para prever a China em 2027, olhe para Li Qiang, possível sucessor de Xi",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/para-prever-a-china-em-2027-olhe-para-li-qiang-possivel-sucessor-de-xi.shtml",
      "source": "Folha — Mundo"
-    },
-    {
-     "title": "5.1-magnitude earthquake hits China's Yunjin",
-     "link": "https://timesofindia.indiatimes.com/world/china/5-1-magnitude-earthquake-hits-china/articleshow/137058295.cms",
-     "source": "Times of India"
     }
    ]
   },
   {
-   "topic": "Ecuador",
-   "sources": 5,
-   "examples": [
-    {
-     "title": "Rescuers search for survivors after deadly Ecuador landslides",
-     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Ecuador floods and landslides kill at least 17",
-     "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-     "source": "France 24"
-    }
-   ]
-  },
-  {
-   "topic": "Brasil",
+   "topic": "Haram",
    "sources": 4,
    "examples": [
     {
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
-     "title": "Fire at retirement home in Brazil leaves several dead",
-     "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Justiça determina nova fiscalização urgente em navio retido no Brasil por dívida milionária",
-     "link": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/26/justica-determina-nova-fiscalizacao-urgente-em-navio-retido-no-brasil-por-divida-milionaria.ghtml",
-     "source": "g1"
-    },
-    {
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
-     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "topic": "Kyiv",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
      "source": "NPR"
     },
     {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "title": "Boko Haram attacks kill 56 in Chad",
+     "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
      "source": "France 24"
     },
     {
-     "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Japão",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+     "link": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+     "source": "Euronews"
+    },
+    {
+     "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+     "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
      "source": "The New York Times"
+    },
+    {
+     "title": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
+     "link": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+     "source": "The Japan Times"
+    },
+    {
+     "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
+     "source": "South China Morning Post"
+    }
+   ]
+  },
+  {
+   "topic": "Nigeria",
+   "sources": 4,
+   "examples": [
+    {
+     "title": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+     "source": "Le Monde"
+    },
+    {
+     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice",
+     "link": "https://allafrica.com/stories/202612250285.html",
+     "source": "AllAfrica"
     }
    ]
   },
@@ -270,14 +322,14 @@
    "sources": 4,
    "examples": [
     {
-     "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
-     "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-     "source": "Le Monde"
+     "title": "South America is grappling with El Niño weather phenomenon",
+     "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+     "source": "France 24"
     },
     {
-     "title": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "source": "Euronews"
     },
     {
      "title": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
@@ -288,53 +340,6 @@
      "title": "Tanzania: El Niño Is Still Here, Stop Taking Chances",
      "link": "https://allafrica.com/stories/202612240504.html",
      "source": "AllAfrica"
-    }
-   ]
-  },
-  {
-   "topic": "Trump",
-   "sources": 4,
-   "examples": [
-    {
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "source": "NPR"
-    },
-    {
-     "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-     "link": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-     "source": "El País"
-    },
-    {
-     "title": "Trump signals growing willingness to veto AI chip export controls to China",
-     "link": "https://www.latimes.com/politics/story/2026-12-23/la-na-pol-trump-export-control-veto",
-     "source": "Los Angeles Times"
-    },
-    {
-     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-     "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "topic": "Chadian",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-     "source": "France 24"
     }
    ]
   }
@@ -349,18 +354,53 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-     "published": "2026-12-26T09:35+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+     "published": "2026-12-26T17:10+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+     "published": "2026-12-26T16:48+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+    },
+    {
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "published": "2026-12-26T16:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
     },
     {
      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-     "published": "2026-12-26T08:34+00:00",
+     "published": "2026-12-26T15:19+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+    },
+    {
+     "title": "US storm continues to disrupt holiday travel",
+     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+     "published": "2026-12-26T15:12+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
+    {
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+     "published": "2026-12-26T13:05+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+    },
+    {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "published": "2026-12-26T12:10+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
     },
     {
      "title": "Al Jazeera network banned from operating in Pakistan",
@@ -368,41 +408,6 @@
      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
      "published": "2026-12-26T07:05+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg"
-    },
-    {
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "published": "2026-12-26T05:23+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
-    },
-    {
-     "title": "Japan's defence minister admits communication failures over soldier's death",
-     "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-     "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-     "published": "2026-12-26T05:10+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg"
-    },
-    {
-     "title": "Rescuers search for survivors after deadly Ecuador landslides",
-     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-     "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-     "published": "2026-12-26T03:50+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-     "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-     "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-     "published": "2026-12-26T02:46+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-     "published": "2026-12-25T21:15+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
     }
    ]
   },
@@ -414,60 +419,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
-     "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-     "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-     "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government…",
-     "published": "2026-12-26T09:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&quality=85&auto=format&fit=max&s=090971c2f0a79223a28579d82c15ca47"
+     "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+     "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+     "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional…",
+     "published": "2026-12-26T17:24+00:00",
+     "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce"
     },
     {
-     "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-     "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-     "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term Ten days before Christmas in Westminster…",
-     "published": "2026-12-26T08:16+00:00",
-     "image": "https://i.guim.co.uk/img/media/30e62806c15d1dbcfcd3c0181b435c0a6fa7dc86/706_532_3731_2985/master/3731.jpg?width=140&quality=85&auto=format&fit=max&s=555f63fe49d084b352df1564c069b597"
+     "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+     "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain…",
+     "published": "2026-12-26T16:50+00:00",
+     "image": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef"
     },
     {
-     "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-     "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-     "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a…",
-     "published": "2026-12-26T08:08+00:00",
-     "image": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=140&quality=85&auto=format&fit=max&s=cb63c1be619c5f774a878379c99ef5bb"
+     "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+     "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise…",
+     "published": "2026-12-26T16:44+00:00",
+     "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=140&quality=85&auto=format&fit=max&s=fb83c6ec6e2564018a13dbe36d83ab0e"
     },
     {
-     "title": "Western public opinion towards AI defined by distrust, survey finds",
-     "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the…",
-     "published": "2026-12-26T08:08+00:00",
-     "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99"
+     "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+     "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+     "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people…",
+     "published": "2026-12-26T16:23+00:00",
+     "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137"
     },
     {
-     "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-     "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-     "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls…",
-     "published": "2026-12-26T08:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38"
+     "title": "King Charles wins Christmas Day TV ratings battle",
+     "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+     "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came…",
+     "published": "2026-12-26T15:41+00:00",
+     "image": "https://i.guim.co.uk/img/media/41c7e9cf34ca898a850c0807824a29e2d17278ec/677_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d82b05f8442d013d148b1cf2cb4a0919"
     },
     {
-     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-     "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru…",
-     "published": "2026-12-26T07:27+00:00",
-     "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75"
+     "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+     "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+     "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of…",
+     "published": "2026-12-26T15:15+00:00",
+     "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36"
     },
     {
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
-     "published": "2026-12-26T07:15+00:00",
-     "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81"
+     "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+     "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David…",
+     "published": "2026-12-26T15:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=140&quality=85&auto=format&fit=max&s=c4577a2455449c86f3e122c71eeac79a"
     },
     {
-     "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-     "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-     "summary": "People forecast to spend £3.7bn in post-Christmas sales – 2% down on 2025 – amid shift to online spending Fewer people are expected to hit the shops for the UK Boxing Day sales, as a squeeze on household finances and…",
-     "published": "2026-12-26T07:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/624df28a1822542df9d2355d17703ff592481002/794_140_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=63d8b0b6ebf6c6074201f84690aee4be"
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour…",
+     "published": "2026-12-26T14:39+00:00",
+     "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65"
     }
    ]
   },
@@ -478,6 +483,27 @@
    "region": "mundo",
    "url": "https://feeds.npr.org/1004/rss.xml",
    "items": [
+    {
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "published": "2026-12-26T17:13+00:00",
+     "image": ""
+    },
+    {
+     "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+     "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+     "published": "2026-12-26T12:38+00:00",
+     "image": ""
+    },
+    {
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+     "published": "2026-12-26T11:32+00:00",
+     "image": ""
+    },
     {
      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
@@ -512,27 +538,6 @@
      "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
      "published": "2026-12-24T21:27+00:00",
      "image": ""
-    },
-    {
-     "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "summary": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
-     "published": "2026-12-24T14:40+00:00",
-     "image": ""
-    },
-    {
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-     "published": "2026-12-24T11:30+00:00",
-     "image": ""
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-     "published": "2026-12-24T11:13+00:00",
-     "image": ""
     }
    ]
   },
@@ -544,59 +549,59 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
     {
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-     "summary": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.",
-     "published": "2026-12-26T09:45+00:00",
+     "title": "Two women killed in Riyadh as Yemen fighting escalates",
+     "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+     "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
+     "published": "2026-12-26T17:20+00:00",
      "image": ""
     },
     {
-     "title": "Fire at retirement home in Brazil leaves several dead",
-     "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
-     "summary": "At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
-     "published": "2026-12-26T08:00+00:00",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.",
+     "published": "2026-12-26T17:10+00:00",
      "image": ""
     },
     {
-     "title": "Iran: Victims without justice one year after protests",
-     "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
-     "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-     "published": "2026-12-26T07:40+00:00",
+     "title": "Mada Masr case in Egypt puts independent journalism on trial",
+     "link": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+     "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+     "published": "2026-12-26T16:36+00:00",
      "image": ""
     },
     {
-     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "summary": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.",
-     "published": "2026-12-26T07:40+00:00",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+     "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+     "published": "2026-12-26T16:03+00:00",
      "image": ""
     },
     {
-     "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-     "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
-     "summary": "Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
-     "published": "2026-12-26T07:09+00:00",
+     "title": "Fact check: Did you fall for these viral fakes in 2026?",
+     "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+     "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
+     "published": "2026-12-26T15:50+00:00",
      "image": ""
     },
     {
-     "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-     "link": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-     "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
-     "published": "2026-12-26T04:56+00:00",
+     "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+     "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+     "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.",
+     "published": "2026-12-26T15:45+00:00",
      "image": ""
     },
     {
-     "title": "Ecuador floods and landslides kill at least 17",
-     "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
-     "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
-     "published": "2026-12-26T03:09+00:00",
+     "title": "North Korea's Kim opens ski resort in tourism drive",
+     "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
+     "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+     "published": "2026-12-26T13:47+00:00",
      "image": ""
     },
     {
-     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-     "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
-     "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-     "published": "2026-12-25T20:54+00:00",
+     "title": "Far right in power: How Europe's parties compare to AfD",
+     "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
+     "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
+     "published": "2026-12-26T10:58+00:00",
      "image": ""
     }
    ]
@@ -609,60 +614,60 @@
    "url": "https://www.france24.com/en/rss",
    "items": [
     {
-     "title": "Peru mudslide death toll rises to 73",
-     "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-     "summary": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles…",
-     "published": "2026-12-26T09:37+00:00",
-     "image": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg"
+     "title": "Serbia to hold presidential election",
+     "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+     "summary": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people…",
+     "published": "2026-12-26T17:00+00:00",
+     "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg"
     },
     {
-     "title": "Ex PM Hasina to return to Bangladesh on Monday",
-     "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-     "summary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two…",
-     "published": "2026-12-26T09:36+00:00",
-     "image": "https://s.france24.com/media/display/c62f03b8-010e-11f2-a87d-dda51d11c6f2/w:1024/p:16x9/EN-20261226-100923-101130-CS.jpg"
-    },
-    {
-     "title": "Vucic's SNS boycotting presidential vote",
-     "link": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-     "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist…",
-     "published": "2026-12-26T09:34+00:00",
-     "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg"
-    },
-    {
-     "title": "Suspected Russian plane near Porvoo",
-     "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-     "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo…",
-     "published": "2026-12-26T09:31+00:00",
-     "image": "https://s.france24.com/media/display/0efb028c-010e-11f2-a739-216aed18483f/w:1024/p:16x9/EN-20261226-100345-100549-CS.jpg"
-    },
-    {
-     "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-     "summary": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
-     "published": "2026-12-26T08:25+00:00",
-     "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg"
-    },
-    {
-     "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-     "summary": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s…",
-     "published": "2026-12-26T07:15+00:00",
-     "image": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg"
-    },
-    {
-     "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
      "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take…",
-     "published": "2026-12-26T06:05+00:00",
-     "image": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg"
+     "published": "2026-12-26T16:58+00:00",
+     "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg"
     },
     {
-     "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-     "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-     "summary": "Qatari broadcaster Al Jazeera on Friday condemned Pakistan’s decision to halt its operations in the country, saying the move undermined “the independence of journalism”. Pakistan’s information ministry defended the…",
-     "published": "2026-12-25T22:07+00:00",
-     "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg"
+     "title": "Boko Haram attacks kill 56 in Chad",
+     "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "summary": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by…",
+     "published": "2026-12-26T16:56+00:00",
+     "image": "https://s.france24.com/media/display/a0432aa2-014b-11f2-b1b2-dda51d11c6f2/w:1024/p:16x9/EN-20261226-160139-160337-CS.jpg"
+    },
+    {
+     "title": "Russia restarts strikes across Ukraine",
+     "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+     "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes…",
+     "published": "2026-12-26T14:18+00:00",
+     "image": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg"
+    },
+    {
+     "title": "South America is grappling with El Niño weather phenomenon",
+     "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+     "summary": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more…",
+     "published": "2026-12-26T14:17+00:00",
+     "image": "https://s.france24.com/media/display/aa93ddc8-0135-11f2-b919-216aed18483f/w:1024/p:16x9/EN-20261226-141249-141431-CS.jpg"
+    },
+    {
+     "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+     "link": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+     "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take…",
+     "published": "2026-12-26T12:55+00:00",
+     "image": "https://s.france24.com/media/display/f1a7f87c-0129-11f2-b36e-c96e65c7c051/w:1024/p:16x9/EN-20261226-130133-130746-CS.jpg"
+    },
+    {
+     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+     "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US…",
+     "published": "2026-12-26T11:11+00:00",
+     "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg"
+    },
+    {
+     "title": "US warship spotted off Cuban coast",
+     "link": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+     "summary": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard…",
+     "published": "2026-12-26T10:48+00:00",
+     "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg"
     }
    ]
   },
@@ -674,60 +679,60 @@
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
     {
-     "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
-     "link": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
-     "summary": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
-     "published": "2026-12-26T07:45+00:00",
-     "image": "https://img.lemde.fr/2026/12/26/241/0/1200/600/644/322/60/0/52b9ed6_ftp-1-vl4kt0fqahue-afp-e3ep6g3.jpg"
+     "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
+     "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html",
+     "summary": "La Ligue Awami, le parti de l’ex-première ministre déchue, a appelé ses partisans à se rassembler en masse pour son retour au Bangladesh, annoncé lundi 28 décembre.",
+     "published": "2026-12-26T17:28+00:00",
+     "image": "https://img.lemde.fr/2026/12/26/458/0/5500/2750/644/322/60/0/3b24233_ftp-1-bmkw11dqlxcq-2026-12-26t144625z-1190135080-rc2jfpaaqgpt-rtrmadp-3-bangladesh-politics-hasina.JPG"
     },
     {
-     "title": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
-     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
-     "summary": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
-     "published": "2026-12-26T07:34+00:00",
-     "image": "https://img.lemde.fr/2026/12/26/54/0/655/327/644/322/60/0/3b457d4_upload-1-qktcn7rma6ez-inde.png"
+     "title": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+     "summary": "La bousculade de samedi s’est produite dans l’Etat de Bauchi, dans le nord du pays, a déclaré le gouvernorat de l’Etat, lors d’un « hommage de Noël 2026 rendu par la communauté chrétienne ».",
+     "published": "2026-12-26T16:47+00:00",
+     "image": "https://img.lemde.fr/2026/12/26/0/67/2360/1180/644/322/60/0/10325ba_ftp-1-ttb1sdxskv8y-b5f8d46e5a0342a783681a1c1147d38d-0-d064b71b2e544e4ea8ce66326159d964.jpg"
     },
     {
-     "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-     "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-     "summary": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures…",
-     "published": "2026-12-26T05:25+00:00",
-     "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg"
+     "title": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
+     "summary": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim.",
+     "published": "2026-12-26T16:17+00:00",
+     "image": "https://img.lemde.fr/2023/12/11/0/0/4000/2000/644/322/60/0/dfffa67_1702308039440-000-347e2r8.jpg"
     },
     {
-     "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
-     "link": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
-     "summary": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais…",
-     "published": "2026-12-26T05:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/10/588/0/4700/2350/644/322/60/0/df22e41_upload-1-0s1ht9aptpqt-damas-karim-paulinegauer-lemonde-syriepieces-24.jpg"
+     "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
+     "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du…",
+     "published": "2026-12-26T16:00+00:00",
+     "image": "https://img.lemde.fr/2026/12/26/980/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg"
     },
     {
-     "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
-     "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-     "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible…",
-     "published": "2026-12-26T05:00+00:00",
-     "image": "https://img.lemde.fr/2026/12/22/771/0/6154/3077/644/322/60/0/04fb164_upload-1-vlgitxwzw3k7-122026-ukraine-ferret-3.jpg"
+     "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky met en garde contre de nouvelles frappes russes avant le Nouvel An",
+     "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html",
+     "summary": "Le président ukrainien a par ailleurs dénoncé les dernières attaques de Moscou menées avant et après l’expiration de la trêve de Noël.",
+     "published": "2026-12-26T15:53+00:00",
+     "image": "https://img.lemde.fr/2026/12/26/0/0/3042/1521/644/322/60/0/8a47b70_ftp-1-hmqovatx1rae-2026-12-26t124052z-2016077022-rc2ofpaypf9z-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG"
     },
     {
-     "title": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers des pays d’Europe de l’Est en pleine guerre froide",
-     "link": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html",
-     "summary": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces…",
-     "published": "2026-12-26T04:30+00:00",
-     "image": "https://img.lemde.fr/2026/12/21/33/0/3024/1512/644/322/60/0/6cd7fd6_upload-1-rgtddsvhkfoj-img-2082.jpeg"
+     "title": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+     "summary": "Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts.",
+     "published": "2026-12-26T15:45+00:00",
+     "image": "https://img.lemde.fr/2026/12/09/1149/0/1609/804/644/322/60/0/f6659a4_ftp-1-rau3z1wmcuaz-2026-12-09t160945z-1675035357-rc2e4pakobaz-rtrmadp-3-iran-crisis-saudi-yemen.JPG"
     },
     {
-     "title": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
-     "link": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
-     "summary": "Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.",
-     "published": "2026-12-26T00:01+00:00",
-     "image": "https://img.lemde.fr/2026/05/07/194/0/5437/2718/644/322/60/0/d3049da_ftp-1-kohx1h59fvnu-5966178-01-06.jpg"
+     "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+     "link": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+     "summary": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la…",
+     "published": "2026-12-26T14:30+00:00",
+     "image": "https://img.lemde.fr/2026/12/25/37/0/1267/633/644/322/60/0/922a493_upload-1-f0gpvzobg7ac-image.png"
     },
     {
-     "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
-     "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-     "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
-     "published": "2026-12-25T23:04+00:00",
-     "image": "https://img.lemde.fr/2026/12/21/520/0/6000/3000/644/322/60/0/9787bb5_ftp-1-iwacrb5jhfjd-2026-12-21t040140z-1010652633-rc2rbpam0zks-rtrmadp-3-ecuador-floods.JPG"
+     "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
+     "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
+     "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les…",
+     "published": "2026-12-26T14:00+00:00",
+     "image": "https://img.lemde.fr/2026/12/21/47/0/1500/750/644/322/60/0/c15715f_ftp-1-ljavpjnjocxs-456574-3562466.jpg"
     }
    ]
   },
@@ -738,6 +743,41 @@
    "region": "europa",
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
+    {
+     "title": "Latest news bulletin | December 26th, 2026 – Evening",
+     "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "published": "2026-12-26T17:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+     "link": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+     "summary": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
+     "published": "2026-12-26T13:34+00:00",
+     "image": ""
+    },
+    {
+     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+     "published": "2026-12-26T13:09+00:00",
+     "image": ""
+    },
+    {
+     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "summary": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding.",
+     "published": "2026-12-26T11:16+00:00",
+     "image": ""
+    },
+    {
+     "title": "Latest news bulletin | December 26th, 2026 – Midday",
+     "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
+     "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+     "published": "2026-12-26T11:00+00:00",
+     "image": ""
+    },
     {
      "title": "Latest news bulletin | December 26th, 2026 – Morning",
      "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
@@ -758,41 +798,6 @@
      "summary": "Catch up with the most important stories from around Europe and beyond this December 25th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
      "published": "2026-12-25T17:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Japan approves a record €77.3 billion defence budget",
-     "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-     "summary": "China’s growing military activity near southwestern Japan and in the Pacific has alarmed Japanese defence officials and prompted calls to step up defence.",
-     "published": "2026-12-25T16:29+00:00",
-     "image": ""
-    },
-    {
-     "title": "King Charles III leads royal family at Sandringham Christmas service",
-     "link": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
-     "summary": "King Charles III leads the royal family at Sandringham’s Christmas service, while Queen Camilla misses the event as she recovers from seasonal flu.",
-     "published": "2026-12-25T15:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
-     "link": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
-     "summary": "President Shavkat Mirziyoyev used Javokhir Sindarov's world chess title to highlight the achievements of a new generation of Uzbeks and the importance of education.",
-     "published": "2026-12-25T14:42+00:00",
-     "image": ""
-    },
-    {
-     "title": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
-     "link": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
-     "summary": "In Budapest, Krishna devotees serve Christmas meals to 3,000 people in three days. Alongside the homeless, pensioners, unemployed and large families now also queue; a hot meal at Christmas is a huge help for them.",
-     "published": "2026-12-25T13:32+00:00",
-     "image": ""
-    },
-    {
-     "title": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
-     "link": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace",
-     "summary": "Pope Leo XIV leads Christmas Eve Mass at St Peter's Basilica, urging hope, solidarity and compassion, and calling for Christmas peace worldwide.",
-     "published": "2026-12-25T11:59+00:00",
-     "image": ""
     }
    ]
   },
@@ -804,60 +809,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia",
-     "link": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
-     "summary": "La 1 fue la cadena más elegida para ver el discurso, que logra su mayor seguimiento en Aragón, Madrid y Andalucía",
-     "published": "2026-12-26T09:50+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/YY4KE7BZZFNPZDWGXC7YEV2PTA.jpg?auth=556142cf569d11946e3e28d363fefce2897aebe57883b265695d558dddd79bd8"
+     "title": "Un Real Madrid imparable en la Liga pero sin Campazzo",
+     "link": "https://elpais.com/deportes/baloncesto/2026-12-26/un-madrid-imparable-en-la-liga-pero-sin-campazzo.html",
+     "summary": "El equipo blanco, que cuenta todos los partidos por victoria en la ACB, pierde al base argentino por una fractura de costilla",
+     "published": "2026-12-26T16:24+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/AAAN5FMNZZP7LFBZC45EYJ7ZRQ.jpg?auth=7be536af073ce6557d680428e29234163edf74bd66e5aaedb5e01b6ad62139f7"
     },
     {
-     "title": "Barcelona alcanza en Navidad temperaturas nocturnas de verano: 22,6 grados",
-     "link": "https://elpais.com/espana/catalunya/2026-12-26/barcelona-alcanza-en-navidad-temperaturas-de-nocturnas-de-verano-226-grados.html",
-     "summary": "Cataluña cerrará el año 2026 con los registros más altos desde que hay datos",
-     "published": "2026-12-26T09:44+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/BNGBCSJ6PVESRG6O4TY3MQERBA.JPG?auth=ac9f51b2e52fe40fa84f454dae83980ef136e9c73fa80f540e23183fb0ef87f8"
+     "title": "LeBron James y Bronny James, padre e hijo que hacen historia en la NBA",
+     "link": "https://elpais.com/deportes/baloncesto/2026-12-26/lebron-james-y-bronny-james-padre-e-hijo-que-hacen-historia-en-la-nba.html",
+     "summary": "En una rivalidad nunca vista en la competición, la estrella estadounidense participa en el triunfo de los Philadelphia 76ers (104-126) frente a Los Lakers de su descendiente",
+     "published": "2026-12-26T15:39+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/G4R4U3O2UBJSJJENO4S3CT2D3Y.jpg?auth=7cc0a8ee114d72fea5a505ff84b580cc3531cae75f08c6ad077420097217b14a"
     },
     {
-     "title": "Alba Muñoz, escritora: “Los hombres quieren hijos, lo que no quieren es criarlos”",
-     "link": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html",
-     "summary": "Publica ‘La puerta de fuego’, un ensayo sobre la renuncia a la maternidad en una era de mujeres asfixiadas sin casa y sin reparto de cuidados",
-     "published": "2026-12-26T09:33+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/O2G2BJCD5BFU3JBA23VI6VJW4M.jpg?auth=c6004dd0e34cbfa27975fb492dc48b9fa9af24d754bf53c4a8b2c9242afe04b6"
+     "title": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
+     "link": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html",
+     "summary": "El lenguaje muta y la propaganda gana terreno en un momento en el que los cordones sanitarios contra la ultraderecha han saltado por los aires",
+     "published": "2026-12-26T15:36+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/LUHOWOUX4RHPTLY3EZMLKORORM.jpg?auth=77b85ed739bc1fd232e3f74151b02819f41ab6599c1467ec6325b01dba6a64ad"
     },
     {
-     "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-     "link": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-     "summary": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la…",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/Y2RNKTMUGFFFBJZNL2ZN5AIDGM.jpg?auth=9e333e0fe47e36acc7297d5d9479ed6230e02287e0dbc1ad6129b5a5229a5bd8"
+     "title": "Adam Ondra y un soplador eléctrico de hojas para secar una vía: ¿está el mundo de la escalada en roca perdiendo el norte?",
+     "link": "https://elpais.com/deportes/2026-12-26/adam-ondra-y-un-soplador-electrico-de-hojas-para-secar-una-via-esta-el-mundo-de-la-escalada-en-roca-perdiendo-el-norte.html",
+     "summary": "El mejor escalador del siglo XXI solivianta a la comunidad con un ejercicio absurdo de polución sonora irrespetuosa con el medio ambiente",
+     "published": "2026-12-26T15:35+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/CVFMZU3IKNCVBLLD2PNOQ3F6IY.jpg?auth=579edfbfc8792fd7738f02d12e49587c2eae5b8663f4cbaa877f11fc2478b434"
     },
     {
-     "title": "El Washington de Trump: radiografía visual de los cambios del presidente en la capital de EE UU",
-     "link": "https://elpais.com/us/2026-12-26/el-washington-de-trump-radiografia-visual-de-los-cambios-del-presidente-en-la-capital-de-ee-uu.html",
-     "summary": "Del salón de baile de la Casa Blanca al gigantesco arco del triunfo: este sobrevuelo muestra lo que ya cambió, lo que está en obras y lo que aún se pelea en los tribunales",
-     "published": "2026-12-26T09:30+00:00",
-     "image": ""
+     "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+     "link": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+     "summary": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+     "published": "2026-12-26T15:19+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734"
     },
     {
-     "title": "Entre la lealtad y la subordinación: 2026, el año en el que Colombia volvió a mirar a Estados Unidos como un aliado",
-     "link": "https://elpais.com/america-colombia/2026-12-26/entre-la-lealtad-y-la-subordinacion-2026-el-ano-en-el-que-colombia-volvio-a-mirar-a-estados-unidos-como-un-aliado.html",
-     "summary": "Abelardo de la Espriella fortalece sus vínculos con Donald Trump en un momento de debilidad del republicano, para promover sus propuestas en seguridad, política exterior y comercio",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/22XHUXM2CFFYRITRCOKW5ASWBQ.jpg?auth=1a77845fc64ce9db2e88978ea691f4feffc86b8ebd0638335bbf700e0b836638"
+     "title": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+     "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+     "summary": "Al menos cuatro personas ha muerto en ataques sobre Kiev, Zaporiyia y Donetsk",
+     "published": "2026-12-26T15:07+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/GPC5CNZAKNH7BBOI5HMEKAONRU.JPG?auth=4a22dd284b22156a47fc7fc1b0987c118680fc3824be09cb80dc38caed899f7c"
     },
     {
-     "title": "Dos años sin sus voces: hablan las familias de los 83 migrantes desaparecidos en Chiapas",
-     "link": "https://elpais.com/mexico/2026-12-26/dos-anos-sin-sus-voces-hablan-las-familias-de-los-83-migrantes-desaparecidos-en-chiapas.html",
-     "summary": "Entre septiembre y diciembre de 2024, EL PAÍS identificó tres desaparaciones masivas en la costa mexicana. No hay rastro de ellos desde entonces. Así lo han vivido sus madres y hermanas",
-     "published": "2026-12-26T09:30+00:00",
-     "image": ""
+     "title": "Detenido un hombre por apuñalar a tres ancianos en un parque de Bilbao",
+     "link": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html",
+     "summary": "El presunto agresor, de 38 años, está en tratamiento psiquiátrico y no tiene antecedentes, según el Departamento vasco de Seguridad",
+     "published": "2026-12-26T15:05+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/GOB4KX2BVRAFLKLAI6XAYAIOHU.jpg?auth=b9d9cf49ea55bf44a13486f13fe6c98b35413c42eed14c7582e3a53d9212f28e"
     },
     {
-     "title": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
-     "link": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html",
-     "summary": "Heidy Sánchez, detenida por el ICE cuando su hija aún tomaba pecho, vive ahora sola en la isla, temiendo que una acción militar de Estados Unidos aleje aún más el reencuentro mientras su marido cría a la niña",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/C7UCA2XMF5FZRMNYQ2KOISAVUU.jpg?auth=822b483181b1ff4b607f53889799ec0acbb77852fe72bbb62d570063f092cf18"
+     "title": "Muere ahogado un niño de cuatro años en la piscina de una finca de Son Carrió (Mallorca)",
+     "link": "https://elpais.com/espana/2026-12-26/muere-ahogado-un-nino-de-cuatro-anos-en-la-piscina-de-una-finca-de-son-carrio-mallorca.html",
+     "summary": "Una niña de alrededor de un año ha fallecido también el día de Navidad tras caer a una piscina en Medina Sidonia (Cádiz)",
+     "published": "2026-12-26T15:03+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/3XGVDRSPGBDZROEODEKX6S3YWA.jpg?auth=6683ae433eaa7c6125ddcd23103792d252fa2b2e73a7578e0682f558b46fc57b"
     }
    ]
   },
@@ -869,60 +874,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "“El mejor regalo de Navidad”: Hilary Swank da la bienvenida con 52 años a su tercer hijo",
-     "link": "https://www.lavanguardia.com/gente/20261226/11717066/mejor-regalo-navidad-hilary-swank-da-bienvenida-tercer-hijo-52-anos.html",
-     "summary": "La actriz y su marido Philip Schneider amplían la familia tras convertirse en padres de mellizos en 2023",
-     "published": "2026-12-26T09:03+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/16/6ad14e7da9201.r_d.990-728-2245.jpeg"
+     "title": "Baños navideños, calor extremo y conflictos marcan las imágenes del día",
+     "link": "https://www.lavanguardia.com/fotos/20261226/11717199/banos-navidenos-calor-extremo-conflictos-marcan-imagenes-dia.html",
+     "summary": "El calor inusual en Barcelona y Brasil y las protestas en Bangladesh en una jornada de contrastes.",
+     "published": "2026-12-26T16:34+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe01180799.r_d.2536-914-0.jpeg"
     },
     {
-     "title": "Investigan a un conductor por conducir ebrio en un viaje compartido Sevilla-Madrid",
-     "link": "https://www.lavanguardia.com/local/madrid/20261226/11717100/investigan-conductor-ebrio-viaje-compartido-sevilla-madrid.html",
-     "summary": "El conductor da positivo en un control de alcoholemia",
-     "published": "2026-12-26T08:58+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/02/6b100fc320b8d.jpeg"
+     "title": "Barcelona vive la noche de Navidad más calurosa en 113 años: 22,6 grados",
+     "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717208/barcelona-vive-noche-navidad-mas-calurosa-ultimos-113-anos-22-6-c.html",
+     "summary": "A las 22:24 horas del 25 de diciembre el Observatori Fabra de Barcelona tomó el registro más alto de todos los días de Navidad anotados en los últimos 113 años",
+     "published": "2026-12-26T16:24+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe690ad145.r_d.2067-1378-1086.jpeg"
     },
     {
-     "title": "Veintiuna fotos navideñas por un millón",
-     "link": "https://www.lavanguardia.com/cultura/20261226/11716548/veintiuna-fotos-navidenas-millon.html",
-     "summary": "Solidarity Xmas Tree cambia la subasta de sus tradicionales árboles de Navidad por la de 21 miradas artísticas",
-     "published": "2026-12-26T08:43+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d07f45a6be.r_d.173-189-0.jpeg"
+     "title": "Descenso notable de las temperaturas este domingo",
+     "link": "https://www.lavanguardia.com/vida/20261226/11717202/descenso-notable-temperaturas-manana-domingo.html",
+     "summary": "Habrá fuertes rachas de viento en varias comunidades, entre ellas Catalunya",
+     "published": "2026-12-26T16:20+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/01/28/6979f993cbada.jpeg"
     },
     {
-     "title": "La Policía detiene en Santa Pola un hombre acusado por Rusia de varias estafas",
-     "link": "https://www.lavanguardia.com/local/valencia/20261226/11717076/policia-detiene-santa-pola-hombre-acusado-rusia-estafas.html",
-     "summary": "Entre 2020 y 2025, el fugitivo habría desarrollado una actividad bancaria ilegal mediante la realización de transferencias sin autorización",
-     "published": "2026-12-26T08:40+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/09/26/68d64ac1670f8.r_d.1926-1890-0.jpeg"
+     "title": "Dos activistas antimilitaristas detenidos en la inauguración de Expojove en València",
+     "link": "https://www.lavanguardia.com/local/valencia/20261226/11717204/dos-activistas-antimilitaristas-detenidos-inauguracion-expojove-valencia.html",
+     "summary": "La Feria de la Infancia y la Juventud de València se celebra desde hoy hasta el próximo 4 de enero",
+     "published": "2026-12-26T16:06+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fe45d1254d.r_d.378-276-5986.jpeg"
     },
     {
-     "title": "Las fuertes lluvias en Ecuador dejan al menos 17 muertos",
-     "link": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html",
-     "summary": "Las inundaciones han obligado también a suspender la actividad en la mayor refinería del país",
-     "published": "2026-12-26T08:29+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f7624bd8c7.r_d.1914-1553-1188.jpeg"
+     "title": "Silvia Oliete, esteticista: “Una crema cara no es una crema mejor. Y lo digo yo, que vendo cremas”",
+     "link": "https://www.lavanguardia.com/comprar/moda-belleza/20261226/11710876/silvia-oliete-esteticista-crema-cara-crema-mejor-digo-vendo-cremas.html",
+     "summary": "La fundadora de los prestigiosos centros de estética Blauceldona desmonta seis de las creencias más arraigadas en el cuidado facial",
+     "published": "2026-12-26T16:00+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b23bccf31e03.r_d.472-372-0.jpeg"
     },
     {
-     "title": "La paradeta de la calle Caballeros de Valencia",
-     "link": "https://www.lavanguardia.com/local/valencia/20261226/11717071/paradeta-calle-caballeros.html",
-     "summary": "Hace unos días, el pasado 6 de diciembre, Salvador Enguix publicaba en estas mismas páginas «La cacahuera de Carmen», un evocador artículo sobre una pequeña tienda de su Alzira natal que me ha animado a recuperar la…",
-     "published": "2026-12-26T08:23+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f787a5b898.r_d.327-402-0.png"
+     "title": "Junts acusa a Collboni de usar la teleasistencia para hacerse propaganda",
+     "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717200/junts-acusa-collboni-teleasistencia-hacerse-propaganda.html",
+     "summary": "También el líder del PP, Daniel Sirera, denuncia que su propia madre ha recibido una felicitación con la voz del alcalde de Barcelona",
+     "published": "2026-12-26T15:45+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2019/02/26/5fa516ded1c40.jpeg"
     },
     {
-     "title": "El metro de Madrid cierra parte de la Línea 6 hasta el 4 de enero",
-     "link": "https://www.lavanguardia.com/local/madrid/20261226/11717067/cierra-linea-6-metro-madrid.html",
-     "summary": "Se habilitará un servicio sustitutivo de autobuses para suplir la carencia de tráfico ferroviario",
-     "published": "2026-12-26T07:44+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f6ee1a6d20.r_d.2950-1967-761.jpeg"
+     "title": "Maldivas tranquiliza a los turistas y matiza el veto a las celebraciones navideñas",
+     "link": "https://www.lavanguardia.com/internacional/20261226/11717195/maldivas-tranquiliza-turistas-matiza-veto-celebraciones-navidenas.html",
+     "summary": "Un comunicado del Ministerio de Asuntos Islámicos del día 21 prohibía las exhibiciones públicas de ​símbolos y celebraciones religiosas no islámicas, incluidos los navideños",
+     "published": "2026-12-26T15:35+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fddcb666c3.r_d.1375-2197-1282.jpeg"
     },
     {
-     "title": "La estabilidad reinará este sábado, 26 de diciembre",
-     "link": "https://www.lavanguardia.com/vida/20261226/11717061/tiempo-sabado-26-diciembre.html",
-     "summary": "Presencia de cielos nubosos en el noroeste y niebla en la meseta norte",
-     "published": "2026-12-26T07:35+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f69e6f2cd9.r_d.2736-1824-820.jpeg"
+     "title": "Catorce muertos en el incendio en una residencia de ancianos en Brasil",
+     "link": "https://www.lavanguardia.com/sucesos/20261226/11717194/catorce-muertos-incendio-residencia-ancianos-brasil.html",
+     "summary": "El fuego se produjo en la ciudad de Porto Belo, en el estado de Santa Catarina, en el sur del país",
+     "published": "2026-12-26T15:32+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/15/6b2147310e464.jpeg"
     }
    ]
   },
@@ -934,60 +939,60 @@
    "url": "https://www.eldiario.es/rss/",
    "items": [
     {
-     "title": "¿Cuánto costaría derrotar a los cárteles de la droga en México? Un grupo de matemáticos ha hecho las cuentas",
-     "link": "https://www.eldiario.es/spin/costaria-derrotar-carteles-droga-mexico-grupo-matematicos-hecho-cuentas-pm_1_13754813.html",
-     "summary": "Narcotráfico - Las simulaciones publicadas en Nature Communications indican que México necesitaría aumentar considerablemente el gasto en seguridad y prevención para reducir la violencia y los perjuicios económicos del…",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://static.eldiario.es/clip/99397c2b-be13-439e-b87f-a8471502fcd7_16-9-discover-aspect-ratio_default_0_x264y159.jpg"
+     "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "link": "https://www.eldiario.es/internacional/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico_1_13760169.html",
+     "summary": "El avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que despegaron de la…",
+     "published": "2026-12-26T17:28+00:00",
+     "image": "https://static.eldiario.es/clip/45dd40f1-859d-4e16-8258-fbe5de9d7f7c_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Rockstar no se ha inventado los monos salvajes de 'GTA 6': Florida tiene los suyos gracias a una disparatada ocurrencia",
-     "link": "https://www.eldiario.es/spin/mundo-animal/rockstar-no-inventado-monos-salvajes-gta-6-florida-gracias-disparatada-ocurrencia-pm_1_13731446.html",
-     "summary": "Fauna invasora - La introducción de primates asiáticos durante los años 30 originó una población de monos salvajes cuya expansión ha generado problemas ambientales y riesgos para la salud humana Las trampas destinadas a…",
-     "published": "2026-12-26T09:01+00:00",
-     "image": "https://static.eldiario.es/clip/a8c6d272-9cff-4d7a-9d5c-750d12fa5b2b_16-9-discover-aspect-ratio_default_0_x1026y187.jpg"
+     "title": "Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
+     "link": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html",
+     "summary": "El sospechoso había huido del lugar tras el ataque, pero ha sido poco después arrestado por una patrulla de la Ertzaintza Musikene asegura estar en la “fase final” de la investigación interna por las denuncias de…",
+     "published": "2026-12-26T14:09+00:00",
+     "image": "https://static.eldiario.es/clip/1a2ca239-5041-45f6-b646-b2a2056936e6_16-9-discover-aspect-ratio_default_0_x1152y484.jpg"
     },
     {
-     "title": "Buscar el origen del jazz, jugarse el pellejo o cómo salvar Madrid: Javier Gallego Crudo en Kelugares",
-     "link": "https://www.eldiario.es/viajes/crudo-carnecruda-kelugares_1_13749288.html",
-     "summary": "Mira este episodio especial de Kelugares podcast Kelu Robles entrevista a Javier Gallego Nos ponemos navideños, reflexivos y viajeros en este episodio especial de Kelugares con Javier Gallego , donde confiesa a Kelu…",
-     "published": "2026-12-26T08:10+00:00",
-     "image": "https://static.eldiario.es/clip/d98aea15-2a0b-46a7-82d7-26baf82b9290_16-9-discover-aspect-ratio_default_0_x545y355.jpg"
+     "title": "Descubren una nueva especie de mamífero terrestre en Estados Unidos tras 88 años sin un hallazgo similar",
+     "link": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html",
+     "summary": "Los investigadores han identificado nueve ejemplares de una pequeña musaraña que apenas pesa tres gramos y habita en las montañas de Colorado Diciembre es la época de mayor protagonismo de los renos, pero en el Ártico…",
+     "published": "2026-12-26T13:30+00:00",
+     "image": "https://static.eldiario.es/clip/8ac66b9e-4d94-4675-866e-9d03b1797a7c_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Un error de traducción de hace casi 2.000 años podría explicar por qué María y José viajaron a Belén antes del nacimiento de Jesús",
-     "link": "https://www.eldiario.es/spin/error-traduccion-2-000-anos-explicar-maria-jose-viajaron-belen-nacimiento-jesus-pm_1_13756774.html",
-     "summary": "Orígenes cristianos - Una investigación de la Universidad de Harvard plantea que el empadronamiento que motivó el viaje de María y José a Belén pudo tener un alcance territorial inferior al descrito tradicionalmente La…",
-     "published": "2026-12-26T08:00+00:00",
-     "image": "https://static.eldiario.es/clip/acb5080b-8a8f-4907-a0cb-5c1b3b3cb3a7_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "El TSJ obliga a Catalá a readmitir a dos funcionarios cesados ilegalmente del área de Fallas 'fichados' por Compromís en 2017",
+     "link": "https://www.eldiario.es/comunitat-valenciana/valencia/tsj-obliga-catala-readmitir-funcionarios-cesados-ilegalmente-area-fallas-fichados-compromis_1_13759861.html",
+     "summary": "El TSJCV avala los fallos del Tribunal de instancia de València al considerar ilegales los ceses de Josep Lluís Marín y de Gil Manuel Hernández y obligar al Ayuntamiento a \"asignarles un puesto de trabajo conforme a los…",
+     "published": "2026-12-26T12:25+00:00",
+     "image": "https://static.eldiario.es/clip/69352989-94b7-460a-ba2f-b2b4fe1fd18d_16-9-discover-aspect-ratio_default_0_x849y511.jpg"
     },
     {
-     "title": "Las águilas podrían haber sido una pesadilla para nuestros antepasados y los restos de unos babuinos de hasta 26 kilos explican por qué",
-     "link": "https://www.eldiario.es/spin/mundo-animal/aguilas-haber-sido-pesadilla-antepasados-restos-babuinos-26-kilos-explican-pm_1_13749093.html",
-     "summary": "El descubrimiento de restos óseos de babuinos adultos con lesiones provocadas por rapaces en el Sáhara plantea nuevas hipótesis sobre el desarrollo de las estrategias defensivas de los primeros humanos El tamaño de una…",
-     "published": "2026-12-26T08:00+00:00",
-     "image": "https://static.eldiario.es/clip/d5b2d587-207e-440a-835f-5f8fc1ed5a33_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Elgoibar (Gipuzkoa) busca el mejor queso de 2026 en su tradicional feria gastronómica de Gabon Zahar",
+     "link": "https://www.eldiario.es/viajes/elgoibar-gipuzkoa-busca-mejor-queso-2026-tradicional-feria-gastronomica-gabon-zahar-pm_1_13759782.html",
+     "summary": "El concurso reúne a productores que han ganado distintos certámenes a lo largo del año y cuyo vencedor recibirá un premio de 1.500 euros Una escapada al Bierzo cuando llega el frío: bosques de castaños, pueblos de…",
+     "published": "2026-12-26T12:00+00:00",
+     "image": "https://static.eldiario.es/clip/6eccba84-e6b1-48b2-9199-84e970935881_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "De Fuerteventura al Atlántico: tres tortugas bobas ayudan a los científicos a estudiar la temperatura del océano",
-     "link": "https://www.eldiario.es/spin/mundo-animal/fuerteventura-atlantico-tres-tortugas-bobas-ayudan-cientificos-estudiar-temperatura-oceano-pm_1_13757351.html",
-     "summary": "Los tres ejemplares han recorrido más de 800 kilómetros con dispositivos satelitales que registran sus movimientos y las condiciones térmicas del agua La tortuga marina que ha perdido más del 90% de su población…",
-     "published": "2026-12-26T07:30+00:00",
-     "image": "https://static.eldiario.es/clip/4c64d773-f353-425a-bb39-2329cd3964ad_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Cómo reforzar la seguridad frente a los ciberataques",
+     "link": "https://www.eldiario.es/consumoclaro/reforzar-seguridad-frente-ciberataques_1_13755560.html",
+     "summary": "Las recientes filtraciones de datos y los ataques informáticos a empresas y servicios de uso muy extendido han vuelto a poner el foco en la protección digital, por lo que conviene seguir algunas recomendaciones Así…",
+     "published": "2026-12-26T11:00+00:00",
+     "image": "https://static.eldiario.es/clip/ee608e06-310a-4fb6-b8e5-63b6622f3ba9_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Andrew Garfield, sobre los líderes de la inteligencia artificial: \"Resulta más importante que nunca cuestionar ese poder\"",
-     "link": "https://www.eldiario.es/spin/andrew-garfield-lideres-inteligencia-artificial-resulta-importante-cuestionar-pm_1_13757601.html",
-     "summary": "El protagonista de 'Artificial' reivindica la necesidad de cuestionar a quienes controlan el desarrollo de la inteligencia artificial y los dilemas éticos de esta tecnología Muere Clint Eastwood, leyenda del cine, a los…",
-     "published": "2026-12-26T06:59+00:00",
-     "image": "https://static.eldiario.es/clip/3b473fef-c556-46c5-88f7-b599f4bffcd9_16-9-discover-aspect-ratio_default_0_x937y279.jpg"
+     "title": "La pequeña aldea asturiana de tesoros medievales a la que hasta hace poco solo se podía llegar a través de una antigua calzada romana",
+     "link": "https://www.eldiario.es/viajes/pequena-aldea-asturiana-tesoros-medievales-podia-llegar-traves-antigua-calzada-romana-pm_1_13758836.html",
+     "summary": "Banduxu conserva una atmósfera inalterada gracias al profundo aislamiento geográfico que la caracterizó durante siglos Con un trazado de 20 kilómetros y una docena de túneles, este tren minero fue el primer ferrocarril…",
+     "published": "2026-12-26T10:31+00:00",
+     "image": "https://static.eldiario.es/clip/34aad580-27b8-49f6-a89e-ef5b983b2751_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "De transportar medicamentos a evaluar los daños: así podrían ayudar los drones a las ciudades azotadas por tifones",
-     "link": "https://www.eldiario.es/spin/transportar-medicamentos-evaluar-danos-ayudar-drones-ciudades-azotadas-tifones-pm_1_13757632.html",
-     "summary": "Investigadores chinos han desarrollado mapas de exclusión aérea para identificar posibles rutas seguras para los drones durante fenómenos meteorológicos extremos Drones y aviones: obligados a entenderse para compartir…",
-     "published": "2026-12-26T06:30+00:00",
-     "image": "https://static.eldiario.es/clip/40ea8351-8f4f-41f3-acc8-1665650f3a4a_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "La ciencia de las sobras navideñas: cinco claves de un experto para evitar riesgos alimentarios",
+     "link": "https://www.eldiario.es/consumoclaro/ciencia-sobras-navidenas-cinco-claves-experto-evitar-riesgos-alimentarios-xp_1_13758471.html",
+     "summary": "El biotecnólogo Fran Cuéllar detalla los plazos de conservación según el tipo de alimento y todos los demás factores que influyen en la seguridad alimentaria a la hora de aprovechar los restos de las comidas festivas…",
+     "published": "2026-12-26T10:00+00:00",
+     "image": "https://static.eldiario.es/clip/7386438b-5048-4a56-8508-28d896a69ff1_16-9-discover-aspect-ratio_default_0_x2638y857.jpg"
     }
    ]
   },
@@ -999,60 +1004,60 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
     {
-     "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-     "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-     "published": "2026-12-26T08:11+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Photos: Christmas Celebrations Around the World",
-     "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published": "2026-12-26T08:04+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-     "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-     "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-     "published": "2026-12-26T05:01+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-     "published": "2026-12-26T02:52+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-     "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
-     "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-     "published": "2026-12-26T00:15+00:00",
-     "image": ""
-    },
-    {
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-     "published": "2026-12-25T23:55+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
-    },
-    {
-     "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-     "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-     "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
-     "published": "2026-12-25T22:30+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg"
+     "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+     "published": "2026-12-26T16:53+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg"
     },
     {
      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
      "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-     "published": "2026-12-25T19:26+00:00",
+     "published": "2026-12-26T15:53+00:00",
      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+     "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+     "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+     "published": "2026-12-26T15:50+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+     "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
+     "published": "2026-12-26T15:45+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+     "published": "2026-12-26T15:37+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+     "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+     "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+     "published": "2026-12-26T15:36+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+     "summary": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+     "published": "2026-12-26T15:33+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+     "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+     "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+     "published": "2026-12-26T14:20+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg"
     }
    ]
   },
@@ -1063,6 +1068,20 @@
    "region": "americas",
    "url": "https://www.latimes.com/world-nation/rss2.0.xml",
    "items": [
+    {
+     "title": "Deported from Florida to Cuba, a mother now wonders if U.S. will invade",
+     "link": "https://www.latimes.com/world-nation/story/2026-12-26/deported-from-florida-to-cuba-mother-wonders-if-u-s-will-invade",
+     "summary": "Torn from her 3-year-old daughter and deported back to Cuba under sweeping new Trump-era policies, Heidy Sánchez now endures rolling blackouts and rising fears of U.S. military action.",
+     "published": "2026-12-26T11:00+00:00",
+     "image": ""
+    },
+    {
+     "title": "'Crime Town USA,' once known for shootings and car bombings, embraces its mob past",
+     "link": "https://www.latimes.com/world-nation/story/2026-12-26/crime-town-usa-once-known-for-shootings-car-bombings-embraces-its-mob-past",
+     "summary": "Once dubbed 'Crime Town USA,' Youngstown, Ohio, is embracing its mobster past with podcasts, documentaries and, now, a low-budget movie.",
+     "published": "2026-12-26T11:00+00:00",
+     "image": ""
+    },
     {
      "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
      "link": "https://www.latimes.com/california/story/2026-12-23/spacex-rocket-launch-delayed-due-to-unauthorized-aircraft",
@@ -1104,20 +1123,6 @@
      "summary": "New terms let the marketplace and its third parties train artificial intelligence on sellers' work.",
      "published": "2026-12-23T11:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Clint Eastwood's complicated, colorful political history in California",
-     "link": "https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california",
-     "summary": "The registered Libertarian had bipartisan supporters, with Democratic Gov. Gray Davis appointing him to the State Park and Recreation Commission, Republican Gov. Arnold Schwarzenegger, reappointing him.",
-     "published": "2026-12-23T04:17+00:00",
-     "image": ""
-    },
-    {
-     "title": "Trump's chip export dilemma pits allies against Congress",
-     "link": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
-     "summary": "Legislation passed unanimously on Monday would crack down on China's pursuit of powerful U.S. chips through existing loopholes.",
-     "published": "2026-12-22T19:43+00:00",
-     "image": ""
     }
    ]
   },
@@ -1129,60 +1134,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "Robert Downey Jr. publica en redes la “lista de Navidad” de Doom con grandes spoilers de ‘Vengadores: Doomsday’ y pistas para ‘Secret Wars’",
-     "link": "https://www.infobae.com/espana/cultura/2026/12/26/robert-downey-jr-publica-en-redes-la-lista-de-navidad-de-doom-con-grandes-spoilers-de-vengadores-doomsday-y-pistas-para-secret-wars/",
-     "summary": "No es la primera vez que el actor lanza en su perfil un guiño al personaje, y el último se cumplió a la luz de los eventos de la película",
-     "published": "2026-12-26T09:49+00:00",
-     "image": "https://www.infobae.com/resizer/v2/T4FTZHHWYJDKFONMA7M4UOVD34.jpg?auth=6565f6ce00deead62b9b6c8ba81812633536e879cfe4e22d7cd591a2e40218b0&smart=true&width=992&height=556"
+     "title": "Tragedia en Río Negro: una adolescente murió luego de chocar en moto contra un caballo",
+     "link": "https://www.infobae.com/sociedad/2026/12/26/tragedia-en-rio-negro-una-adolescente-murio-luego-de-chocar-en-moto-contra-un-caballo/",
+     "summary": "La víctima de 16 años acompañaba durante la madrugada a otra menor de edad que conducía el rodado en la ruta 69 y resultó herida. El accidente ocurrió en la Curva de San Isidro, camino hacia Villa Manzano",
+     "published": "2026-12-26T17:37+00:00",
+     "image": "https://www.infobae.com/resizer/v2/M3436WLW4FAI3BBMUYA4K24AII.jpeg?auth=cb713e460f0caf8c83014f19793a527b8fdb0d3c412d682b50ee1bdb3cf815e0&smart=true&width=613&height=310"
     },
     {
-     "title": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
-     "link": "https://www.infobae.com/america/mundo/2026/12/26/el-regimen-de-iran-afirmo-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz/",
-     "summary": "Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima",
-     "published": "2026-12-26T09:47+00:00",
-     "image": "https://www.infobae.com/resizer/v2/GV5TJA7AMNFVXDLOAQMFZ76IM4.JPG?auth=ac41e742bef71e0dfe0965a0512e19085394e9bb3ea550882d6327d24285a127&smart=true&width=5500&height=3214"
+     "title": "Petro acusó a Abelardo de la Espriella de dejar pagar tres mesadas del bono pensional a adultos mayores: “Engañó a la vejez pobre de Colombia”",
+     "link": "https://www.infobae.com/colombia/2026/12/26/petro-acuso-a-abelardo-de-la-espriella-de-dejar-pagar-tres-mesadas-del-bono-pensional-a-adultos-mayores-engano-a-la-vejez-pobre-de-colombia/",
+     "summary": "El líder del movimiento Defensores de la Patria confirmó que la ayuda estatal sería duplicada de manera gradual",
+     "published": "2026-12-26T17:36+00:00",
+     "image": "https://www.infobae.com/resizer/v2/YJTDU6KRABHAXGYUKUVCJSNRUU.jpg?auth=9eea49f76c6e521c44e8cbbeff20099953e23a9d72703772209fe7c6dff38009&smart=true&width=3264&height=1836"
     },
     {
-     "title": "La Magnífica Humanidad: un mensaje navideño",
-     "link": "https://www.infobae.com/opinion/2026/12/26/la-magnifica-humanidad-un-mensaje-navideno/",
-     "summary": "El pesebre y la cruz nos ayudan a ver en cada ser humano un magnífico signo de salvación",
-     "published": "2026-12-26T09:47+00:00",
-     "image": "https://www.infobae.com/resizer/v2/2JNQHECTVBDY7PC77WKM4WYAHA.png?auth=4b5b41d80a8d5be1ed0847bc5d881c8abc52de488eaabfe406f1117bef29a565&smart=true&width=1536&height=1024"
+     "title": "México refuerza la protección de migrantes en Estados Unidos con más de 12 mil acciones consulares",
+     "link": "https://www.infobae.com/mexico/2026/12/26/mexico-refuerza-la-proteccion-de-migrantes-en-estados-unidos-con-mas-de-12-mil-acciones-consulares/",
+     "summary": "Entre el 1 de enero y el 22 de diciembre de 2026, las autoridades mexicanas brindaron apoyo consular a 195 mil 507 connacionales",
+     "published": "2026-12-26T17:34+00:00",
+     "image": "https://www.infobae.com/resizer/v2/46JGMU7W6RHSXDWXYIEZNVK2HY.JPG?auth=d4dc125ebcc130416b9de1641f50a1597fa4d4f00d3aaba33d78406c6e8207ab&smart=true&width=5500&height=3667"
     },
     {
-     "title": "Espadaler afirma que la ley catalana de memoria \"no se verá afectada\" por el próximo Gobierno",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/26/espadaler-afirma-que-la-ley-catalana-de-memoria-no-se-vera-afectada-por-el-proximo-gobierno/",
-     "summary": "El conseller de Justicia y Calidad Democrática de la Generalitat, Ramon Espadaler, ha afirmado que la ley de memoria democrática aprobada por el Parlament este diciembre \"no se verá afectada\" por las decisiones que…",
-     "published": "2026-12-26T09:46+00:00",
-     "image": "https://www.infobae.com/resizer/v2/6GVJUJH7S5AWFI63KIAOW5CNS4.jpg?auth=f305c1e667286cd96c71cd5370be2e5bf45e883f3b638f5db27e1fdc40519589&smart=true&width=1600&height=1067"
+     "title": "Jimena Barón recibió un trasplante de riñón y agradeció a su donante: “Me salvó la vida”",
+     "link": "https://www.infobae.com/teleshow/2026/12/26/jimena-baron-recibio-un-trasplante-de-rinon-y-agradecio-a-su-donante-me-salvo-la-vida/",
+     "summary": "La cantante contó que atravesó tres años de tratamiento en reserva, dijo que la cirugía fue el 21 de diciembre y aseguró que evoluciona favorablemente tras recibir el órgano por parte de Mari, que fue su niñera",
+     "published": "2026-12-26T17:33+00:00",
+     "image": "https://www.infobae.com/resizer/v2/3EFGZYW2ORBBHG23BUR7LOQIBM.png?auth=ee59b58064e1a10d225d3f7566a50c0daad7eb6a64a438c8c19441092dd54acd&smart=true&width=2752&height=1536"
     },
     {
-     "title": "Sismo de 4.2 de magnitud se registra en Veracruz",
-     "link": "https://www.infobae.com/mexico/2026/12/26/sismo-de-42-de-magnitud-se-registra-en-veracruz/",
-     "summary": "El temblor pasó a las 03:12 horas, a una distancia de 41 km de Jáltipan Demorelos y tuvo una profundidad de 161.2 km",
-     "published": "2026-12-26T09:46+00:00",
-     "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080"
+     "title": "Trabajadores podrán denunciar “incongruencias” si les aplican suspensión perfecta en 2027",
+     "link": "https://www.infobae.com/peru/2026/12/26/trabajadores-podran-denunciar-incongruencias-si-les-aplican-suspension-perfecta-en-2027/",
+     "summary": "MTPE anunció la creación de una ventanilla en la Sunafil para que trabajadores puedan denunciar abusos, frente a las medidas laborales que han permitido que se apliquen por el FEN",
+     "published": "2026-12-26T17:33+00:00",
+     "image": "https://www.infobae.com/resizer/v2/UZSMMHYVQBHQDJKZ3W2GG7WPF4.jpg?auth=a10fec11a19757c4fc544ac9b7159fc2b183b9cef0cf252380cb680d9395b537&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Vinos con menos o sin alcohol y nuevos formatos se alían para frenar la caída del consumo",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/26/vinos-con-menos-o-sin-alcohol-y-nuevos-formatos-se-alian-para-frenar-la-caida-del-consumo/",
-     "summary": "Madrid, 26 dic (EFE).- Las bodegas buscan adaptarse a los nuevos hábitos de los consumidores para hacer frente a una caída del consumo que es del 7 % hasta octubre; cada vez hay más propuestas sin o bajas en alcohol que…",
-     "published": "2026-12-26T09:46+00:00",
-     "image": ""
+     "title": "Navidad termina en tragedia en Guanajuato: cohetes lanzados por vecinos provocaron la muerte de padres y orfandad de niños l VIDEOS",
+     "link": "https://www.infobae.com/mexico/2026/12/26/navidad-termina-en-tragedia-en-guanajuato-cohetes-lanzados-por-vecinos-provocaron-la-muerte-de-padres-y-orfandad-de-ninas/",
+     "summary": "Héctor de 30 años y Marisela, su esposa embarazada de 33, murieron en el incendio de su casa; sus hijos de tres y cinco años lograron sobrevivir",
+     "published": "2026-12-26T17:32+00:00",
+     "image": "https://www.infobae.com/resizer/v2/CBNZZN7WDJDGTOPZCK7KJSDS54.jpg?auth=113edbaf40297b10e2fa5b391902a35ea44f78c7eb9cc50ec141b0eaef95e371&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Valero espera que partidos que \"no estaban en el Frente Amplio\" se unan en las municipales: \"Ya veremos la denominación\"",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/26/valero-espera-que-partidos-que-no-estaban-en-el-frente-amplio-se-unan-en-las-municipales-ya-veremos-la-denominacion/",
-     "summary": "El coordinador general de Izquierda Unida (IU) Andalucía y diputado del Frente Amplio, Toni Valero, no ha descartado que fuerzas políticas que \"no estaban en el Frente Amplio\" en las elecciones generales del 29 de…",
-     "published": "2026-12-26T09:46+00:00",
-     "image": "https://www.infobae.com/resizer/v2/FTGMNDTQKJBT3MKYKWXTLQVXAQ.jpg?auth=4f3951b97c09839903dcca5cfd2d91f83e9332428c4fcf14b9bcb9cfb9bb1196&smart=true&width=1600&height=1067"
+     "title": "Científicos revelan por qué se selló una de las bibliotecas más antiguas de la historia, oculta durante casi un milenio en China",
+     "link": "https://www.infobae.com/cultura/2026/12/25/cientificos-revelan-por-que-se-sello-una-de-las-bibliotecas-mas-antiguas-de-la-historia-oculta-durante-casi-un-milenio-en-china/",
+     "summary": "Un nuevo estudio sitúa entre los años 1002 y 1022 el cierre definitivo de la cámara hallada en las cuevas de Mogao, en la provincia china de Gansu, y atribuye la decisión a rituales vinculados al budismo",
+     "published": "2026-12-26T17:32+00:00",
+     "image": "https://www.infobae.com/resizer/v2/2I4QFVCJYZBLZF7S5ANYROCMSI.jpg?auth=7651eadc1115bc747deed220eccedf1b8d01dfdb9ee61fe292cce2abe9eeb689&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Estos son los resultados ganadores del Sorteo 1 de Super Once",
-     "link": "https://www.infobae.com/espana/2026/12/26/estos-son-los-resultados-ganadores-del-sorteo-1-de-super-once/",
-     "summary": "Juegos Once dio a conocer la combinación ganadora del sorteo 1 de las 10:00 horas",
-     "published": "2026-12-26T09:46+00:00",
-     "image": "https://www.infobae.com/resizer/v2/PPFHQD7ONZCW5DHK2KQEM5XRCY.jpg?auth=7563789ed01319b51c40432578d3fab16da6f51f84c84520b021889f1d38cf5f&smart=true&width=1920&height=1080"
+     "title": "Tula Rodríguez a su hija Valentina, que busca su primer trabajo: “Te quiero ver que te duelan los pies, quiero verte sufrir”",
+     "link": "https://www.infobae.com/peru/2026/12/26/tula-rodriguez-a-su-hija-valentina-que-busca-su-primer-trabajo-te-quiero-ver-que-te-duelan-los-pies-quiero-verte-sufrir/",
+     "summary": "En un video junto a la joven, la conductora analizó distintos empleos posibles y dejó un mensaje directo sobre el esfuerzo y el valor del dinero que generó amplio comentario en redes",
+     "published": "2026-12-26T17:31+00:00",
+     "image": "https://www.infobae.com/resizer/v2/GNDC4LFSHFHCZM3BP2DROFVE6M.jpg?auth=22f548af526723f3b2e307cc7a4a2b1b92d49b2374a09e35ad050f93b080ec46&smart=true&width=1920&height=1080"
     }
    ]
   },
@@ -1194,59 +1199,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "Estudo usa sons da respiração fora d'água para mapear pirarucus",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/estudo-usa-sons-da-respiracao-fora-dagua-para-mapear-pirarucus.shtml",
-     "summary": "Usando microfones estrategicamente posicionados na água, pesquisadores do Brasil e dos Estados Unidos conseguiram mapear com razoável grau de precisão as migrações e o cotidiano do mais famoso dos peixes gigantes…",
-     "published": "2026-12-26T09:00+00:00",
+     "title": "Veja quem são as vítimas do incêndio em lar de idosos em Santa Catarina",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/veja-quem-sao-as-vitimas-do-incendio-em-lar-de-idosos-em-santa-catarina.shtml",
+     "summary": "A Prefeitura de Porto Belo divulgou os nomes de sete vítimas do incêndio que atingiu a Casa de Repouso Lírio do Campo, em Santa Catarina , na noite desta sexta-feira (25). Ao todo, morreram 14 pessoas. Leia mais…",
+     "published": "2026-12-26T17:36+00:00",
      "image": ""
     },
     {
-     "title": "Ilhabela, em SP, fica sem praia 100% limpa pela primeira vez em sete anos",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/ilhabela-em-sp-fica-sem-praia-100-limpa-pela-primeira-vez-em-sete-anos.shtml",
-     "summary": "Nenhuma das 19 praias monitoradas semanalmente em Ilhabela , no litoral norte de São Paulo, esteve própria para os banhistas em todas as medições pela primeira vez desde 2019. Leia mais (12/26/2026 - 06h00)",
-     "published": "2026-12-26T09:00+00:00",
+     "title": "Justiça cobra explicações da EBC sobre show de Roger Waters na posse de Lula",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-cobra-explicacoes-da-ebc-sobre-show-de-roger-waters-na-posse-de-lula.shtml",
+     "summary": "A Justiça Federal de São Paulo determinou que a Empresa Brasil de Comunicação (EBC) preste esclarecimentos, em até 72 horas, sobre sua participação na organização e na transmissão da apresentação do músico Roger Waters…",
+     "published": "2026-12-26T17:28+00:00",
      "image": ""
     },
     {
-     "title": "Inteligência artificial pode agravar crise do clima, em vez de ajudar a contê-la",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/inteligencia-artificial-pode-agravar-crise-do-clima-em-vez-de-ajudar-a-conte-la.shtml",
-     "summary": "Por um breve período, o mundo do clima foi tomado pelo otimismo em relação à inteligência artificial . E se a IA pudesse ajudar a humanidade a fazer o que ela não conseguiu por conta própria: reduzir as emissões que…",
-     "published": "2026-12-26T08:00+00:00",
+     "title": "Radicais de esquerda têm direito de apostar contra PT, mas devem ser lidos à luz dessa aposta",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/radicais-de-esquerda-tem-direito-de-apostar-contra-pt-mas-devem-ser-lidos-a-luz-dessa-aposta.shtml",
+     "summary": "Pouco depois da vitória de Lula em outubro, duas brigas bastante interligadas envolveram a esquerda nas redes sociais: a reação ao ajuste fiscal e a mudança do grupo Revolução Solidária , liderado por Guilherme Boulos …",
+     "published": "2026-12-26T17:23+00:00",
      "image": ""
     },
     {
-     "title": "São Paulo pode atingir 37°C, novo recorde em sequência de dias mais quentes do ano, neste sábado (26)",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-atingir-37c-novo-recorde-em-sequencia-de-dias-mais-quentes-do-ano-neste-sabado-26.shtml",
-     "summary": "A massa de ar quente que cobre o Sudeste deve manter as temperaturas elevadas em São Paulo nos próximos dias, inclusive com chance de novos recordes de maior temperatura máxima do ano , segundo o CGE (Centro de…",
-     "published": "2026-12-26T08:00+00:00",
+     "title": "Lula diz que jornalista que criticou canal de Janones deve ser 'miliciano da comunicação'",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml",
+     "summary": "O presidente Lula ( PT ) voltou a atacar neste sábado (26) o jornalista que chamou de milícia digital o canal de WhatsApp \"Exército do Lula\", comandado pelo deputado federal André Janones ( Rede -MG). Além de…",
+     "published": "2026-12-26T17:17+00:00",
      "image": ""
     },
     {
-     "title": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml",
-     "summary": "Fortes inundações e deslizamentos de terra mataram pelo menos 17 pessoas no Equador , informaram autoridades do governo nesta sexta-feira (25), após chuvas associadas ao fenômeno climático El Niño . Leia mais…",
-     "published": "2026-12-26T07:09+00:00",
+     "title": "Veja diferenças entre a série 'Harry Potter e a Pedra Filosofal' e o filme de 2001",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/veja-diferencas-entre-a-serie-harry-potter-e-a-pedra-filosofal-e-o-filme-de-2001.shtml",
+     "summary": "A série \" Harry Potter e a Pedra Filosofal\" que estreou nesta sexta (25) fez mudanças em relação ao filme homônimo de 2001. Os dois primeiros capítulos da nova versão estão disponíveis na HBO Max . Leia mais (12/26/2026…",
+     "published": "2026-12-26T17:05+00:00",
      "image": ""
     },
     {
-     "title": "Conheça os melhores discos de 2026, segundo críticos e jornalistas da Folha",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/conheca-os-melhores-discos-de-2026-segundo-criticos-e-jornalistas-da-folha.shtml",
-     "summary": "O ano de 2026 na música foi marcado por discos pop no exterior, com destaque para Tinashe, Charli XCX , Madonna , Slayyyter e Olivia Rodrigo . No Brasil, tanto os sucessos quanto os preferidos da crítica ficaram…",
-     "published": "2026-12-26T07:00+00:00",
+     "title": "Fachin dá prazo para Mendonça se manifestar sobre troca de relator do caso Master",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml",
+     "summary": "O ministro Edson Fachin , presidente do STF (Supremo Tribunal Federal), determinou neste sábado (26) que o ministro André Mendonça , colega de corte, seja notificado sobre pedido da PGR (Procuradoria-Geral da República)…",
+     "published": "2026-12-26T16:54+00:00",
      "image": ""
     },
     {
-     "title": "Quais são os livros que conquistaram as celebridades em 2026",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/quais-sao-os-livros-que-conquistaram-as-celebridades-em-2026.shtml",
-     "summary": "Se ler mais está na sua lista de resoluções para 2027, os livros que fizeram companhia aos famosos neste ano podem servir de inspiração na hora de escolher os primeiros títulos. O F5 convidou celebridades brasileiras a…",
-     "published": "2026-12-26T07:00+00:00",
+     "title": "Motorista atira contra PMs após acidente na rodovia dos Imigrantes e foge para mata",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/motorista-atira-contra-pms-apos-acidente-na-rodovia-dos-imigrantes-e-foge-para-mata.shtml",
+     "summary": "Um motorista atirou contra policiais militares rodoviários após se envolver em um acidente de trânsito na rodovia dos Imigrantes , na região da Saúde, zona sul de São Paulo , na manhã deste sábado (26). Ele fugiu para…",
+     "published": "2026-12-26T16:15+00:00",
      "image": ""
     },
     {
-     "title": "Berço da Vasp em SP, Campo de Marte aposta em voos comerciais após 92 anos",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/berco-da-vasp-em-sp-campo-de-marte-aposta-em-voos-comerciais-apos-92-anos.shtml",
-     "summary": "Quando o turboélice azul e branco de nove lugares correr pela pista na manhã deste domingo (27), o aeroporto Campo de Marte, na zona norte de São Paulo , retomará os voos comerciais com venda de passagens, 92 anos…",
-     "published": "2026-12-26T07:00+00:00",
+     "title": "Estradas para o litoral de SP têm 26 km de lentidão neste sábado (26) após o Natal",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/estradas-para-o-litoral-de-sp-tem-26-km-de-lentidao-neste-sabado-26-apos-o-natal.shtml",
+     "summary": "Os motoristas que seguem em direção às praias do litoral paulista enfrentam ao menos 26 km de lentidão e congestionamento no sistema Anchieta-Imigrantes no início da tarde deste sábado (26), primeiro dia após o Natal…",
+     "published": "2026-12-26T16:12+00:00",
      "image": ""
     }
    ]
@@ -1259,60 +1264,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Morre Walmir Lima, baiano considerado um dos pioneiros na cultura sambista",
-     "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/morte-walmir-lima.ghtml",
-     "summary": "Morreu neste sábado (26) o cantor e compositor Walmir Lima, baiano considerado um dos pioneiros na cultura sambista. \"Perdi o grande amor da minha vida hoje no dia 26.12.26. Não tenho palavras! Eu te amo muito meu amor…",
-     "published": "2026-12-26T09:51+00:00",
-     "image": ""
+     "title": "Número de casas de repouso para idosos mais que dobra em cerca de uma década, apontam levantamentos",
+     "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/numero-de-casas-de-repouso-para-idosos-mais-que-dobra-em-cerca-de-uma-decada-apontam-levantamentos.ghtml",
+     "summary": "Incêndio mata 14 idosos em casa de repouso em Santa Catarina O número de casas de repouso e instituições de longa permanência para idosos (ILPIs) no Brasil mais que dobrou em cerca de uma década, segundo dados de…",
+     "published": "2026-12-26T17:36+00:00",
+     "image": "https://s2-g1.glbimg.com/NwkQw-lBUTo0R6MebCZg0i3NK9M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/s/JJBqj1SbukEAKLcQd2BQ/image-62-.png"
     },
     {
-     "title": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
-     "summary": "Soldados do Chade patrulham a vila de N'Gouboua, às margens do Lago Chade, em 5 de março de 2015. AP/Jerome Delay, Arquivo Um ataque do grupo extremista Boko Haram matou 56 soldados do Chade e deixou outros 145 feridos…",
-     "published": "2026-12-26T09:49+00:00",
-     "image": "https://s2-g1.glbimg.com/QhJx0fo5fVVSWEK5JK3lwr0fyXc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/s/jDOg7fRnyDpq0K1n68Rw/ap26360319236327.jpg"
+     "title": "Menino com autismo aprendeu a descer escada de casa no dia em que desapareceu em Manacapuru, diz avó",
+     "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/menino-com-autismo-aprendeu-a-descer-escada-de-casa-no-dia-em-que-desapareceu-em-manacapuru-diz-avo.ghtml",
+     "summary": "Menino de 7 anos com autismo desaparece na véspera de Natal e é encontrado a 1,5 km de casa no Amazonas Foto: Divulgação/CBMAM O menino Isaías Gohan, de 7 anos, que desapareceu na noite de Natal em Manacapuru, no…",
+     "published": "2026-12-26T17:34+00:00",
+     "image": "https://s2-g1.glbimg.com/OigUYE37rucd_jakSUb6Os6umUU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/d/fsW8cKQeCjWStGBfmWeQ/crianca-desaparecida.jpg"
     },
     {
-     "title": "Assista ao Bom Dia Sábado",
-     "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-     "summary": "",
-     "published": "2026-12-26T09:38+00:00",
-     "image": ""
+     "title": "VÍDEOS: Jornal do Almoço - SC de sábado, 26 de dezembro de 2026",
+     "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/26/videos-jornal-do-almoco-sc-de-sabado-26-de-dezembro-de-2026.ghtml",
+     "summary": "Assista aos vídeos das principais notícias de Santa Catarina.",
+     "published": "2026-12-26T17:34+00:00",
+     "image": "https://s2-g1.glbimg.com/TVIu00S14HxS2erLtbxMschyPW0=/s01.video.glbimg.com/deo/vi/61/49/15364961"
     },
     {
-     "title": "Empresário resgata vídeo da família em área que desapareceu sob as águas de lago de usina no TO; assista",
-     "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/26/empresario-resgata-video-da-familia-em-area-que-desapareceu-sob-as-aguas-de-lago-de-usina-no-to-assista.ghtml",
-     "summary": "Há 25 anos, lago de Palmas começava a transformar a paisagem da região O empresário Henrique Cardoso Fragata publicou em uma rede social um vídeo raro. O documento audiovisual, registrado há 25 anos, mostra a área do…",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://s2-g1.glbimg.com/xt04_2wsMKZPM7PeX9dLUs8tojk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/1/QEVnk7QXA0sD9AzafN8w/copia-de-modelo-foto-fundo-borrado-21-.png"
+     "title": "Um ano sem Mãe Carmen: Terreiro do Gantois encerra luto e inicia procedimentos de sucessão",
+     "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/um-ano-sem-mae-carmen-terreiro-do-gantois-encerra-luto.ghtml",
+     "summary": "Morre Mãe Carmen dos Gantois Reprodução/Redes Sociais A morte de Mãe Carmen de Oxaguian, ialorixá que comandou o Terreiro do Gantois, em Salvador, por mais de duas décadas, completa um ano neste sábado (26). A data será…",
+     "published": "2026-12-26T17:31+00:00",
+     "image": "https://s2-g1.glbimg.com/uFZ6B0Cs2A4BAGH2HXBcHNecq0E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/K/JXtvNuQweqgtPHOfoXzQ/whatsapp-image-2026-12-26-at-14.28.03-1-.jpg"
     },
     {
-     "title": "Justiça determina nova fiscalização urgente em navio retido no Brasil por dívida milionária",
-     "link": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/26/justica-determina-nova-fiscalizacao-urgente-em-navio-retido-no-brasil-por-divida-milionaria.ghtml",
-     "summary": "Tripulantes do navio Buenavista denunciam problemas e aguardam desembarque em Santos A Justiça do Trabalho de Santos, no litoral de São Paulo, determinou uma nova fiscalização a bordo do navio de cruzeiros Buenavista. A…",
-     "published": "2026-12-26T09:23+00:00",
-     "image": "https://s2-g1.glbimg.com/fBScQu0QfR4yQOsNtk1tovk8qd0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/n/EMAyASSc6jTSiiB5kRHg/desembarque-navio-1-.jpg"
+     "title": "Campanha de Natal arrecada mais de 900 brinquedos para doação em Petrópolis",
+     "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/26/campanha-de-natal-arrecada-mais-de-900-brinquedos-para-doacao-em-petropolis.ghtml",
+     "summary": "Petrópolis Divulgação Mais de 900 brinquedos foram arrecadados em uma campanha de Natal que mobilizou moradores e visitantes de Petrópolis, na Região Serrana do Rio. As doações beneficiaram 918 pessoas atendidas por…",
+     "published": "2026-12-26T17:28+00:00",
+     "image": "https://s2-g1.glbimg.com/tzKHwBQj0bIH6wS5vWIvN7pMe1g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/B/Msc9aoRm6g9FSDdi15Rg/brinquedos-petro.png"
     },
     {
-     "title": "Bebê nasce em ambulância do Samu na manhã de Natal no litoral de SP",
-     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/bebe-nasce-em-ambulancia-do-samu-na-manha-de-natal-no-litoral-de-sp.ghtml",
-     "summary": "Mãe dá à luz bebê dentro de ambulância do Samu na manhã de Natal em Mongaguá (SP) Divulgação/Samu Um bebê nasceu em uma ambulância do Serviço de Atendimento Móvel de Urgência (Samu) nas primeiras horas da manhã de…",
-     "published": "2026-12-26T09:22+00:00",
-     "image": "https://s2-g1.glbimg.com/v70Htq8h8pSbykVw-YwP8SgcsGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/b/r4AhQjQGSBOWatWfD4Pg/colagem-1798222153859.jpg"
+     "title": "Duas pessoas morrem e três ficam feridas em capotamento de carro na MG-308",
+     "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/26/duas-pessoas-morrem-e-tres-ficam-feridas-em-capotamento-de-carro-na-mg-308.ghtml",
+     "summary": "Carro capotou na MG-308 Corpo de Bombeiros/Divulgação Duas pessoas morreram e outras três ficaram feridas em um acidente na MG-308, nesta sexta-feira (25), no trecho entre Capelinha e Turmalina, no Vale do…",
+     "published": "2026-12-26T17:22+00:00",
+     "image": "https://s2-g1.glbimg.com/Pg-D8nA4feokiK_ivqZ00_GhvUY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/9YNMwzQNGb5KkRD6OhCg/acidentecapelinha.jpeg"
     },
     {
-     "title": "Pai e hipertenso: quem era Ronaldo, turista espancado até a morte por um grupo no litoral de SP",
-     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/pai-e-hipertenso-quem-era-ronaldo-turista-espancado-ate-a-morte-por-um-grupo-no-litoral-de-sp.ghtml",
-     "summary": "Turista morre após ser espancado por grupo em orla do litoral de SP Ronaldo do Prado Silva, o homem de 50 anos que morreu após ser espancado por um grupo na orla de Guarujá, no litoral de São Paulo, fazia tratamento…",
-     "published": "2026-12-26T09:22+00:00",
-     "image": "https://s2-g1.glbimg.com/dlV156xNJ4nKLtDOWztrKEv9wsE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/l/tmwx4ASxGStFQFjYxFsA/edig1-2026-12-25t183511.192.png"
+     "title": "Motorista perde o controle da direção, bate em carro e invade restaurante no Tocantins",
+     "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/26/motorista-perde-o-controle-da-direcao-bate-em-carro-e-invade-restaurante-no-tocantins.ghtml",
+     "summary": "Motorista perde controle de carro e invade restaurante em Gurupi Um motorista perdeu o controle da direção do carro, bateu em outro veículo e acabou invadindo um restaurante, na manhã deste sábado (26), em Gurupi, no…",
+     "published": "2026-12-26T17:06+00:00",
+     "image": "https://s2-g1.glbimg.com/m8giu1-KGSZD9sBS_sS6xSzInk0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/W/q9HnaRQpK0fiy8wVnkpA/whatsapp-image-2026-12-26-at-13.09.28.jpeg"
     },
     {
-     "title": "Focos de calor em Roraima caíram mais de 40% em dezembro, segundo Inpe",
-     "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/focos-de-calor-em-roraima-cairam-mais-de-40percent-em-dezembro-segundo-inpe.ghtml",
-     "summary": "Fogo em floresta no município de Amajari, em Roraima Oseias Martins/Rede Amazônica Roraima registrou 306 focos de calor entre 1º e 24 de dezembro de 2026, segundo dados do Programa Queimadas do Instituto Nacional de…",
-     "published": "2026-12-26T09:00+00:00",
-     "image": "https://s2-g1.glbimg.com/uyKXL1hWfXsXCKV4jVZcV1eKIqQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/R/0/3Jp9DjRI6sM6QsE7PsJg/fogo-em-roraima-3-.jpg"
+     "title": "Vídeo mostra força de enxurrada arrancando asfalto durante temporal em Bauru",
+     "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/26/video-mostra-forca-de-enxurrada-arrancando-asfalto-durante-temporal-em-bauru.ghtml",
+     "summary": "Câmera de segurança registra enxurrada arrancando asfalto no interior de SP Um vídeo de câmera de segurança registrou a força da enxurrada durante o temporal com granizo que atingiu Bauru (SP) na tarde de sexta-feira…",
+     "published": "2026-12-26T17:03+00:00",
+     "image": "https://s2-g1.glbimg.com/siJkU_2jmdptCHGixEsbtJAM4AQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/R/ltsGudQWO3lDjGD6nbCw/novo-projeto.png"
     }
    ]
   },
@@ -1324,6 +1329,27 @@
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
     {
+     "title": "Milícia iraquiana alerta moradores para que se afastem da embaixada dos EUA em Bagdá",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/milicia-iraquiana-alerta-moradores-para-que-se-afastem-da-embaixada-dos-eua-em-bagda.shtml",
+     "summary": "A milícia iraquiana Kataib Hezbollah, fortemente armada, alertou neste sábado (26) as pessoas que vivem perto da embaixada dos Estados Unidos em Bagdá para que se afastem e ameaçou parceiros comerciais do…",
+     "published": "2026-12-26T14:39+00:00",
+     "image": ""
+    },
+    {
+     "title": "Navio de guerra dos EUA é avistado na costa de Cuba em meio a temor de ação militar",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
+     "summary": "O navio de guerra da Marinha dos Estados Unidos Hershel \"Woody\" Williams foi avistado na véspera de Natal na costa de Cuba por passageiros de um navio de cruzeiro, em meio ao temor de um possível ataque militar…",
+     "published": "2026-12-26T14:18+00:00",
+     "image": ""
+    },
+    {
+     "title": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/servia-escolhe-presidente-apos-tragedia-em-fabrica-buscando-equilibrio-entre-moscou-e-bruxelas.shtml",
+     "summary": "Em uma data exótica para padrões ocidentais e sob o impacto de uma tragédia nacional, a Sérvia volta às urnas neste domingo (27) para eleger um presidente. O professor de química Radomir Saicic, candidato do movimento…",
+     "published": "2026-12-26T13:15+00:00",
+     "image": ""
+    },
+    {
      "title": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml",
      "summary": "Fortes inundações e deslizamentos de terra mataram pelo menos 17 pessoas no Equador , informaram autoridades do governo nesta sexta-feira (25), após chuvas associadas ao fenômeno climático El Niño . Leia mais…",
@@ -1333,7 +1359,7 @@
     {
      "title": "Três anos depois, a vida nos lugares que se tornaram símbolos dos ataques do Hamas",
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/redesocial/2026/12/tres-anos-depois-a-vida-nos-lugares-que-se-tornaram-simbolos-dos-ataques-do-hamas.shtml",
-     "summary": "\"Aqui era a grande pista de dança\", aponta Mazal Tazazo, 36, na direção onde foi montado o palco principal do Festival Nova, perto do kibutz Re'im, no sul de Israel . \"Só havia árvores e areia. Tudo o que se vê agora …",
+     "summary": "\"Aqui era a grande pista de dança\", aponta Mazal Tazazo, 36, na direção de onde foi montado o palco principal do Festival Nova, perto do kibutz Re'im, no sul de Israel . \"Só havia árvores e areia. Tudo o que se vê agora…",
      "published": "2026-12-26T07:00+00:00",
      "image": ""
     },
@@ -1356,27 +1382,6 @@
      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-nova-york-cita-judeus-de-recife-em-plano-de-combate-ao-antissemitismo.shtml",
      "summary": "Quase 400 anos após um grupo de judeus fugirem de Recife para a América do Norte, a prefeitura de Nova York resgatou essa jornada para anunciar o primeiro plano municipal de combate ao antissemitismo. Leia mais…",
      "published": "2026-12-26T02:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Mamdani começa transformação de Nova York em 1º ano como prefeito",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mamdani-comeca-transformacao-de-nova-york-em-1o-ano-como-prefeito.shtml",
-     "summary": "Zohran Mamdani , 35, o prefeito mais jovem e o primeiro socialista democrata a governar a cidade de Nova York , completa um ano no cargo em uma busca incessante para provar que sua corrente política é sim capaz de…",
-     "published": "2026-12-26T02:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
-     "summary": "A Rússia atacou Kiev, a capital da Ucrânia , com mísseis balísticos horas após o fim da trégua de Natal entre os dois países, mediada pelos Estados Unidos e que vigorou na quinta (24) e sexta-feira (25). O breve…",
-     "published": "2026-12-25T21:23+00:00",
-     "image": ""
-    },
-    {
-     "title": "Governo brasileiro encerra impasse e fecha compra de armas de Israel após derrota eleitoral de Netanyahu",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-brasileiro-encerra-impasse-e-fecha-compra-de-armas-de-israel-apos-derrota-eleitoral-de-netanyahu.shtml",
-     "summary": "O governo brasileiro assinou a compra de dois obuseiros da empresa israelense Elbit Systems quatro dias depois de Binyamin Netanyahu perder o cargo de primeiro-ministro do país do Oriente Médio -ele foi substituído por…",
-     "published": "2026-12-25T20:22+00:00",
      "image": ""
     }
    ]
@@ -1454,60 +1459,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "TV lawyer loses bid for $14 million more in Survivor earnings, owes $4.5 million in fees",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-tv-lawyer-who-signed-a-deal-for-35-of-a-producers-survivor-earnings-received-1-877-million-then-sued-claiming-he-was-owed-14-million-more-judges-have-upheld-a-4-5-million-fees-and-costs-award-against-him/articleshow/137017854.cms",
-     "summary": "Britton received $1.877 million under a deal granting him 35 percent of earnings from Survivor producer Conrad Riggs. He later sought $14 million, launching a fourteen-year dispute through appeals. California's…",
-     "published": "2026-12-26T09:36+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137017973,imgsize-110931.cms"
+     "title": "Scottish tenant farmer loses battle to stay on farm after 'inclusive' made lease one day too long",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-farm-tenants-lease-was-meant-to-run-until-2034-but-one-word-made-it-a-day-longer-than-20-years-so-it-needed-registering-it-never-was-and-judges-have-ruled-that-the-new-owners-can-remove-her-from-the-land/articleshow/137067060.cms",
+     "summary": "A Scottish court ruled that an unregistered farm tenancy did not bind the land’s new owners. By counting its inclusive end date, the lease lasted twenty years and one day, requiring registration. The tenancy began in…",
+     "published": "2026-12-26T16:52+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137067351,imgsize-1960356.cms"
     },
     {
-     "title": "British Columbia approves C$66M settlement over discriminatory pregnancy alerts",
-     "link": "https://timesofindia.indiatimes.com/world/canada/indigenous-women-were-disproportionately-affected-by-british-columbias-practice-of-alerting-hospitals-about-pregnant-women-a-judge-has-approved-a-c66-million-settlement-with-extra-compensation-for-indigenous-claimants/articleshow/137026988.cms",
-     "summary": "British Columbia’s Supreme Court has approved a C$66 million settlement concerning birth alerts, which warned hospitals about pregnancies deemed at risk of future child-welfare involvement. Claimants said the alerts…",
-     "published": "2026-12-26T09:34+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137027046,imgsize-905584.cms"
-    },
-    {
-     "title": "Ozone Recovery Remains On Track: Hole reached 27.3 million sq km; shallow depletion persists",
-     "link": "https://timesofindia.indiatimes.com/science/earth/this-years-ozone-hole-over-antarctica-grew-to-27-3-million-square-kilometres-one-of-the-largest-in-48-years-and-about-31-above-average-but-scientists-say-the-ozone-layers-long-term-recovery-is-still-on-track/articleshow/137002262.cms",
-     "summary": "September 2026 saw Antarctica’s ozone hole reach 27.3 million square kilometres, among the largest recorded. A persistent polar vortex kept the stratosphere cold, encouraging ozone loss and extending the season. But…",
-     "published": "2026-12-26T09:32+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137002420,imgsize-1411317.cms"
-    },
-    {
-     "title": "5.1-magnitude earthquake hits China's Yunjin",
-     "link": "https://timesofindia.indiatimes.com/world/china/5-1-magnitude-earthquake-hits-china/articleshow/137058295.cms",
+     "title": "Baby born mid-air on flight to Paris gets free airline tickets for 25 years; plane flew with 361 passengers, landed with 362",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/baby-born-mid-air-on-flight-to-paris-gets-free-airline-tickets-for-25-years-plane-flew-with-361-passengers-landed-with-362/articleshow/137067078.cms",
      "summary": "",
-     "published": "2026-12-26T09:26+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137058390,imgsize-80282.cms"
+     "published": "2026-12-26T16:45+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137067220,imgsize-41726.cms"
     },
     {
-     "title": "New Jersey teenager's ice cream game secures major retail rollout",
-     "link": "https://timesofindia.indiatimes.com/world/us/meet-persy-arcement-the-new-jersey-girl-who-invented-an-ice-cream-themed-board-game-at-the-age-of-8-during-the-pandemic-at-15-her-creation-is-being-rolled-out-to-2100-target-stores-across-the-us/articleshow/137034620.cms",
-     "summary": "A board game created by New Jersey teenager Persy Arcement during the pandemic is set to reach 2,100 Target stores across the US. Drizzle, which began as a homemade project when she was eight, has since secured a…",
-     "published": "2026-12-26T08:27+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137034908,imgsize-118784.cms"
-    },
-    {
-     "title": "Five minutes with AI made 29% of Americans abandon a false belief; study finds chatbot was even more persuasive when people thought it was a human expert, raising concerns about AI's growing influence",
-     "link": "https://timesofindia.indiatimes.com/science/discovery/in-a-study-of-1730-americans-a-five-minute-conversation-with-an-ai-chatbot-made-29-of-people-abandon-a-false-belief-they-held-and-the-same-chatbot-was-even-more-persuasive-when-people-were-told-it-was-a-human-expert/articleshow/137054588.cms",
+     "title": "South Korean scientists 3D-print spheres that collect seven times more water from fog; new design could offer a way to tackle water scarcity",
+     "link": "https://timesofindia.indiatimes.com/science/discovery/scientists-in-south-korea-3d-printed-spheres-and-cylinders-with-areas-that-attract-and-repel-water-when-they-placed-them-in-simulated-fog-the-curved-designs-collected-roughly-seven-times-as-much-water-as-a-flat-one/articleshow/137034408.cms",
      "summary": "",
-     "published": "2026-12-26T08:26+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137055081,imgsize-1036243.cms"
+     "published": "2026-12-26T16:45+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137035216,imgsize-112208.cms"
     },
     {
-     "title": "California man married same woman twice; after his death, daughter and wife split house 50-50",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-california-man-married-the-same-woman-twice-but-she-was-still-legally-married-to-someone-else-both-times-after-his-death-judges-have-upheld-a-50-50-split-of-his-house-between-her-and-his-daughter/articleshow/137015313.cms",
-     "summary": "California’s appeals court affirmed a ruling that Frank Hernandez’s wife, Kelly, and daughter, Jasso, each own half of his Modesto home. Kelly’s marriages to Frank were invalid because her prior marriage to Manuel…",
-     "published": "2026-12-26T07:40+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137015568,imgsize-1262939.cms"
+     "title": "Scottish homeowner loses appeal over £192,411 renovation contracts after court upholds cancellation",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-couple-told-a-home-renovation-firm-at-a-meeting-that-they-no-longer-wanted-work-worth-192411-the-husband-later-argued-that-this-was-not-a-valid-cancellation-but-appeals-judges-have-ruled-against-him/articleshow/137066800.cms",
+     "summary": "Scotland’s Sheriff Appeal Court dismissed Noble’s appeal, concluding that he and his wife had agreed to cancel four renovation contracts with Thistle Windows and Conservatories. The court upheld a 15% cancellation fee…",
+     "published": "2026-12-26T16:29+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137066995,imgsize-1776033.cms"
     },
     {
-     "title": "Nigerian billionaire Adebayo Ogunlesi is still searching for the Harvard employee who accepted his late application 50 years ago; here's why",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/nigerian-billionaire-adebayo-ogunlesi-is-still-searching-for-the-harvard-employee-who-accepted-his-late-application-50-years-ago-he-went-on-to-build-a-billion-dollar-career-and-co-found-a-firm-bought-for-12-5-billion/articleshow/137054214.cms",
+     "title": "Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina",
+     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms",
+     "summary": "A fire killed 14 people and injured eight at a retirement home in southern Brazil. The fire broke out Friday evening at Lírio do Campo in Porto Belo, Santa Catarina. Officials said many residents had limited mobility…",
+     "published": "2026-12-26T16:07+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137066381,imgsize-690548.cms"
+    },
+    {
+     "title": "Scottish father’s diary of sons’ overnight stays helps him win £5,566 child maintenance refund",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-father-kept-a-diary-of-the-nights-his-sons-stayed-with-him-after-his-requests-to-stop-child-maintenance-were-rejected-a-tribunal-later-agreed-and-a-judge-has-now-ordered-his-former-partner-to-repay-5566/articleshow/137065858.cms",
+     "summary": "Scottish father Murray Hunter secured a court order requiring his former partner Victoria Rafter to repay £5,566.88. A tribunal had ruled Hunter was not a non-resident parent from November 2020, ending his maintenance…",
+     "published": "2026-12-26T15:42+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137066144,imgsize-1356678.cms"
+    },
+    {
+     "title": "Will you move to India with me? Massachusetts woman asked her 13-year-old daughter hours before she was killed by husband",
+     "link": "https://timesofindia.indiatimes.com/world/us/will-you-move-to-india-with-me-massachusetts-woman-asked-her-13-year-old-daughter-on-monday-morning-by-next-morning-avnikaben-was-dead-chilling-new-details-emerge-in-mansfield-murder-case/articleshow/137065801.cms",
      "summary": "",
-     "published": "2026-12-26T07:39+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137054265,imgsize-448901.cms"
+     "published": "2026-12-26T15:29+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137065880,imgsize-41254.cms"
+    },
+    {
+     "title": "Louisiana woman lost gifted house over unpaid taxes; court revives challenge after $530 bill",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-given-a-house-in-2015-but-lost-it-over-unpaid-tax-a-clerk-quoted-her-530-17-to-get-it-back-and-she-never-paid-the-towns-bill-yet-judges-have-now-given-her-another-chance-in-court/articleshow/137065650.cms",
+     "summary": "After receiving the property in 2015, Hubert lost it in tax proceedings tied to unpaid property taxes. She argued the sale was invalid because she never received the notices required before ownership changed. Although…",
+     "published": "2026-12-26T15:16+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137065705,imgsize-350846.cms"
     }
    ]
   },
@@ -1519,60 +1524,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "Hong Kong woman, 20, loses HK$130,000 worth of valuables in suspected burglary",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary",
-     "summary": "A 20-year-old Hong Kong woman has reported the loss of valuables worth HK$130,000 (US$16,583) in a suspected burglary, after finding her front door forced open. Police received a report at 10.18pm on Friday from the…",
-     "published": "2026-12-26T09:30+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/3383a59d-1a83-4870-9c65-539ff241be0f_c5949040.jpg?itok=UN8nzdkD&v=1798277362"
+     "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+     "summary": "Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions…",
+     "published": "2026-12-26T17:21+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/9cf03b0b-4a0d-41cd-a58f-edc69d9f5a5d_d6dddb09.jpg?itok=aKXuGkPb&v=1798305616"
     },
     {
-     "title": "Hong Kong issues frost warning on higher ground, inland New Territories on Sunday",
-     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-     "summary": "The Hong Kong Observatory has warned of ground frost on Sunday morning on high ground or inland in the New Territories, with temperatures expected to drop further to as low as 5 degrees Celsius (41 Fahrenheit). The…",
-     "published": "2026-12-26T08:04+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/6caf17b8-1521-4119-91a9-2abb0a759e81_24ee3394.jpg?itok=K5oEH3GM&v=1798271648"
+     "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
+     "link": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
+     "summary": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-honoured Boxing Day tradition whose days may be numbered. Participants say the centuries-old sport…",
+     "published": "2026-12-26T16:59+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/5238858a-faec-4cc1-aa97-f4fbcd33c3cf_77dd389a.jpg?itok=bhM50MMa&v=1798303977"
     },
     {
-     "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
-     "link": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
-     "summary": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to…",
-     "published": "2026-12-26T08:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/8881db9b-fed1-4d39-9197-216019a29ba4_20884b67.jpg?itok=3U-RiWL9&v=1797489420"
+     "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+     "summary": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally…",
+     "published": "2026-12-26T15:32+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/e4a33324-0603-4ef1-b04e-078cf0310e9b_8f6ab47d.jpg?itok=dw0YAroI&v=1798299141"
     },
     {
-     "title": "Force-pitality: mainland Chinese tourist loses valuables, spends night at police station",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3379395/force-pitality-mainland-chinese-tourist-loses-valuables-spends-night-police-station",
-     "summary": "A teenager visiting Hong Kong from mainland China found herself unexpectedly having to stay overnight at a police station on Christmas Eve after she allegedly left her valuables and identity documents in a taxi, the…",
-     "published": "2026-12-26T07:58+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/87fbeace-4d49-4c58-bbff-596fd2b3de19_9d4f4582.jpg?itok=Pmmdi1HA&v=1798271929"
+     "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+     "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+     "summary": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time…",
+     "published": "2026-12-26T15:25+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/aa9942df-d5d8-44a0-b182-6f23c1fcd944_9f78ec26.jpg?itok=grEAsPBQ&v=1798298747"
     },
     {
-     "title": "How a ground robot helps Ukraine evacuate civilians from frontline village",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village",
-     "summary": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village…",
-     "published": "2026-12-26T07:40+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/bee23999-4ceb-4331-9073-372bfc1f4b03_80a7a031.jpg?itok=sksSGH_j&v=1798269355"
+     "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+     "link": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
+     "summary": "Thailand’s prime minister has visited Hong Kong’s Che Kung Temple during a private Christmas trip to the city. A video circulating on social media shows Anutin Charnvirakul holding a giant incense stick to pay his…",
+     "published": "2026-12-26T14:42+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/848e5f5d-dd11-47b5-a4f0-4186712d521e_42dfa136.jpg?itok=hIB6iMxd&v=1798295349"
     },
     {
-     "title": "Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting",
-     "link": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting",
-     "summary": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting. The session – often called the…",
-     "published": "2026-12-26T07:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/2b7ff232-c2c1-4a7b-89fe-1127ff6162e2_882fae81.jpg?itok=oEsddQmW&v=1798267342"
+     "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
+     "summary": "A 3-year-old boy died on Saturday after being found in a drainage ditch during a kindergarten trip to play in the snow in Niigata Prefecture, police said. Kindergarten staff called police at around noon, saying that…",
+     "published": "2026-12-26T14:11+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/ebfea0d2-f5a7-44bf-acb7-11d9384aa080_82bc23fa.jpg?itok=tiL9_pA4&v=1798294289"
     },
     {
-     "title": "Malaysia’s Sarawak now offers free university education, but can it stem the brain drain?",
-     "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain",
-     "summary": "When Richard Lao left Malaysia’s Sarawak at age 19 to study in Singapore, the subsidies that helped pay for his degree came with a condition: he had to work in the city state for three years after graduating. By the…",
-     "published": "2026-12-26T07:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/45df7498-697a-44f2-8082-e0d936b831a1_8317f532.jpg?itok=WTQ9-5aS&v=1798184323"
+     "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+     "summary": "The year 2026 opened with cautious optimism for US-China relations. After more than a decade of tensions, Washington and Beijing anticipated a series of leader-level meetings. By year’s end, Donald Trump and Xi Jinping…",
+     "published": "2026-12-26T14:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cb7bbdb7-4095-41cf-bee9-77023ee749ae_3a582531.jpg?itok=8uXg8GbK&v=1798269744"
     },
     {
-     "title": "Japan lawmakers visit execution chamber amid lack of debate on death penalty",
-     "link": "https://www.scmp.com/news/asia/east-asia/article/3379386/japan-lawmakers-visit-execution-chamber-amid-lack-debate-death-penalty",
-     "summary": "A group of Japanese lawmakers recently visited an execution chamber at a detention facility in Tokyo, marking the first such inspection in more than a decade by a House of Representatives committee dealing with judicial…",
-     "published": "2026-12-26T06:25+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/81dec3d4-a681-4e6c-8f4a-1d2934d03d4a_bfcf58de.jpg?itok=8JCQmccN&v=1798266317"
+     "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+     "link": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+     "summary": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed and diverted. More than 100 flights in Japan were cancelled on Saturday as the country…",
+     "published": "2026-12-26T13:04+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/a77606ae-aaae-4d56-8637-50622837a156_676792c5.jpg?itok=9sEXuTWs&v=1798290256"
     }
    ]
   },
@@ -1584,6 +1589,41 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
+     "title": "Eight of the best podcasts to listen to this summer",
+     "link": "https://www.abc.net.au/news/2026-12-27/best-podcasts-2026-blood-memory-book-club-dead-cant-sue/107504170",
+     "summary": "Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.",
+     "published": "2026-12-26T17:30+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/9342b5eaa2358e8198472806c9af11e2?impolicy=wcms_crop_resize&cropH=637&cropW=1131&xPos=0&yPos=161&width=862&height=485"
+    },
+    {
+     "title": "Advice from a 'letter midwife' on writing life's five essential letters",
+     "link": "https://www.abc.net.au/news/2026-12-27/the-five-essential-letters-of-your-life/107469672",
+     "summary": "We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than…",
+     "published": "2026-12-26T17:30+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/093dc4d0b65c3491c46500a9460dcff0?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=100&width=862&height=485"
+    },
+    {
+     "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+     "link": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+     "summary": "The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.",
+     "published": "2026-12-26T12:09+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/3a5b98204a8bc053bcd09ef217cba8f3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=179&width=862&height=485"
+    },
+    {
+     "title": "Sixers fielder left bloodied in 'nasty' BBL match collision",
+     "link": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
+     "summary": "Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.",
+     "published": "2026-12-26T11:22+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/81a319084bcf16e9730a8fd72f2bb32a?impolicy=wcms_crop_resize&cropH=1700&cropW=3023&xPos=0&yPos=157&width=862&height=485"
+    },
+    {
+     "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+     "link": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+     "summary": "One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.",
+     "published": "2026-12-26T10:56+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/c6c96624a9c9257044a5eec0f854262d?impolicy=wcms_crop_resize&cropH=1643&cropW=2920&xPos=0&yPos=152&width=862&height=485"
+    },
+    {
      "title": "Telstra services being restored after mobile user issue",
      "link": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
      "summary": "As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.",
@@ -1591,9 +1631,9 @@
      "image": "https://live-production.wcms.abc-cdn.net.au/375069a27810c650ef671b61736b7a57?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
     },
     {
-     "title": "Police recover body after car driven over the edge of Darwin wharf",
+     "title": "Police recover body after car drives over Darwin wharf",
      "link": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216",
-     "summary": "Northern Territory Police have recovered a body in Darwin Harbour after a car was driven off the edge of a popular wharf near the city centre.",
+     "summary": "Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.",
      "published": "2026-12-26T08:21+00:00",
      "image": "https://live-production.wcms.abc-cdn.net.au/1213b411ee6a324d42b3ceda5579804f?impolicy=wcms_crop_resize&cropH=759&cropW=1350&xPos=0&yPos=520&width=862&height=485"
     },
@@ -1603,41 +1643,6 @@
      "summary": "Pope Leo laments the \"darkness\" of the world's wars, urges people to \"wake up\" to human suffering and sounds the alarm about AI in his Christmas Day addresses.",
      "published": "2026-12-26T07:43+00:00",
      "image": "https://live-production.wcms.abc-cdn.net.au/e1d69638eac77afca00c8069d158e17b?impolicy=wcms_crop_resize&cropH=852&cropW=1515&xPos=0&yPos=103&width=862&height=485"
-    },
-    {
-     "title": "Boxing Day rain saves Australia from another probing batting exam",
-     "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
-     "summary": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
-     "published": "2026-12-26T07:06+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/af4b18c222b75a7d34e90a1cc3bc891b?impolicy=wcms_crop_resize&cropH=1178&cropW=2094&xPos=0&yPos=198&width=862&height=485"
-    },
-    {
-     "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
-     "link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
-     "summary": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.",
-     "published": "2026-12-26T06:36+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/f5325ab4f7412ecbab55dbc3be80f91e?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=10&width=862&height=485"
-    },
-    {
-     "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
-     "link": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
-     "summary": "An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.",
-     "published": "2026-12-26T06:31+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/5fd29053358153d95002805aac51b2be?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=237&width=862&height=485"
-    },
-    {
-     "title": "Electrolux says credit card-skimming code affected websites since September",
-     "link": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
-     "summary": "Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.",
-     "published": "2026-12-26T05:45+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/a42a2f0aa4e82f8299db290c8dd84286?impolicy=wcms_crop_resize&cropH=867&cropW=1542&xPos=607&yPos=112&width=862&height=485"
-    },
-    {
-     "title": "Melbourne to Hobart yacht race course re-routed",
-     "link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050",
-     "summary": "Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.",
-     "published": "2026-12-26T05:32+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/b4866280b9f0417126a5ed4194606208?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=671&width=862&height=485"
     }
    ]
   },
@@ -1649,59 +1654,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
-     "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-     "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-     "published": "2026-12-26T09:48+00:00",
+     "title": "Peruvians fight on Christmas Day to settle disputes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+     "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+     "published": "2026-12-26T17:24+00:00",
      "image": ""
     },
     {
-     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-     "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-     "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-     "published": "2026-12-26T09:35+00:00",
+     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+     "summary": "",
+     "published": "2026-12-26T17:05+00:00",
      "image": ""
     },
     {
-     "title": "Chad says 56 soldiers killed in Boko Haram attack",
-     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-     "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-     "published": "2026-12-26T09:08+00:00",
+     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+     "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+     "published": "2026-12-26T16:55+00:00",
      "image": ""
     },
     {
-     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-     "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
-     "published": "2026-12-26T08:46+00:00",
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+     "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+     "published": "2026-12-26T16:39+00:00",
      "image": ""
     },
     {
-     "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-     "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-     "published": "2026-12-26T07:55+00:00",
+     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+     "summary": "",
+     "published": "2026-12-26T15:46+00:00",
      "image": ""
     },
     {
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
-     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-     "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-     "published": "2026-12-26T07:30+00:00",
+     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+     "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+     "published": "2026-12-26T15:43+00:00",
      "image": ""
     },
     {
-     "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-     "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-     "published": "2026-12-26T07:22+00:00",
+     "title": "Hezbollah supporters block Beirut airport road as protests resume",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+     "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+     "published": "2026-12-26T15:42+00:00",
      "image": ""
     },
     {
-     "title": "What the Middle East needs in 2027",
-     "link": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-     "summary": "The region needs states that protect their people, not governments that prioritise their own survival.",
-     "published": "2026-12-26T07:06+00:00",
+     "title": "Ukrainian war widow joins border guards after husband’s death",
+     "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+     "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+     "published": "2026-12-26T15:27+00:00",
      "image": ""
     }
    ]
