@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:15+00:00",
+ "updated": "2026-12-29T23:36+00:00",
  "regions": [
   {
    "id": "mundo",
@@ -33,15 +33,15 @@
  "trending": [
   {
    "topic": "Cuba",
-   "sources": 18,
+   "sources": 15,
    "examples": [
     {
-     "title": "How the rivalry between the US and Cuba began",
-     "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News"
     },
     {
-     "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
      "source": "The Guardian"
     },
@@ -51,122 +51,143 @@
      "source": "NPR"
     },
     {
-     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-     "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
      "source": "Deutsche Welle"
-    }
-   ]
-  },
-  {
-   "topic": "EUA",
-   "sources": 11,
-   "examples": [
-    {
-     "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-     "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
-    },
-    {
-     "title": "US strikes on Havana: What prompted the attack and why now?",
-     "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-     "source": "France 24"
     }
    ]
   },
   {
    "topic": "Trump",
-   "sources": 10,
+   "sources": 12,
    "examples": [
     {
-     "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+     "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
      "source": "The Guardian"
     },
     {
-     "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "source": "NPR"
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle"
+    },
+    {
+     "title": "Trump plans to ban money transfers from the US to Somalia",
+     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+     "source": "France 24"
     },
     {
      "title": "Bombardements américains à Cuba : « Donald Trump, frustré de l’enlisement en Iran, avait envie d’un coup d’éclat pour entretenir sa marque »",
      "link": "https://www.lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html",
      "source": "Le Monde"
+    }
+   ]
+  },
+  {
+   "topic": "EUA",
+   "sources": 6,
+   "examples": [
+    {
+     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
     },
     {
-     "title": "Trump asegura que Irán “está desesperado por llegar a un acuerdo” en plena crisis con Cuba",
-     "link": "https://www.lavanguardia.com/internacional/20261229/11718962/trump-asegura-iran-esta-desesperado-llegar-acuerdo-plena-crisis-cuba.html",
-     "source": "La Vanguardia"
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Trump plans to ban money transfers from the US to Somalia",
+     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+     "source": "France 24"
+    },
+    {
+     "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+     "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+     "source": "Euronews"
     }
    ]
   },
   {
    "topic": "China",
-   "sources": 9,
+   "sources": 5,
    "examples": [
     {
-     "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-     "source": "The Guardian"
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
     },
     {
-     "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
      "source": "NPR"
     },
     {
-     "title": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
-     "link": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html",
-     "source": "Le Monde"
+     "title": "Yanina Latorre reveló el consejo que Karina Mazzocco le dio a la China Ansa mientras atravesaba una crisis matrimonial",
+     "link": "https://www.infobae.com/teleshow/2026/12/29/yanina-latorre-revelo-el-consejo-que-karina-mazzocco-le-dio-a-la-china-ansa-mientras-atravesaba-una-crisis-matrimonial/",
+     "source": "Infobae"
     },
     {
-     "title": "La fascinante historia de los contactos entre la Antigua Roma y China a través de la Ruta de la Seda",
-     "link": "https://www.eldiario.es/spin/fascinante-historia-contactos-antigua-roma-china-traves-ruta-seda-pm_1_13764087.html",
-     "source": "elDiario.es"
+     "title": "Chinese imperial bird paintings found in UK homes fetch £780,480 at auction",
+     "link": "https://timesofindia.indiatimes.com/world/uk/chinese-imperial-bird-paintings-hung-in-uk-family-homes-for-decades-without-anyone-realising-their-true-worth-a-chance-discovery-led-to-a-780480-auction-sale/articleshow/137139361.cms",
+     "source": "Times of India"
     }
    ]
   },
   {
-   "topic": "Rússia",
-   "sources": 9,
+   "topic": "Havana",
+   "sources": 5,
    "examples": [
     {
-     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
      "source": "The Guardian"
     },
     {
-     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+     "title": "Life goes on in Havana the day after",
+     "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
      "source": "NPR"
     },
     {
-     "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-     "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+     "title": "US strikes on Havana: What prompted the attack and why now?",
+     "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
      "source": "France 24"
+    },
+    {
+     "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+     "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+     "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Council",
+   "sources": 3,
+   "examples": [
+    {
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "source": "NPR"
+    },
+    {
+     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+     "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+     "source": "France 24"
+    },
+    {
+     "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+     "source": "The New York Times"
     }
    ]
   },
   {
    "topic": "Gaza",
-   "sources": 4,
+   "sources": 3,
    "examples": [
     {
-     "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
      "source": "The Guardian"
     },
@@ -179,147 +200,96 @@
      "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
      "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
      "source": "Euronews"
+    }
+   ]
+  },
+  {
+   "topic": "Rússia",
+   "sources": 3,
+   "examples": [
+    {
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
     },
     {
-     "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+     "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+     "link": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+     "source": "Euronews"
+    },
+    {
+     "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+     "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ]
   },
   {
-   "topic": "Havana",
-   "sources": 4,
+   "topic": "Security",
+   "sources": 3,
    "examples": [
     {
-     "title": "US strike on Havana in maps and images",
-     "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "source": "NPR"
     },
     {
-     "title": "US strikes on Havana: What prompted the attack and why now?",
-     "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
+     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+     "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
      "source": "France 24"
     },
     {
-     "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-     "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-     "source": "Euronews"
-    },
-    {
-     "title": "Witness in Havana Recounts Moment U.S. Attacked",
-     "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+     "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
      "source": "The New York Times"
     }
    ]
   },
   {
-   "topic": "ONU",
-   "sources": 4,
+   "topic": "Ataque",
+   "sources": 2,
    "examples": [
     {
-     "title": "Ataque de EE UU a Cuba, en vivo | Guterres condena la acción militar en la reunión del Consejo de Seguridad de la ONU: “Constituye una violación del derecho internacional”",
+     "title": "Ataque de EE UU a Cuba, en vivo | El nuevo Congreso demócrata votará la semana que viene para detener nuevos ataques a Cuba",
      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
      "source": "El País"
     },
     {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Conselho de Segurança da ONU debate crise entre EUA e Cuba; França fala agora",
-     "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
-     "source": "g1"
-    },
-    {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
+     "title": "Ataque dos EUA desata onda de repressão em Cuba, dizem ONGs",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-desata-onda-de-repressao-em-cuba-dizem-ongs.shtml",
      "source": "Folha — Mundo"
     }
    ]
   },
   {
-   "topic": "Bangladesh",
-   "sources": 3,
+   "topic": "Black",
+   "sources": 2,
    "examples": [
     {
-     "title": "What did Hasina achieve by trying to enter Bangladesh?",
-     "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle"
+     "title": "Live: Horror start for Aussies as Black Caps strike immediately with new ball",
+     "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
+     "source": "ABC News"
     },
     {
-     "title": "Bangladesh : « L’ex-dirigeante Sheikh Hasina a fini par parasiter l’ensemble de la relation bilatérale de Dacca et Delhi »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/29/bangladesh-l-ex-dirigeante-sheikh-hasina-a-fini-par-parasiter-l-ensemble-de-la-relation-bilaterale-de-dacca-et-delhi_6826274_3210.html",
-     "source": "Le Monde"
-    },
-    {
-     "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
-     "source": "South China Morning Post"
-    }
-   ]
-  },
-  {
-   "topic": "Conselho",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Conselho de Segurança da ONU debate crise entre EUA e Cuba; França fala agora",
-     "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
-     "source": "g1"
-    },
-    {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
-     "source": "Folha — Mundo"
-    }
-   ]
-  },
-  {
-   "topic": "Feijóo",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-     "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "source": "El País"
-    },
-    {
-     "title": "¿Cómo se desarrollará el debate de investidura de Feijóo?",
-     "link": "https://www.lavanguardia.com/politica/20261229/11718981/como-desarrollara-debate-investidura-feijoo.html",
-     "source": "La Vanguardia"
-    },
-    {
-     "title": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
-     "link": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
-     "source": "elDiario.es"
-    }
-   ]
-  },
-  {
-   "topic": "Finland",
-   "sources": 3,
-   "examples": [
-    {
-     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News"
-    },
-    {
-     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-     "source": "NPR"
-    },
-    {
-     "title": "Finland boosts air defences after shooting down Russian missile",
-     "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "title": "Why a white man is fighting to keep a Caribbean island Black",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
      "source": "Al Jazeera"
+    }
+   ]
+  },
+  {
+   "topic": "Bridge",
+   "sources": 2,
+   "examples": [
+    {
+     "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
+     "link": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
+     "source": "ABC News"
     }
    ]
   }
@@ -334,11 +304,46 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "items": [
     {
-     "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-     "published": "2026-12-29T17:09+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg"
+     "published": "2026-12-29T22:06+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+     "published": "2026-12-29T21:34+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg"
+    },
+    {
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "published": "2026-12-29T20:40+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "published": "2026-12-29T19:26+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+    },
+    {
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+     "published": "2026-12-29T17:54+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+     "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+     "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+     "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+     "published": "2026-12-29T17:48+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg"
     },
     {
      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
@@ -353,41 +358,6 @@
      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
      "published": "2026-12-29T15:02+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg"
-    },
-    {
-     "title": "One dead and five injured after California Sikh temple shooting",
-     "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-     "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-     "published": "2026-12-29T14:27+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
-    },
-    {
-     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-     "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-     "published": "2026-12-29T13:52+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
-    },
-    {
-     "title": "US strike on Havana in maps and images",
-     "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-     "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-     "published": "2026-12-29T13:34+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg"
-    },
-    {
-     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-     "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-     "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-     "published": "2026-12-29T11:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png"
-    },
-    {
-     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-     "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-     "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-     "published": "2026-12-29T11:19+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
     }
    ]
   },
@@ -399,60 +369,60 @@
    "url": "https://www.theguardian.com/world/rss",
    "items": [
     {
-     "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-     "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-     "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine…",
-     "published": "2026-12-29T17:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f"
-    },
-    {
-     "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-     "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program…",
-     "published": "2026-12-29T16:59+00:00",
-     "image": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=140&quality=85&auto=format&fit=max&s=fee59a41b1bc6d4ae22091e9b3762ecb"
-    },
-    {
-     "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-     "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-     "summary": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes…",
-     "published": "2026-12-29T16:58+00:00",
-     "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce"
-    },
-    {
-     "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+     "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-     "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba’s government? Are you Cuban? Tell us…",
-     "published": "2026-12-29T16:53+00:00",
-     "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b"
+     "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are…",
+     "published": "2026-12-29T23:24+00:00",
+     "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f"
     },
     {
-     "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-     "summary": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified Des Conway recalls the moment Nottingham’s Labour-run city council decided to in…",
-     "published": "2026-12-29T16:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=140&quality=85&auto=format&fit=max&s=e8d16177c2ad6699ff839ac60cbe985f"
+     "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+     "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire…",
+     "published": "2026-12-29T23:05+00:00",
+     "image": "https://i.guim.co.uk/img/media/871893031e203e26997258c88041a4b46ad806ed/693_0_5983_4787/master/5983.jpg?width=140&quality=85&auto=format&fit=max&s=9fb82ec28870e464d6185fa041b46250"
     },
     {
-     "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
-     "link": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
-     "summary": "Exclusive: Expert says sense of entitlement among young people is adding to surge in violent incidents Police recorded more than 18,000 incidents of children violently attacking their parents last year, it can be…",
-     "published": "2026-12-29T16:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/9d05b9985e3530001e7ff7c67c8d2302aaa60497/0_0_4176_3341/master/4176.jpg?width=140&quality=85&auto=format&fit=max&s=8f0173e46204233349015c8a3baa1be3"
+     "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+     "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and…",
+     "published": "2026-12-29T22:34+00:00",
+     "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=5f378b0781f97b2bb8364d6ce57ec181"
     },
     {
-     "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-     "summary": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residences An out-of-control brush fire that grew to more than 400 acres (162 hectares) overnight on Hawaii’s Big Island threatened…",
-     "published": "2026-12-29T15:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=9edeb6c035db1695d029d411ebdfbc9b"
+     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+     "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+     "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local…",
+     "published": "2026-12-29T22:09+00:00",
+     "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee"
     },
     {
-     "title": "London has had biggest exodus of residents among global capitals, says OECD",
-     "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-     "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world…",
-     "published": "2026-12-29T15:24+00:00",
-     "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a"
+     "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+     "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive…",
+     "published": "2026-12-29T21:59+00:00",
+     "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329"
+    },
+    {
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined…",
+     "published": "2026-12-29T21:44+00:00",
+     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
+    },
+    {
+     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+     "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+     "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in…",
+     "published": "2026-12-29T21:16+00:00",
+     "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&quality=85&auto=format&fit=max&s=9de1ee59769fb26328c27770f9526193"
+    },
+    {
+     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+     "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International…",
+     "published": "2026-12-29T21:03+00:00",
+     "image": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&quality=85&auto=format&fit=max&s=28518a5e1146f37a2c5cb96c8ac1d8f5"
     }
    ]
   },
@@ -464,6 +434,34 @@
    "url": "https://feeds.npr.org/1004/rss.xml",
    "items": [
     {
+     "title": "UN Condemns U.S. Strikes while Miami cheers",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+     "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+     "published": "2026-12-29T22:11+00:00",
+     "image": ""
+    },
+    {
+     "title": "Life goes on in Havana the day after",
+     "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+     "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+     "published": "2026-12-29T21:41+00:00",
+     "image": ""
+    },
+    {
+     "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+     "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+     "published": "2026-12-29T20:01+00:00",
+     "image": ""
+    },
+    {
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+     "published": "2026-12-29T17:36+00:00",
+     "image": ""
+    },
+    {
      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
      "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
@@ -471,9 +469,9 @@
      "image": ""
     },
     {
-     "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+     "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
      "published": "2026-12-29T11:20+00:00",
      "image": ""
     },
@@ -490,34 +488,6 @@
      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
      "published": "2026-12-29T10:00+00:00",
      "image": ""
-    },
-    {
-     "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-     "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-     "published": "2026-12-29T09:44+00:00",
-     "image": ""
-    },
-    {
-     "title": "U.S. strike on Cuba draws global criticism",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-     "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
-     "published": "2026-12-29T09:44+00:00",
-     "image": ""
-    },
-    {
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-     "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire…",
-     "published": "2026-12-29T06:57+00:00",
-     "image": ""
-    },
-    {
-     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-     "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-     "published": "2026-12-29T06:29+00:00",
-     "image": ""
     }
    ]
   },
@@ -528,6 +498,41 @@
    "region": "europa",
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "items": [
+    {
+     "title": "Nigeria: ADC appeals ruling against presidential candidate",
+     "link": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+     "summary": "A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.",
+     "published": "2026-12-29T21:22+00:00",
+     "image": ""
+    },
+    {
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+     "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+     "published": "2026-12-29T21:04+00:00",
+     "image": ""
+    },
+    {
+     "title": "After sweeping victories, Serbia's Student List must now get to work",
+     "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
+     "summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.",
+     "published": "2026-12-29T20:04+00:00",
+     "image": ""
+    },
+    {
+     "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+     "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
+     "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+     "published": "2026-12-29T17:33+00:00",
+     "image": ""
+    },
+    {
+     "title": "More than just doner: 65 years of Turkish cuisine in Germany",
+     "link": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
+     "summary": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
+     "published": "2026-12-29T17:19+00:00",
+     "image": ""
+    },
     {
      "title": "What did Hasina achieve by trying to enter Bangladesh?",
      "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
@@ -548,41 +553,6 @@
      "summary": "Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.",
      "published": "2026-12-29T15:07+00:00",
      "image": ""
-    },
-    {
-     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-     "link": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
-     "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
-     "published": "2026-12-29T14:14+00:00",
-     "image": ""
-    },
-    {
-     "title": "Hasina's failed return poses a dilemma for India",
-     "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
-     "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
-     "published": "2026-12-29T12:24+00:00",
-     "image": ""
-    },
-    {
-     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-     "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
-     "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
-     "published": "2026-12-29T11:51+00:00",
-     "image": ""
-    },
-    {
-     "title": "5 global economic risks in 2027",
-     "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf",
-     "summary": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
-     "published": "2026-12-29T11:42+00:00",
-     "image": ""
-    },
-    {
-     "title": "Berlin: Police locate illegal pyrotechnics warehouse",
-     "link": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
-     "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would support banning private use of pyrotechnics, a new poll found.",
-     "published": "2026-12-29T09:30+00:00",
-     "image": ""
     }
    ]
   },
@@ -593,6 +563,34 @@
    "region": "europa",
    "url": "https://www.france24.com/en/rss",
    "items": [
+    {
+     "title": "Trump plans to ban money transfers from the US to Somalia",
+     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+     "summary": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at…",
+     "published": "2026-12-29T21:44+00:00",
+     "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg"
+    },
+    {
+     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+     "link": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+     "summary": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive…",
+     "published": "2026-12-29T18:50+00:00",
+     "image": "https://s.france24.com/media/display/a750ea2c-03b8-11f2-9170-59ec80bf33d0/w:1024/p:16x9/b58dd1a823ab13c5e38f7747cd882b1196379bf6.jpg"
+    },
+    {
+     "title": "In pictures: How France's youth movement sparked protests across Europe",
+     "link": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+     "summary": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups…",
+     "published": "2026-12-29T18:00+00:00",
+     "image": "https://s.france24.com/media/display/fdfb9584-039f-11f2-a566-595a5dbdf734/w:1024/p:16x9/AP26297518356684.jpg"
+    },
+    {
+     "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+     "link": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+     "summary": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US…",
+     "published": "2026-12-29T17:56+00:00",
+     "image": "https://s.france24.com/media/display/dba69c12-02d8-11f2-aaee-216aed18483f/w:1024/p:16x9/cuba-drones.jpg"
+    },
     {
      "title": "US strikes on Havana: What prompted the attack and why now?",
      "link": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
@@ -620,34 +618,6 @@
      "summary": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step…",
      "published": "2026-12-29T16:48+00:00",
      "image": "https://s.france24.com/media/display/501edd3a-03a5-11f2-be9c-c96e65c7c051/w:1024/p:16x9/EN-20261229-160854-161903-CS.jpg"
-    },
-    {
-     "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-     "link": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-     "summary": "He has only ever known a Cuba ruled by the Castros. Yet he is not one of them. Born in 1960, a year after the Cuban revolution, Miguel Díaz-Canel became president in 2019 before consolidating his power in 2021 as head…",
-     "published": "2026-12-29T16:46+00:00",
-     "image": "https://s.france24.com/media/display/f58af79a-03a5-11f2-879b-b345180e84f4/w:1024/p:16x9/EN-20261229-161942-162147-CS.jpg"
-    },
-    {
-     "title": "US-Cuba: UN chief warns against further escalation",
-     "link": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
-     "summary": "🇺🇳 The #UN Security Council met following #US strikes on Cuba, as Secretary-General António Guterres renewed his condemnation of the military action on Tuesday. 🇨🇺 🇺🇸 He urged both countries to refrain from further…",
-     "published": "2026-12-29T16:34+00:00",
-     "image": "https://s.france24.com/media/display/d5e78860-03a3-11f2-8748-c96e65c7c051/w:1024/p:16x9/Gutteres-00-00-12-20-Still001.jpg"
-    },
-    {
-     "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-     "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-     "summary": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was attempting to divide NATO allies by pursuing different diplomatic strategies after violating EU airspace. While Russian President Vladimir Putin has…",
-     "published": "2026-12-29T15:54+00:00",
-     "image": "https://s.france24.com/media/display/5589e254-039d-11f2-969a-59ec80bf33d0/w:1024/p:16x9/AP26342503840475.jpg"
-    },
-    {
-     "title": "Cuba : Protests against US strikes held around the world",
-     "link": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-     "summary": "#Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty.",
-     "published": "2026-12-29T15:45+00:00",
-     "image": "https://s.france24.com/media/display/7c8b6b24-0399-11f2-86b4-b345180e84f4/w:1024/p:16x9/cuba-00-00-09-07-Still001.jpg"
     }
    ]
   },
@@ -658,6 +628,34 @@
    "region": "europa",
    "url": "https://www.lemonde.fr/international/rss_full.xml",
    "items": [
+    {
+     "title": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »",
+     "link": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
+     "summary": "Le représentant américain, Mike Waltz, a accusé les autorités de l’île de constituer des réserves de drones également utilisés, selon lui, par le groupe armé yéménite pour attaquer des navires en mer Rouge.",
+     "published": "2026-12-29T19:24+00:00",
+     "image": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
+    },
+    {
+     "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
+     "link": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
+     "summary": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les…",
+     "published": "2026-12-29T19:00+00:00",
+     "image": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg"
+    },
+    {
+     "title": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html",
+     "summary": "La diffusion en ligne de vidéos de prisonniers présumés détenus au Palais de marbre de Kinshasa a poussé le chef de l’Etat à diligenter une enquête, aussitôt entravée par les agents gardant le bâtiment officiel.",
+     "published": "2026-12-29T17:37+00:00",
+     "image": "https://img.lemde.fr/2026/12/29/62/0/1616/808/644/322/60/0/7615841_upload-1-a8vruxgvsvcx-capture-d-e-cran-2026-12-29-a-16-34-51.png"
+    },
+    {
+     "title": "Cuba : une centaine de juristes américains jugent le bombardement de l’île « manifestement illégal » et demande au Congrès d’empêcher d’autres actes d’agression",
+     "link": "https://www.lemonde.fr/international/article/2026/12/29/cuba-une-centaine-de-juristes-americains-juge-le-bombardement-de-l-ile-manifestement-illegal-et-demande-au-congres-d-empecher-d-autres-actes-d-agression_6826287_3210.html",
+     "summary": "Des experts américains pointent les violations américaines du droit international et les « agressions » répétées de Washington contre le Venezuela, l’Iran et désormais Cuba. Ils appellent le Congrès et la communauté…",
+     "published": "2026-12-29T17:30+00:00",
+     "image": "https://img.lemde.fr/2026/12/29/273/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
+    },
     {
      "title": "Bombardements américains à Cuba : « Donald Trump, frustré de l’enlisement en Iran, avait envie d’un coup d’éclat pour entretenir sa marque »",
      "link": "https://www.lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html",
@@ -685,34 +683,6 @@
      "summary": "Le pays va participer à la mission internationale de Force de répression des gangs en envoyant un contingent de militaires en Haïti. Les premiers hommes, qui doivent arriver mardi 29 décembre, seront chargés de «…",
      "published": "2026-12-29T16:10+00:00",
      "image": "https://img.lemde.fr/2026/12/08/30/0/6720/3360/644/322/60/0/a90cf76_ftp-1-oty89ib1hhta-77dd61b85aa9408ba3f7199f8c683ec1-0-df7794959b36456ab6cf39743bdd2b09.jpg"
-    },
-    {
-     "title": "EN DIRECT, Cuba : à la réunion d’urgence de l’ONU à la suite du bombardement américain, le secrétaire général demande aux deux pays de « renoncer à toute action militaire »",
-     "link": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html",
-     "summary": "Devant le Conseil de sécurité, la Russie a accusé les Etats-Unis d’imposer leurs « diktats néocoloniaux à des pays souverains » et la Chine leur a demandé de « cesser immédiatement » leurs opérations militaires contre…",
-     "published": "2026-12-29T15:41+00:00",
-     "image": "https://img.lemde.fr/2026/12/29/231/0/8047/4023/644/322/60/0/50d527d_ftp-1-pan2enoi3oo1-afp-e3lb7ut.jpg"
-    },
-    {
-     "title": "Bangladesh : « L’ex-dirigeante Sheikh Hasina a fini par parasiter l’ensemble de la relation bilatérale de Dacca et Delhi »",
-     "link": "https://www.lemonde.fr/international/article/2026/12/29/bangladesh-l-ex-dirigeante-sheikh-hasina-a-fini-par-parasiter-l-ensemble-de-la-relation-bilaterale-de-dacca-et-delhi_6826274_3210.html",
-     "summary": "Michael Kugelman, spécialiste de l’Asie du Sud, étudie depuis plusieurs années les relations complexes entre l’Inde et ses voisins. Dans un entretien au « Monde », il analyse les tensions entre New Delhi et Dacca…",
-     "published": "2026-12-29T15:30+00:00",
-     "image": "https://img.lemde.fr/2026/12/28/298/0/3290/1645/644/322/60/0/08eb7c9_ftp-1-ebkdqtmiuiac-2026-12-28t083221z-1148778747-rc2vgpa15vz0-rtrmadp-3-bangladesh-politics-hasina.JPG"
-    },
-    {
-     "title": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
-     "link": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html",
-     "summary": "La répétition des rencontres entre le président chinois, Xi Jinping, et son homologue américain en 2026 a porté ses fruits pour Pékin. En décembre, Donald Trump a affirmé à plusieurs reprises que l’île faisait partie de…",
-     "published": "2026-12-29T15:22+00:00",
-     "image": "https://img.lemde.fr/2026/12/15/711/0/8532/4266/644/322/60/0/7e08239_ftp-1-0fzizgrxdvlv-8f87550a578e41e58ae8b19368697d76-0-6814682740d44a52937c09696b3a7f58.jpg"
-    },
-    {
-     "title": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
-     "link": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
-     "summary": "Le débat sur l’investiture de M. Nuñez Feijoo, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, interviendra les 12 et 13 janvier.",
-     "published": "2026-12-29T14:27+00:00",
-     "image": "https://img.lemde.fr/2026/12/29/260/0/3120/1560/644/322/60/0/c365dd3_ftp-1-tdqj9mjbdo9s-afp-e3l29cq.jpg"
     }
    ]
   },
@@ -723,6 +693,27 @@
    "region": "europa",
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "items": [
+    {
+     "title": "Hundreds dance in real bearskins at Romania's centuries-old Dancing Bears Festival",
+     "link": "https://www.euronews.com/video/2026/12/29/hundreds-dance-in-real-bearskins-at-romanias-centuries-old-dancing-bears-festival",
+     "summary": "Dancers in real bearskins parade through northeastern Romania in an ancient ritual believed to drive away evil and bring good luck for the new year.",
+     "published": "2026-12-29T21:01+00:00",
+     "image": ""
+    },
+    {
+     "title": "Historic French paper mill keeps centuries-old craft alive",
+     "link": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
+     "summary": "The Richard-de-Bas mill in central France preserves 15th-century papermaking, using plant pulp and petals for sheets famed by artists and historic documents.",
+     "published": "2026-12-29T19:48+00:00",
+     "image": ""
+    },
+    {
+     "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+     "link": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+     "summary": "Maria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"",
+     "published": "2026-12-29T17:31+00:00",
+     "image": ""
+    },
     {
      "title": "Latest news bulletin | December 29th, 2026 – Evening",
      "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening",
@@ -745,7 +736,7 @@
      "image": ""
     },
     {
-     "title": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
+     "title": "Two astronauts successfully replace International Space Station cooling pump",
      "link": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
      "summary": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
      "published": "2026-12-29T13:55+00:00",
@@ -756,27 +747,6 @@
      "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
      "summary": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
      "published": "2026-12-29T12:14+00:00",
-     "image": ""
-    },
-    {
-     "title": "Paraguay River hits record levels, forcing evacuations",
-     "link": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
-     "summary": "Paraguay declares a nationwide climate disaster as record Paraguay River floods hit Asunción and Alberdi, forcing evacuations and military deployment.",
-     "published": "2026-12-29T12:12+00:00",
-     "image": ""
-    },
-    {
-     "title": "Latest news bulletin | December 29th, 2026 – Midday",
-     "link": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday",
-     "summary": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "published": "2026-12-29T11:00+00:00",
-     "image": ""
-    },
-    {
-     "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-     "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-     "summary": "Analyst Rogelio Núñez explains Trump’s strategy to bypass Congress, pressure Cuba’s leadership without sparking a migrant crisis and the impact on Russia, China and wider Latin America.",
-     "published": "2026-12-29T10:50+00:00",
      "image": ""
     }
    ]
@@ -789,60 +759,60 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "items": [
     {
-     "title": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-     "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-     "summary": "La distancia entre los tipos de la Fed y del BCE lastra la moneda única. Los inversores restan importancia al ataque a Cuba y el Ibex sube un 0,07%, hasta los 19.551,8 puntos",
-     "published": "2026-12-29T17:09+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/NNPSAVBF7NJ4BKMJFINVW2ZOSI.jpg?auth=9d169dcc9d358e59a95cf5c59f07cdffbe6e47446dea725d2f60188141967120"
-    },
-    {
-     "title": "PP y Vox homenajean a las víctimas de la violencia republicana con una placa de cuatro metros en Menorca",
-     "link": "https://elpais.com/espana/2026-12-29/pp-y-vox-homenajean-a-las-victimas-de-la-violencia-republicana-con-una-placa-de-cuatro-metros-en-menorca.html",
-     "summary": "La oposición y las asociaciones de memoria denuncian el trato desigual del Govern a las víctimas de ambos bandos y recuerdan que los 73 asesinados del barco Atlante ya recibieron homenajes durante la dictadura",
-     "published": "2026-12-29T17:00+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/X7MKYU4QLZHY5B3QN6DCANMNK4.jpeg?auth=d8c30a356b7edaab265ffbac0d5727063934472840efae6ff756bbb39d9156f8"
-    },
-    {
-     "title": "Ataque de EE UU a Cuba, en vivo | Guterres condena la acción militar en la reunión del Consejo de Seguridad de la ONU: “Constituye una violación del derecho internacional”",
+     "title": "Ataque de EE UU a Cuba, en vivo | El nuevo Congreso demócrata votará la semana que viene para detener nuevos ataques a Cuba",
      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-     "summary": "El secretario general del organismo habló con contundencia a tan solo tres días de dejar el cargo | El embajador de EE UU defendió la operación | La UE expresa “preocupación” por el ataque, pero evita condenarlo",
-     "published": "2026-12-29T16:42+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/3RPS7EOVRNLAVI2OIRUG6PYRNM.jpg?auth=0787269c424c567b62f3ecbd7ad25261b5dffef0690688dfbcda98a17ede7637"
+     "summary": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional” | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias…",
+     "published": "2026-12-29T23:22+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/JFIUL4GIAJFY7PH7ITUO4PXU2Y.JPG?auth=9a272c906ca0a3805edb42acbe20cb3f9bb54e9ce6f853cf8ac59692a092d7dd"
     },
     {
-     "title": "Detenido en Sevilla un tuitero que alentaba agredir a extranjeros y musulmanes: “Las calles llenas de moros y africanos criminales”",
-     "link": "https://elpais.com/espana/2026-12-29/detenido-en-sevilla-un-tuitero-que-alentaba-agredir-a-extranjeros-y-musulmanes-las-calles-llenas-de-moros-y-africanos-criminales.html",
-     "summary": "La Guardia Civil atribuye al arrestado 3.000 mensajes xenófobos contra la población magrebí a la que vinculaban con la delincuencias y la pedofilia",
-     "published": "2026-12-29T16:41+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/DKKQ4G5BFRKSVMFMXY6IDWXRCE.jpg?auth=65a268555fa7e05ff456b7c0a9630f45dc391e43409eb1f37a49898481fb5423"
+     "title": "El nuevo Baskonia choca contra un Valencia intratable",
+     "link": "https://elpais.com/deportes/baloncesto/2026-12-29/el-nuevo-baskonia-choca-contra-un-valencia-intratable.html",
+     "summary": "Nikola Mirotic aborta con sangre fría y acierto la remontada del equipo vitoriano",
+     "published": "2026-12-29T22:08+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/3SWR6XEPYFLWBAHUPQ4KD3JZIU.jpg?auth=5e354d8cf9e567bb34c1b1a10e06ce02557030056c3a5a7ea73c88052df71b49"
     },
     {
-     "title": "Rosario Peiró: “Cal repensar Picasso amb una lectura directa i valenta, però a través de la seva obra”",
-     "link": "https://elpais.com/quadern/2027-01-01/rosario-peiro-cal-repensar-picasso-amb-una-lectura-directa-i-valenta-pero-a-traves-de-la-seva-obra.html",
-     "summary": "La nova directora del Museu Picasso de Barcelona defensa que han de ser ambiciosos per recuperar les visites dels ciutadans, que representen només l’11% davant dels turistes",
-     "published": "2026-12-29T16:23+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/OBJN3WKZOBHQJOMPYGRIOK7F2Q.jpg?auth=e251dd65114d43a6375b6799b0ca257689810a8ae49a0058b991fc627755ad60"
+     "title": "Euromillones: comprobar sorteo del martes 29 de diciembre",
+     "link": "https://elpais.com/sorteos/2026-12-29/euromillones-sorteo-del-martes-29-de-diciembre.html",
+     "summary": "Comprueba los números premiados en el sorteo de Loterías y Apuestas del Estado de este martes",
+     "published": "2026-12-29T20:37+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/L6WBIO33EBASHANRTTAS2NSOCE.png?auth=2ed4b1324bb24cf8fcd781891dbee95dae61196f2e87d1671631f9aad3518d84"
     },
     {
-     "title": "Elena Bastidas se incorpora al séptimo Gobierno de la Generalitat Valenciana en tres años y medio",
-     "link": "https://elpais.com/espana/comunidad-valenciana/2026-12-29/elena-bastidas-se-incorpora-al-septimo-gobierno-de-la-generalitat-valenciana-en-tres-anos-y-medio.html",
-     "summary": "La nueva consejera de Vivienda, Empleo, Juventud e Igualdad asume el cargo con “humildad, ilusión y un profundo sentido del deber”",
-     "published": "2026-12-29T16:20+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/O2GPJXJURNHJNGAYMTN4MWUIFE.JPG?auth=b5eab6bec26e435b75d20bab2af926d65326d33da313c3a9337133c560e2b1e0"
+     "title": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
+     "link": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
+     "summary": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
+     "published": "2026-12-29T20:32+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/MXLWOYZ3VBNN7FOE7SLV3MY7QU.jpg?auth=ad305915b2c649ac544a7faa42ecb9b3f39400970bc5d215cc3a92815ee2fed3"
     },
     {
-     "title": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-     "link": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-     "summary": "El líder del PP cree que las conversaciones con Vox “progresan adecuadamente” y que la extrema derecha “está actuando con seriedad y responsabilidad”",
-     "published": "2026-12-29T16:17+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/C5LHALDWJBBV3NR6MFSPIYFI7M.jpg?auth=ed8ab5a9c83abb570319012079a848ec6ae93887547587f2972f497f746011ba"
+     "title": "Los Golden State Warriors fichan a Anthony Davis procedente de los Wizards a cambio de Draymond Green y Kristap Porzingis",
+     "link": "https://elpais.com/deportes/baloncesto/2026-12-29/los-golden-state-warriors-fichan-a-anthony-davis-procedente-de-los-wizards-a-cambio-de-draymond-green-y-kristap-porzingis.html",
+     "summary": "El equipo de Golden State, liderado por Stephen Curry, ata al diez veces All Star de la NBA para intentar pelear por el anillo que ganaron por última vez en 2022 a cambio de dos de sus estrellas, Moose Moody y una…",
+     "published": "2026-12-29T19:56+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/VL4NQ26WJFLUBDEARE63MQEYMA.jpg?auth=bbcdabb80f140920da5399598f6e25af8617a5d8384a6c5c8abc847ed4147c59"
     },
     {
-     "title": "Alina Fernández, hija de Fidel Castro, respalda la presión de Estados Unidos sobre Cuba",
-     "link": "https://elpais.com/us/2026-12-29/alina-fernandez-hija-de-fidel-castro-respalda-la-presion-de-estados-unidos-sobre-cuba.html",
-     "summary": "En declaraciones a la CNN y otros medios, la activista pide a sus familiares en la isla que acepten negociar",
-     "published": "2026-12-29T15:59+00:00",
-     "image": "https://imagenes.elpais.com/resizer/v2/62MFFKPR5JAORI2WLC3DZ64AR4.jpg?auth=9bec309c1aea47fc8b5f2e5e26c60756839b094bcc5c43f9b03feaf6d624eae2"
+     "title": "El brillo de la niña Sivanandan eclipsa las derrotas de Carlsen en el Mundial Relámpago de ajedrez",
+     "link": "https://elpais.com/ajedrez/actualidad/2026-12-29/el-brillo-de-la-nina-sivanandan-eclipsa-las-derrotas-de-carlsen-en-el-mundial-relampago-de-ajedrez.html",
+     "summary": "La inglesa, de 11 años, lucha por el oro femenino a falta de cinco rondas tras derrotar a tres grandes estrellas",
+     "published": "2026-12-29T19:52+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/GAM7K4QM5NAUTGRE4NQNLZ47ZE.jpg?auth=516770f5511d2a879aabb32303f5426cce33a7b7ee592df89355229638fd2337"
+    },
+    {
+     "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+     "link": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
+     "summary": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critica que vulnera la legalidad",
+     "published": "2026-12-29T19:20+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/5FFVJ3II3ZAEZBHMW5LSC2SWRA.JPG?auth=fd9401652718782ff7ba9b0b741c37e1c2b66076624c6d99095127521bc58942"
+    },
+    {
+     "title": "Un juez envía a internamiento en régimen cerrado a los dos jóvenes detenidos por el robo a Rosa Capilla",
+     "link": "https://elpais.com/espana/catalunya/2026-12-29/detenidos-dos-menores-por-la-muerte-de-la-pianista-rosa-capilla-tras-un-robo-en-vilassar-de-mar.html",
+     "summary": "La pianista, de 93 años, murió a raíz del fuerte golpe en la cabeza que sufrió durante los hechos",
+     "published": "2026-12-29T19:20+00:00",
+     "image": "https://imagenes.elpais.com/resizer/v2/IY2ERBCWDRE7ZINSV4UVIFHOGA.jpg?auth=1233cdd4d854250b90348aba8be5092f16ffb8e30d8a887ff7ed9faac6ec2532"
     }
    ]
   },
@@ -854,60 +824,60 @@
    "url": "https://www.lavanguardia.com/rss/home.xml",
    "items": [
     {
-     "title": "Una mujer mata a su madre en Bollullos Par del Condado (Huelva)",
-     "link": "https://www.lavanguardia.com/vida/20261229/11718989/mujer-mata-madre-bollullos-par-condado-huelva.html",
-     "summary": "Los hechos han tenido lugar alrededor de las 14:30 horas en la calle Nuestra Señora de las Mercedes de dicho municipio",
-     "published": "2026-12-29T16:29+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/04/24/69ea9b42e1936.r_d.691-766-0.jpeg"
-    },
-    {
-     "title": "¿Cómo se desarrollará el debate de investidura de Feijóo?",
-     "link": "https://www.lavanguardia.com/politica/20261229/11718981/como-desarrollara-debate-investidura-feijoo.html",
-     "summary": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado la sesión para los días 12 y 13 de enero",
-     "published": "2026-12-29T16:17+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33d81c1b3ee.jpeg"
-    },
-    {
-     "title": "Trump asegura que Irán “está desesperado por llegar a un acuerdo” en plena crisis con Cuba",
-     "link": "https://www.lavanguardia.com/internacional/20261229/11718962/trump-asegura-iran-esta-desesperado-llegar-acuerdo-plena-crisis-cuba.html",
-     "summary": "El presidente estadounidense culpa a la división entre demócratas y republicanos de que la guerra, con más de diez meses de duración, siga sin acuerdo",
-     "published": "2026-12-29T15:56+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33d7b85248c.r_d.2438-1917-917.jpeg"
-    },
-    {
-     "title": "Reacciones al ataque a Cuba, inundaciones y otras imágenes del día",
-     "link": "https://www.lavanguardia.com/fotos/20261229/11718928/reacciones-ataque-cuba-inundaciones-imagenes-dia.html",
-     "summary": "Tensión internacional, naturaleza desbordada y escenas del mundo",
-     "published": "2026-12-29T15:54+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33c80746de5.r_d.1537-1020-0.jpeg"
-    },
-    {
-     "title": "La app de Anthropic para ordenador y teléfono móvil podía espiar la actividad del usuario",
-     "link": "https://www.lavanguardia.com/vida/20261229/11718968/app-anthropic-ordenador-movil-podia-espiar-actividad-usuario.html",
-     "summary": "La compañía actualiza el software descubierto, pide disculpas y desactiva la función de espionaje, con la que explica que pretendía combatir el fraude con cuentas de Claude",
-     "published": "2026-12-29T15:52+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33d65521185.r_d.459-306-4885.jpeg"
-    },
-    {
-     "title": "Álvarez de Toledo fija la investidura de Feijóo para el 12 y 13 de enero",
-     "link": "https://www.lavanguardia.com/politica/20261229/11718969/alvarez-toledo-fija-investidura-feijoo-12-13-enero.html",
-     "summary": "El líder del PP tiene los votos garantizados de Vox para ser presidente del Gobierno",
-     "published": "2026-12-29T15:49+00:00",
+     "title": "El abrelatas de Abascal",
+     "link": "https://www.lavanguardia.com/opinion/20261230/11719036/abrelatas-abascal.html",
+     "summary": "Abascal reprocha a Feijóo que quiera echar al PSOE pero pacte con los socialistas en Bruselas",
+     "published": "2026-12-29T23:05+00:00",
      "image": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg"
     },
     {
-     "title": "Todo lo que necesita un runner para empezar el 2027 con buen pie: zapatillas, relojes inteligentes, auriculares y más",
-     "link": "https://www.lavanguardia.com/comprar/deporte-salud/20261215/11709158/todo-necesita-runner-empezar-2027-buen-pie-zapatillas-relojes-inteligentes-auriculares-mas-mkt-alie.html",
-     "summary": "Si una de tus metas de cara a 2027 es empezar a ser runner, antes debes hacerte con estas piezas y dispositivos imprescindibles",
-     "published": "2026-12-29T15:31+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/28/6b324f6ce65ab.jpeg"
+     "title": "“Los estados por sí solos ya no garantizan nuestra supervivencia”",
+     "link": "https://www.lavanguardia.com/lacontra/20261230/11718988/luigi-ferrajoli-estados-solos-garantizan-nuestra-supervivencia.html",
+     "summary": "He dedicado mi vida a las leyes y la dedico a este embrión de Constitución mundial. Creo que la razón mejora nuestra convivencia a través de la ley. España es ejemplar en su defensa del derecho internacional y sus…",
+     "published": "2026-12-29T23:05+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33de6349128.r_d.4096-3582-585.jpeg"
     },
     {
-     "title": "La familia de Óscar Freire lamenta la vulneración de presunción de inocencia y pide rigor",
-     "link": "https://www.lavanguardia.com/deportes/ciclismo/20261229/11718935/familia-oscar-freire-lamenta-vulneracion-presuncion-inocencia-pide-rigor.html",
-     "summary": "“Nos vemos en la necesidad de intervenir”, dicen los familiares del exciclista",
-     "published": "2026-12-29T14:53+00:00",
-     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a13500041c.r_d.1636-2038-0.jpeg"
+     "title": "Los diez grandes fiascos del cine en este 2026",
+     "link": "https://www.lavanguardia.com/cultura/20261229/11719070/diez-grandes-fiascos-cine-2026.html",
+     "summary": "Las películas de Alejandro González Iñárritu, Ridley Scott y Maggie Gyllenhaal figuran entre las grandes decepciones comerciales de un año que vuelve a cuestionar las fórmulas del éxito en Hollywood",
+     "published": "2026-12-29T21:06+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/10/01/6abe4c5c408a2.jpeg"
+    },
+    {
+     "title": "Hacienda eleva a 1.033 euros la deducción del IRPF para los trabajadores con salarios bajos a partir del 1 de enero",
+     "link": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
+     "summary": "El SMI sube 65 euros a partir del 1 de enero y sus perceptores dejarán de tributar",
+     "published": "2026-12-29T20:25+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/17/6afc5acf17b1f.r_d.508-510-0.jpeg"
+    },
+    {
+     "title": "El Valencia incorpora al exblaugrana Ilias Akhomach, cedido por el Villarreal con compra obligatoria",
+     "link": "https://www.lavanguardia.com/deportes/20261229/11719080/valencia-incorpora-exblaugrana-ilias-akhomach-cedido-villarreal-compra-obligatoria.html",
+     "summary": "La operación se cierra por 3,5 millones de euros fijos, a los que se sumarán otros dos millones en variables de fácil cumplimiento",
+     "published": "2026-12-29T20:20+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2021/11/20/61995094764ea.jpeg"
+    },
+    {
+     "title": "Detenidos tres jóvenes por secuestrar, robar y agredir a otros dos en un piso de Palamós por Navidad",
+     "link": "https://www.lavanguardia.com/local/girona/20261229/11719042/detenidos-tres-jovenes-retener-robar-agredir-otros-dos-palamos-navidad.html",
+     "summary": "Los Mossos sospechan que los arrestados les prestaron 2.000 euros para invertir en criptomonedas y no descartan más detenciones",
+     "published": "2026-12-29T18:19+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33f8de26fa0.r_d.2174-1314-1051.jpeg"
+    },
+    {
+     "title": "Moverse por la ciudad nunca había sido tan fácil: los patinetes eléctricos más rápidos, ligeros y fáciles de plegar",
+     "link": "https://www.lavanguardia.com/comprar/tecnologia/20261229/11718006/moverse-ciudad-nunca-habia-sido-facil-patinetes-electricos-mas-rapidos-ligeros-faciles-plegar-mkt-alie.html",
+     "summary": "Si te quieres mover por tu ciudad cómodamente, debes elegir uno de estos patinetes eléctrcios tan prácticos y avanzados",
+     "published": "2026-12-29T18:00+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b322b6a755e5.r_d.600-337-3741.jpeg"
+    },
+    {
+     "title": "Una mujer increpa a los actores de 'The Wire' durante su reencuentro: “Éramos cuatro hombres negros”",
+     "link": "https://www.lavanguardia.com/television/20261229/11719028/mujer-increpa-actores-the-wire-reencuentro-cuatro-hombres-negros.html",
+     "summary": "Julito McCullum, Tristan Wilds, Maestro Harrell y Jermaine Crawford sufrieron un incidente racista a principios de noviembre en Harlem",
+     "published": "2026-12-29T17:46+00:00",
+     "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33f158665a8.jpeg"
     }
    ]
   },
@@ -919,60 +889,60 @@
    "url": "https://www.eldiario.es/rss/",
    "items": [
     {
-     "title": "Una mujer mata a su madre en Bollullos Par del Condado (Huelva)",
-     "link": "https://www.eldiario.es/andalucia/huelva/mujer-mata-madre-bollullos-par-condado-huelva_1_13765086.html",
-     "summary": "La hija, de 37 años, ha sido detenida tras acabar con la vida de su progenitora, de 66, en un suceso cuyas causas está investigando la Guardia Civil Una mujer de 37 años ha sido detenida al mediodía de este martes tras…",
-     "published": "2026-12-29T16:45+00:00",
-     "image": "https://static.eldiario.es/clip/90da9e55-777f-4c74-9579-38f4c9e62ab7_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Llega el nuevo tsunami de coches chinos con el desembarco de más marcas en 2027",
+     "link": "https://www.eldiario.es/motor/sector_y_mercado/llega-nuevo-tsunami-coches-chinos-desembarco-marcas-2027_1_13728416.html",
+     "summary": "Siete nuevos fabricantes de China han anunciado sus planes para entrar en el mercado español, en el que las firmas del gigante asiático controlarán la mitad de las 100 marcas existentes con una cuota de las ventas que…",
+     "published": "2026-12-29T21:01+00:00",
+     "image": "https://static.eldiario.es/clip/e8d5df39-8a90-4e44-9853-70f412f1ad80_16-9-discover-aspect-ratio_default_0_x256y458.jpg"
     },
     {
-     "title": "Hallan sarcófagos vinculados a la familia de Ramsés II en un pozo funerario de Egipto",
-     "link": "https://www.eldiario.es/spin/hallan-sarcofagos-vinculados-familia-ramses-ii-pozo-funerario-egipto-pm_1_13764355.html",
-     "summary": "Una cámara funeraria sellada durante unos 3.200 años conservaba sarcófagos de granito rosa, vasijas de alabastro y amuletos de piedras semipreciosas Los arqueólogos encuentran en Luxor los restos de un ritual con el que…",
-     "published": "2026-12-29T16:45+00:00",
-     "image": "https://static.eldiario.es/clip/dc1159e8-29d5-4356-99f9-eeea612556a0_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+     "link": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+     "summary": "Los agentes han hallado en el registro de su domicilio evidencias de la autoría del ataque, como una herramienta de IA utilizada en el mismo, así como información de las bases de datos de la Dirección General de Tráfico…",
+     "published": "2026-12-29T20:51+00:00",
+     "image": "https://static.eldiario.es/clip/5a3a0d03-0035-4fa0-a751-d3d01386dbc6_16-9-discover-aspect-ratio_default_0_x1282y630.jpg"
     },
     {
-     "title": "Aviso sobre las gafas de Meta en España tras el veto en Países Bajos: la lucecita no basta para grabar a otros",
-     "link": "https://www.eldiario.es/tecnologia/aviso-gafas-meta-espana-veto-paises-bajos-lucecita-no-basta-grabar_1_13764728.html",
-     "summary": "Protección de Datos aclara que no puede prohibir la venta del dispositivo, pero recuerda que puede actuar contra empresas y particulares que publiquen los vídeos en abierto Países Bajos prohíbe la venta de las gafas…",
-     "published": "2026-12-29T16:06+00:00",
-     "image": "https://static.eldiario.es/clip/38ca9d39-87d5-4238-a2e4-dfa02bac554d_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "La censura a obras teatrales en Pinto se amplía a 20 obras según denuncia Más Madrid",
+     "link": "https://www.eldiario.es/cultura/teatro/censura-obras-teatrales-pinto-amplia-20-obras-denuncia-madrid_1_13765291.html",
+     "summary": "La formación reclama que el Gobierno municipal del PP y Pinto Avanza, con el apoyo de Vox, reprograme los espectáculos teatrales cancelados en diversos episodios a lo largo del último año Andrés Lima, Alba Flores y el…",
+     "published": "2026-12-29T19:46+00:00",
+     "image": "https://static.eldiario.es/clip/47eaa032-523e-42bf-b2de-c6aa2c1b5b4e_16-9-discover-aspect-ratio_default_1156196.jpg"
     },
     {
-     "title": "Dimite el consejero de Política Territorial del Gobierno canario",
-     "link": "https://www.eldiario.es/canariasahora/politica/dimite-motivos-personales-consejero-politica-territorial-gobierno-canario-manuel-miranda_1_13764905.html",
-     "summary": "A Manuel Miranda le sustituirá en el cargo Andrés Díaz, que este miércoles tomará posesión de su cargo El consejero de Política Territorial, Cohesión Territorial y Aguas del Gobierno de Canarias, Manuel Miranda , ha…",
-     "published": "2026-12-29T15:46+00:00",
-     "image": "https://static.eldiario.es/clip/35554335-3316-4c84-8139-63e21a5de92f_16-9-discover-aspect-ratio_default_1148490.jpg"
+     "title": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
+     "link": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+     "summary": "Feijóo tiene garantizado que saldrá investido presidente gracias al apoyo \"en cualquier circunstancia\" de Abascal, pero no está claro si llegará al 12 de enero con un acuerdo de medidas, de coalición o nada Cayetana…",
+     "published": "2026-12-29T18:35+00:00",
+     "image": "https://static.eldiario.es/clip/77697a12-4b86-4e3d-834d-c5c201ff0d9d_16-9-discover-aspect-ratio_default_0_x969y296.jpg"
     },
     {
-     "title": "La fascinante historia de los contactos entre la Antigua Roma y China a través de la Ruta de la Seda",
-     "link": "https://www.eldiario.es/spin/fascinante-historia-contactos-antigua-roma-china-traves-ruta-seda-pm_1_13764087.html",
-     "summary": "La seda china llegó hasta Roma y el vidrio romano viajó hacia Oriente, aunque las enormes distancias impidieron que ambos imperios establecieran relaciones diplomáticas estables Septimio Severo ganó el trono de Roma y…",
-     "published": "2026-12-29T15:30+00:00",
-     "image": "https://static.eldiario.es/clip/4c3edb42-ba2c-4d0b-8712-aeaa8083c0af_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Traidor, superviviente y genio de las sombras: retrato de Joseph Fouché, el ministro que espió incluso a Napoleón",
+     "link": "https://www.eldiario.es/spin/traidor-superviviente-genio-sombras-retrato-joseph-fouche-ministro-espio-napoleon-pm_1_13764732.html",
+     "summary": "El ministro de Policía de Napoleón construyó una extensa red de confidentes, sobrevivió a la Revolución francesa y terminó contribuyendo a la caída del emperador El codiciado sable de Napoleón tiene nuevo dueño: se…",
+     "published": "2026-12-29T18:00+00:00",
+     "image": "https://static.eldiario.es/clip/5f6658ee-7758-4f23-be76-4bde05b45bf2_16-9-discover-aspect-ratio_default_1158814.jpg"
     },
     {
-     "title": "España y Francia firman un acuerdo con la aseguradora del Prestige para zanjar las reclamaciones del caso 25 años después",
-     "link": "https://www.eldiario.es/galicia/espana-francia-firman-acuerdo-aseguradora-prestige-zanjar-reclamaciones-caso-25-anos-despues_1_13763922.html",
-     "summary": "El importe total que recibirá España se mantiene en secreto en virtud de un acuerdo de confidencialidad entre las partes, pero será suficiente para abonar el 100% de las indemnizaciones que aún se adeudan a pequeños…",
-     "published": "2026-12-29T15:24+00:00",
-     "image": "https://static.eldiario.es/clip/63c51b90-44ad-451a-841f-86ea949039b4_16-9-discover-aspect-ratio_default_0.jpg"
+     "title": "Google revela que sufrió un ciberataque los pasados 24 y 25 de diciembre",
+     "link": "https://www.eldiario.es/tecnologia/google-revela-sufrio-ciberataque-pasados-24-25-diciembre_1_13765220.html",
+     "summary": "Según un informe regulatorio presentado este martes ante la Comisión de Bolsa y Valores de Estados Unidos, el \"atacante aprovechó una vulnerabilidad relacionada con las credenciales de un empleado para obtener copias…",
+     "published": "2026-12-29T17:46+00:00",
+     "image": "https://static.eldiario.es/clip/c5b708a2-37df-4dab-b8cf-936c5aa16ccf_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Así han colonizado las tortugas bobas las playas españolas en los últimos 20 años",
-     "link": "https://www.eldiario.es/sociedad/han-colonizado-tortugas-bobas-playas-espanolas-ultimos-20-anos_1_13764258.html",
-     "summary": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas, gracias al aumento de las…",
-     "published": "2026-12-29T14:53+00:00",
-     "image": "https://static.eldiario.es/clip/83431a9d-299d-4b05-b3e5-b47408efdf21_16-9-discover-aspect-ratio_default_0_x1892y1691.jpg"
+     "title": "La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días",
+     "link": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
+     "summary": "Entre los nuevos datos a los que se ha tenido acceso se encuentran domicilios fiscales y fechas de nacimiento, junto a nombres y apellidos La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales…",
+     "published": "2026-12-29T17:27+00:00",
+     "image": "https://static.eldiario.es/clip/a195280f-54d3-45de-8788-450fcdc585f0_16-9-discover-aspect-ratio_default_0.jpg"
     },
     {
-     "title": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
-     "link": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
-     "summary": "La presidenta del Congreso toma la decisión después de que el líder del PP señalase esa semana como su prioridad para ser elegido jefe del Gobierno Abascal confirma que hará presidente a Feijóo “en cualquier…",
-     "published": "2026-12-29T14:19+00:00",
-     "image": "https://static.eldiario.es/clip/4f820a8a-0f15-4a0d-83d9-ac63d7696e9d_16-9-discover-aspect-ratio_default_0_x1020y337.jpg"
+     "title": "Un barco en vez de un árbol o un colador en la puerta: las 3 tradiciones de Navidad más sorprendentes en Grecia",
+     "link": "https://www.eldiario.es/spin/barco-duende-moneda-oculta-3-tradiciones-definen-navidad-griega-pm_1_13765127.html",
+     "summary": "Una de las tradiciones más curiosas de la Navidad en Grecia es la de los kallikantzari, unos duendes que viven bajo tierra intentando serrar el llamado Árbol del Mundo que sujeta la Tierra Más allá del panettone: el…",
+     "published": "2026-12-29T17:14+00:00",
+     "image": "https://static.eldiario.es/clip/583eceab-6ff5-4832-875e-c6005172e603_16-9-discover-aspect-ratio_default_0.jpg"
     }
    ]
   },
@@ -984,60 +954,60 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": [
     {
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-     "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
-     "published": "2026-12-29T17:07+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg"
+     "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+     "published": "2026-12-29T22:50+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-promo245p-jgqf/29int-cuba-live-promo245p-jgqf-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Here’s the latest.",
-     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-     "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
-     "published": "2026-12-29T17:07+00:00",
-     "image": ""
+     "title": "The Pope Got a Surprise Present: A Puppy",
+     "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+     "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+     "published": "2026-12-29T22:46+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-     "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-     "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-     "published": "2026-12-29T16:47+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg"
+     "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+     "summary": "The U.S. strike on Cuba was sharply criticized Tuesday at an emergency meeting of the U.N. Security Council.",
+     "published": "2026-12-29T22:45+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-security-council-mlwq/29int-cuba-live-security-council-mlwq-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-     "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-     "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-     "published": "2026-12-29T16:47+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg"
+     "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+     "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+     "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+     "published": "2026-12-29T22:32+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg"
+    },
+    {
+     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+     "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
+     "published": "2026-12-29T21:59+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg"
     },
     {
      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
      "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-     "published": "2026-12-29T16:11+00:00",
+     "published": "2026-12-29T21:17+00:00",
      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg"
     },
     {
-     "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-     "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-     "summary": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
-     "published": "2026-12-29T16:06+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg"
+     "title": "Ripple Effects From the Cuba Strikes",
+     "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+     "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+     "published": "2026-12-29T20:42+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-theworld-cuba-taiwan-vhcp-promo/30int-theworld-cuba-taiwan-vhcp-promo-mediumSquareAt3X.jpg"
     },
     {
-     "title": "Witness in Havana Recounts Moment U.S. Attacked",
-     "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-     "summary": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
-     "published": "2026-12-29T15:58+00:00",
+     "title": "Here’s the latest.",
+     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+     "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+     "published": "2026-12-29T20:27+00:00",
      "image": ""
-    },
-    {
-     "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-     "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-     "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-     "published": "2026-12-29T15:53+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg"
     }
    ]
   },
@@ -1049,11 +1019,32 @@
    "url": "https://www.latimes.com/world-nation/rss2.0.xml",
    "items": [
     {
-     "title": "Bots for tots: Why L.A. moms are parenting with AI agents",
-     "link": "https://www.latimes.com/business/story/2026-12-29/bots-for-tots-why-la-moms-are-using-ai-to-raise-their-kids",
-     "summary": "From ordering groceries to planning vacations, parents are turning to AI to off-load their household burdens.",
+     "title": "Beloved children's retailer shuts some of its California stores",
+     "link": "https://www.latimes.com/business/story/2026-12-29/beloved-childrens-retailer-shuts-some-of-its-california-stores",
+     "summary": "Carter's, one of the country's oldest children's clothing retailers, is shuttering 40 stores, including two in California.",
+     "published": "2026-12-29T20:56+00:00",
+     "image": ""
+    },
+    {
+     "title": "Global condemnation of Cuba strikes leaves Trump isolated",
+     "link": "https://www.latimes.com/politics/story/2026-12-29/global-condemnation-of-cuba-strikes-leaves-trump-isolated",
+     "summary": "Friendly nations and U.S. adversaries alike condemned the attack on Cuba during an emergency session of the U.N. Security Council.",
+     "published": "2026-12-29T19:50+00:00",
+     "image": ""
+    },
+    {
+     "title": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
+     "link": "https://www.latimes.com/business/story/2026-12-29/air-taxi-company-wisk-aero-to-lay-off-hundreds-following-archer-takeover",
+     "summary": "Days after air taxi company Archer Aviation completed its acquisition of Wisk Aero, Wisk notified 306 employees that their jobs would be cut.",
+     "published": "2026-12-29T19:12+00:00",
+     "image": ""
+    },
+    {
+     "title": "A hidden scanner found in Claude's desktop app raises questions about AI privacy",
+     "link": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy",
+     "summary": "An Anthropic staffer said the test, called \"Umber Finch,\" was meant to catch account farms and resellers and did not read users' chats.",
      "published": "2026-12-29T11:00+00:00",
-     "image": "https://ca-times.brightspotcdn.com/dims4/default/3f919df/2147483647/strip/false/crop/5507x3672+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff6%2Ff2%2F30f9a20c4b0a9c2a761e78a02739%2F1582119-fi-ai-moms-1-gmf.jpg"
+     "image": ""
     },
     {
      "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
@@ -1063,11 +1054,11 @@
      "image": ""
     },
     {
-     "title": "A hidden scanner found in Claude's desktop app raises questions about AI privacy",
-     "link": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy",
-     "summary": "An Anthropic staffer said the test, called \"Umber Finch,\" was meant to catch account farms and resellers and did not read users' chats.",
+     "title": "Bots for tots: Why L.A. moms are parenting with AI agents",
+     "link": "https://www.latimes.com/business/story/2026-12-29/bots-for-tots-why-la-moms-are-using-ai-to-raise-their-kids",
+     "summary": "From ordering groceries to planning vacations, parents are turning to AI to off-load their household burdens.",
      "published": "2026-12-29T11:00+00:00",
-     "image": ""
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/3f919df/2147483647/strip/false/crop/5507x3672+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff6%2Ff2%2F30f9a20c4b0a9c2a761e78a02739%2F1582119-fi-ai-moms-1-gmf.jpg"
     },
     {
      "title": "A U.S. attack shakes Cuba — and exposes deep divisions over its future",
@@ -1082,27 +1073,6 @@
      "summary": "The critical GOP response showcases a growing rift between the president and members of his party who are already frustrated by his reluctance to end the Iran war.",
      "published": "2026-12-28T22:48+00:00",
      "image": ""
-    },
-    {
-     "title": "U.S. attacks Cuba, saying it had weapons posing a 'direct threat'",
-     "link": "https://www.latimes.com/politics/story/2026-12-28/u-s-attacks-cuba-saying-it-had-weapons-posing-direct-threat",
-     "summary": "The strikes escalated a U.S. campaign to cripple Cuba's communist leadership through economic sanctions and a fuel blockade, which have instigated a growing humanitarian crisis.",
-     "published": "2026-12-28T21:32+00:00",
-     "image": ""
-    },
-    {
-     "title": "Strategists see Cuba strikes as a prelude to a broader campaign",
-     "link": "https://www.latimes.com/politics/story/2026-12-28/strategists-see-cuba-strikes-as-prelude-to-broader-campaign",
-     "summary": "A Cuban effort to defend itself from an attempt at toppling the government could further upend the U.S. economy.",
-     "published": "2026-12-28T19:32+00:00",
-     "image": ""
-    },
-    {
-     "title": "With border mostly closed, immigrant smugglers are finding other work",
-     "link": "https://www.latimes.com/world-nation/story/2026-12-28/with-border-mostly-closed-immigrant-smugglers-are-finding-other-work",
-     "summary": "Unable to sneak as many immigrants across the U.S.-Mexico border as in the past, 'coyotes' are branching out into forging visas and passports. Some are even getting jobs.",
-     "published": "2026-12-28T11:00+00:00",
-     "image": "https://ca-times.brightspotcdn.com/dims4/default/f32ada5/2147483647/strip/false/crop/8192x5464+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3f%2F59%2F60c72dae4195b780451a3c9c261d%2F1498052-fo-0321-after-trump-return-gem-015.jpg"
     }
    ]
   },
@@ -1114,60 +1084,60 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "items": [
     {
-     "title": "Lluvias y huaicos por el fenómeno El Niño EN VIVO: precipitaciones afectan Lima, Arequipa, Tumbes, Piura y Lambayeque",
-     "link": "https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/",
-     "summary": "El Senamhi mantiene alertas por lluvias de moderada a extrema intensidad en la costa, sierra y selva. Chosica reportó huaicos y el río Rímac elevó su caudal, mientras el calor extremo golpea Lima y el alud de San Gabán…",
-     "published": "2026-12-29T17:13+00:00",
-     "image": "https://www.infobae.com/resizer/v2/JD3NXL467BA4XJGUBYODKJCFIQ.png?auth=22ec310d7978f6ce9e447ce9eb68b2f7e3f304ca25e1380e046582f918fcbb52&smart=true&width=1318&height=820"
+     "title": "Usuario convierte una Nintendo Switch 2 en PC portátil y ejecuta juegos de Steam",
+     "link": "https://www.infobae.com/tecno/2026/12/29/usuario-convierte-una-nintendo-switch-2-en-pc-portatil-y-ejecuta-juegos-de-steam/",
+     "summary": "La herramienta también permite transferir juegos desde una PC a través de una red local",
+     "published": "2026-12-29T23:36+00:00",
+     "image": "https://www.infobae.com/resizer/v2/O7WTLWGCFRGKFEKTUPFWQ7RVQY.jpg?auth=667a435dddc54ed375a69f0e108f00c0a735a694c2f0d768a0aa605c3bb76a36&smart=true&width=1920&height=1241"
     },
     {
-     "title": "Alma clásica, corazón eléctrico: así es la apuesta de iCAUR para conquistar Colombia",
-     "link": "https://www.infobae.com/america/inhouse/2026/12/29/alma-clasica-corazon-electrico-asi-es-la-apuesta-de-icaur-para-conquistar-colombia/",
-     "summary": "La marca llegó al país con el V23, 100% eléctrico, y el V27, de rango extendido, y en su primer trimestre ya supera las mil unidades entre ventas y reservas",
-     "published": "2026-12-29T17:11+00:00",
-     "image": "https://www.infobae.com/resizer/v2/OOJYXCFND5EQTMKOG5KBNTCVTY.png?auth=7997ebd7fe8515b0f6d6d244445efe866bf978d19cefbab091fa3b50346bfaee&smart=true&width=1200&height=700"
+     "title": "Movilidad en Bogotá en VIVO hoy, 29 de diciembre: vagón sur de la estación Calle 72 – Areandina se encuentra cerrado por obras del metro",
+     "link": "https://www.infobae.com/colombia/2026/12/29/movilidad-en-bogota-en-vivo-hoy-29-de-diciembre-la-salida-de-la-calle-80-y-la-calle-13-presentan-alto-flujo-vehicular/",
+     "summary": "Este es el estado de las principales vías en la capital, según los informes en tiempo real de la Secretaría de Movilidad",
+     "published": "2026-12-29T23:34+00:00",
+     "image": "https://www.infobae.com/resizer/v2/JCJ7TLVHTFHA3FMMMF2VSRL35Q.jpg?auth=819e0ea19a9c41e54b0259356a4c5df00cc7371cb3e17e97385fcf8af8306426&smart=true&width=1308&height=640"
     },
     {
-     "title": "Cuándo se desarma el árbol de Navidad en Argentina",
-     "link": "https://www.infobae.com/sociedad/2026/12/29/cuando-se-desarma-el-arbol-de-navidad-en-argentina/",
-     "summary": "La tradición navideña establece una referencia para guardar los adornos, aunque cada familia mantiene sus propias costumbres al cerrar las Fiestas",
-     "published": "2026-12-29T17:11+00:00",
-     "image": "https://www.infobae.com/resizer/v2/X2PKDTDFW5FBLDZGXRD2A6SVZE.png?auth=5e79deb59c62de34282c90d7f2776a878b3f9cec4c187673dc59240577595ea8&smart=true&width=2752&height=1536"
+     "title": "Desde la Cuna: cómo renovar tu tarjeta para seguir recibiendo 1,200 pesos al bimestre en 2027",
+     "link": "https://www.infobae.com/mexico/2026/12/29/desde-la-cuna-como-renovar-tu-tarjeta-para-seguir-recibiendo-1200-pesos-al-bimestre-en-2027/",
+     "summary": "El programa está dirigido a menores de 0 a 3 años y 10 meses que vivan en la CDMX",
+     "published": "2026-12-29T23:34+00:00",
+     "image": "https://www.infobae.com/resizer/v2/45XCJO6G3BBI5O76LRL26YTYQI.jpg?auth=f59a8fb6dc1a74a5d5d480a41533973d16b68f7fde4660be9cbd41df18b4c47d&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Fuego en el mar: se incendió una lancha en Punta del Este e investigan las causas",
-     "link": "https://www.infobae.com/sociedad/2026/12/29/fuego-en-el-mar-se-incendio-una-lancha-en-punta-del-este-e-investigan-las-causas/",
-     "summary": "El incidente ocurrió en una de las zonas más concurridas del balneario uruguayo, en medio de altas temperaturas. Aún no se confirmó la causa del incendio",
-     "published": "2026-12-29T17:10+00:00",
-     "image": "https://www.infobae.com/resizer/v2/WD3G4LCQPRGW7I4M2G7Q3DKHCA.jpg?auth=578f1ea2262a3166abdaa5dc03188d36f7b0d9c00492d0c388dfb6ad00ead23f&smart=true&width=4528&height=3016"
+     "title": "Detuvieron a un adolescente de 14 años por el crimen del joven atacado cuando iba a trabajar en La Matanza",
+     "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/detuvieron-a-un-adolescente-de-14-anos-por-el-crimen-del-joven-atacado-cuando-iba-a-trabajar-en-la-matanza/",
+     "summary": "El menor fue detenido cuando conducía una moto robada que había sido usada en el ataque contra Emanuel Rivero. La Policía busca a otros tres sospechosos",
+     "published": "2026-12-29T23:34+00:00",
+     "image": "https://www.infobae.com/resizer/v2/NFYUBN6CJBBVNMYBVIKRDQQSCE.jpg?auth=7fdba47f679a7d9e39ab721b1bc567957635874e2ca9c388c9b825d24898bc29&smart=true&width=1920&height=1080"
     },
     {
-     "title": "El USPS aplicará nuevas tarifas en EEUU desde enero de 2027: quiénes pagarán más por enviar paquetes",
-     "link": "https://www.infobae.com/estados-unidos/2026/12/29/el-usps-aplicara-nuevas-tarifas-en-eeuu-desde-enero-de-2027-quienes-pagaran-mas-por-enviar-paquetes/",
-     "summary": "Los ajustes contemplan variaciones de hasta 7,9% en determinadas modalidades y un recargo por combustible que también modificará el costo final",
-     "published": "2026-12-29T17:08+00:00",
-     "image": "https://www.infobae.com/resizer/v2/3YDPMCWRVVCSFD6S2CBUG6SD4E.JPG?auth=80139e36cead487a39a86e17b05623d3761af6e254002910acd074dcf1617ea4&smart=true&width=5000&height=2813"
+     "title": "Magaly Medina sobre el cambio de Claudio Pizarro en redes sociales: “El amor hace cambiar la opinión de las personas”",
+     "link": "https://www.infobae.com/peru/2026/12/29/magaly-medina-sobre-el-cambio-de-claudio-pizarro-en-redes-sociales-el-amor-hace-cambiar-la-opinion-de-las-personas/",
+     "summary": "La conductora de Magaly TV: La Firme atribuyó la nueva faceta digital del exdelantero del Bayern Múnich a la influencia de su joven pareja peruana, con quien tiene una hija llamada Amara.",
+     "published": "2026-12-29T23:34+00:00",
+     "image": "https://www.infobae.com/resizer/v2/X7PKLLWTDJCGZFZUMLM2PWHWKM.png?auth=ccecb2dadbcd11f12e30dee0ad5cc69d430ee8cd62e6925d6484642485320d02&smart=true&width=1280&height=720"
     },
     {
-     "title": "El top 3 de José Paradela en la Liga MX que incluye a figuras de Cruz Azul y Toluca",
-     "link": "https://www.infobae.com/mexico/deportes/2026/12/29/el-top-3-de-jose-paradela-en-la-liga-mx-que-incluye-a-figuras-de-cruz-azul-y-toluca/",
-     "summary": "La lista incluye a dos compañeros con quienes el argentino comparte la zona central de La Máquina",
-     "published": "2026-12-29T17:07+00:00",
-     "image": "https://www.infobae.com/resizer/v2/UI52NV7BRZDBJDFCXVMZL72EWU.jpg?auth=4da4814e77a1edfd55f1ed3879c0c525502c2a7bbc12d6714dea0da142bf48ab&smart=true&width=1920&height=1080"
+     "title": "Recibos de luz: Minem aclara que los usuarios no asumirán los costos operativos de las empresas eléctricas durante el fenómeno El Niño",
+     "link": "https://www.infobae.com/peru/2026/12/29/recibos-de-luz-minem-aclara-que-los-usuarios-no-asumiran-los-costos-operativos-de-las-empresas-electricas-durante-el-fenomeno-el-nino/",
+     "summary": "El viceministro Osterman Bravo señaló que solo el uso de grupos electrógenos podría generar un costo adicional, estimado en menos de 15 céntimos mensuales para la mayoría de hogares",
+     "published": "2026-12-29T23:33+00:00",
+     "image": "https://www.infobae.com/resizer/v2/QQDWSQSBZVB2DDYEPDXV4IJILU.png?auth=f430fc2e47638cc9234df04b364717ba41953e17d0356980c5d6022c3f6582f6&smart=true&width=2752&height=1536"
     },
     {
-     "title": "Benfica vs. Sporting Lisboa - EN VIVO: minuto a minuto de Luis Javier Suárez en el Clásico ante el equipo de Jhon Durán",
-     "link": "https://www.infobae.com/colombia/deportes/2026/12/29/benfica-vs-sporting-lisboa-en-vivo-minuto-a-minuto-de-luis-javier-suarez-en-el-clasico-ante-el-equipo-de-jhon-duran/",
-     "summary": "En el cierre del 2026, el clásico de Lisboa tendrá la presencia de ambos colombianos en uno de los partidos que podría definir el rumbo de la Liga de Portugal",
-     "published": "2026-12-29T17:06+00:00",
-     "image": "https://www.infobae.com/resizer/v2/W2UXCB6DQRCLNNEE76N7FEI6OM.jpg?auth=139de70a1b1e5b1b9a9ea0b60e4fe43424ce001517373e1565ee7a48dc6a80c1&smart=true&width=3264&height=1826"
+     "title": "“Encanto argentino y sensualidad”: los negocios de Agustina Gandolfo en Europa y cómo potenció la carrera de Lautaro Martínez",
+     "link": "https://www.infobae.com/deportes/2026/12/29/encanto-argentino-y-sensualidad-los-negocios-de-agustina-gandolfo-en-europa-y-como-potencio-la-carrera-de-lautaro-martinez/",
+     "summary": "El diario Corriere della Sera trazó un perfil de la esposa del capitán del Inter, en el que repasó sus emprendimientos gastronómicos y su influencia en los hábitos alimenticios del delantero",
+     "published": "2026-12-29T23:32+00:00",
+     "image": "https://www.infobae.com/resizer/v2/SYGJLNGEUZAKXNUXY4HJHJYDD4.png?auth=d05cf622fbcb937ae4d0e7864d23d14397852f95f0023b07eb78244762ff171f&smart=true&width=1920&height=1080"
     },
     {
-     "title": "Calor, lluvias, dengue y... ‘washing’: el alto costo que pueden pagar marcas y empresas por llegar para la foto",
-     "link": "https://www.infobae.com/peru/2026/12/29/calor-lluvias-dengue-y-washing-el-alto-costo-que-pueden-pagar-marcas-y-empresas-por-llegar-para-la-foto/",
-     "summary": "El termómetro sube y la reputación baja. Antes de repartir regalos durante una emergencia, las organizaciones deben responder una pregunta, ¿a quiénes protegieron?",
-     "published": "2026-12-29T17:06+00:00",
-     "image": "https://www.infobae.com/resizer/v2/GTASCE6QFJHDRCIIANQ57D5EP4.jpg?auth=fa10fdb54a8c38066107a38262cf4737b3941c2c725b4df77555b5577bb7fa2d&smart=true&width=600&height=400"
+     "title": "Yanina Latorre reveló el consejo que Karina Mazzocco le dio a la China Ansa mientras atravesaba una crisis matrimonial",
+     "link": "https://www.infobae.com/teleshow/2026/12/29/yanina-latorre-revelo-el-consejo-que-karina-mazzocco-le-dio-a-la-china-ansa-mientras-atravesaba-una-crisis-matrimonial/",
+     "summary": "La conductora reveló una conversación privada entre la reciente eliminada de MasterChef y la periodista durante un momento difícil de su relación de pareja",
+     "published": "2026-12-29T23:32+00:00",
+     "image": "https://www.infobae.com/resizer/v2/WASNRUS6UNGEHM62PNICOZR22Q.png?auth=c42a7c9c2aee29263f732871a27e33f37937155c2106a32815bc79df922b693b&smart=true&width=1920&height=1080"
     }
    ]
   },
@@ -1179,59 +1149,59 @@
    "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
    "items": [
     {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
-     "summary": "O governo de Donald Trump foi alvo de críticas de nesta terça-feira (29), durante uma reunião de emergência do Conselho de Segurança da ONU convocada para discutir o ataque militar dos Estados Unidos contra Cuba na…",
-     "published": "2026-12-29T17:10+00:00",
+     "title": "Falta de vacina contra mpox deixa rede municipal de São Paulo sem primeiras doses",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/falta-de-vacina-contra-mpox-deixa-rede-municipal-de-sao-paulo-sem-primeiras-doses.shtml",
+     "summary": "A rede municipal de Saúde da capital paulista enfrenta falta de doses da vacina contra mpox . De acordo com dados da Secretaria Municipal da Saúde e do painel de monitoramento De Olho na Fila, nesta terça-feira (29), o…",
+     "published": "2026-12-29T23:22+00:00",
      "image": ""
     },
     {
-     "title": "Rossano Maranhão volta à presidência do BB para enfrentar inadimplência no agro de novo; saiba quem é",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/rossano-maranhao-volta-a-presidencia-do-bb-para-enfrentar-inadimplencia-no-agro-de-novo-saiba-quem-e.shtml",
-     "summary": "O presidente Lula (PT) bateu o martelo sobre a troca de comando do Banco do Brasil e convidou Rossano Maranhão para retornar à presidência da estatal , em substituição a Tarciana Medeiros. Leia mais (12/29/2026 - 13h57)",
-     "published": "2026-12-29T16:57+00:00",
+     "title": "Bráulio Borges desiste de ocupar cargo na equipe de Trabuco na Fazenda",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/braulio-borges-desiste-de-ocupar-cargo-na-equipe-de-trabuco-na-fazenda.shtml",
+     "summary": "O economista Bráulio Borges desistiu de ocupar o cargo de secretário-adjunto de Política Econômica do Ministério da Fazenda, para o qual havia sido indicado na equipe do chefe da pasta, Luiz Carlos Trabuco . A…",
+     "published": "2026-12-29T23:20+00:00",
      "image": ""
     },
     {
-     "title": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
-     "summary": "Emissários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, a bancada da…",
-     "published": "2026-12-29T16:53+00:00",
+     "title": "Rio ainda tem 24 mil clientes sem luz, e Light admite falhas para enfrentar calor extremo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/rio-ainda-tem-24-mil-clientes-sem-luz-e-light-admite-falhas-para-enfrentar-calor-extremo.shtml",
+     "summary": "A Light retomou no início da noite desta terça-feira (29) o fornecimento de energia a mais de 11.000 unidades consumidoras dos bairros do Leme e Copacabana, que estavam sem luz desde a manhã do dia anterior . Mas 24.697…",
+     "published": "2026-12-29T23:19+00:00",
      "image": ""
     },
     {
-     "title": "Sua caixa de som estraga o passeio dos outros",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/musica-em-letras/2026/12/sua-caixa-de-som-estraga-o-passeio-dos-outros.shtml",
-     "summary": "Deixe a caixa de som em casa. A recomendação vale para praias, cachoeiras, margens de rios, trilhas e cavernas. Se levar o celular, ponha-o no modo silencioso. Músicas, vídeos e mensagens de voz podem esperar até o fim…",
-     "published": "2026-12-29T16:50+00:00",
+     "title": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml",
+     "summary": "Ao menos 34 pessoas foram mortas após homens armados invadirem uma igreja na província de Niassa, no norte de Moçambique , no último dia 20 de dezembro, afirmou em comunicado a organização católica \"Aid to the Church in…",
+     "published": "2026-12-29T23:00+00:00",
      "image": ""
     },
     {
-     "title": "Mais de 50 parlamentares brasileiros acionam CIDH contra ataque dos EUA a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mais-de-50-parlamentares-brasileiros-acionam-cidh-contra-ataque-dos-eua-a-cuba.shtml",
-     "summary": "Um grupo de mais de 50 parlamentares prepara uma representação à CIDH (Comissão Interamericana de Direitos Humanos ) contra os Estados Unidos pela ofensiva militar contra Cuba . O documento pede que o órgão acompanhe os…",
-     "published": "2026-12-29T16:28+00:00",
+     "title": "Democratas têm poucas opções para deter rapidamente ofensiva de Trump contra Cuba",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-tem-poucas-opcoes-para-deter-rapidamente-ofensiva-de-trump-contra-cuba.shtml",
+     "summary": "Os democratas prometeram restringir o uso da força militar por Donald Trump , de Cuba ao Irã , mas dispõem de poucos instrumentos para impedir com agilidade que o presidente ordene ataques no exterior, mesmo depois de…",
+     "published": "2026-12-29T22:56+00:00",
      "image": ""
     },
     {
-     "title": "Além da Kitchens, marcenarias e lojas de móveis são alvo de cem processos por mês em 2026, diz estudo",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/alem-da-kitchens-marcenarias-e-lojas-de-moveis-sao-alvo-de-cem-processos-por-mes-em-2026-diz-estudo.shtml",
-     "summary": "Além do ruidoso caso da Kitchens, grife de móveis planejados de luxo que deixou clientes sem entregas e pediu recuperação judicial neste ano, centenas de outras empresas de marcenaria e lojas de móveis foram alvo de…",
-     "published": "2026-12-29T16:13+00:00",
+     "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
+     "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou Jorge Viana para o Ministério do Meio Ambiente . O PC do B , que chegou a ser cotado para a vaga, ficará com o Ministério do Empreendedorismo. A presidente da sigla…",
+     "published": "2026-12-29T22:53+00:00",
      "image": ""
     },
     {
-     "title": "Deltan diz que proposta de Fachin faria prevalecer ilegalidade contra ele",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deltan-diz-que-proposta-de-fachin-faria-prevalecer-ilegalidade-contra-ele.shtml",
-     "summary": "Pivô de uma guerra de decisões entre os ministros do STF (Supremo Tribunal Federal), o ex-procurador e senador eleito Deltan Dallagnol (Novo-PR) critica a proposta feita por Edson Fachin e diz que, se a medida estivesse…",
-     "published": "2026-12-29T16:10+00:00",
+     "title": "Mudança climática custou 2,5 bilhões de libras à economia de Londres no último verão",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/mudanca-climatica-custou-25-bilhoes-de-libras-a-economia-de-londres-no-ultimo-verao.shtml",
+     "summary": "A mudança climática custou mais de 2,5 bilhões de libras (R$ 18 bi) à economia de Londres ao longo do último verão do hemisfério norte, alertou o prefeito da cidade, Sadiq Khan. As perdas devem aumentar caso a capital…",
+     "published": "2026-12-29T22:50+00:00",
      "image": ""
     },
     {
-     "title": "Lula amplia espaço do Nordeste, que ganha peso político e mira 2030",
-     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-espaco-do-nordeste-que-ganha-peso-politico-e-mira-2030.shtml",
-     "summary": "O Nordeste vai ampliar sua influência política no quarto mandato do presidente Lula ( PT ), com representantes em postos estratégicos da Esplanada, na articulação com o Congresso e na composição da base aliada. Leia…",
-     "published": "2026-12-29T16:09+00:00",
+     "title": "Susana Vieira deixa mansão e se muda para apartamento na Barra da Tijuca",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/susana-vieira-deixa-mansao-e-se-muda-para-apartamento-na-barra-da-tijuca.shtml",
+     "summary": "Susana Vieira mudou de casa após passar 20 anos no mesmo endereço: uma mansão no Itanhangá, bairro do Rio de Janeiro. A rotina da atriz de 84 anos agora está estabelecida em um apartamento na Barra da Tijuca. Leia mais…",
+     "published": "2026-12-29T22:40+00:00",
      "image": ""
     }
    ]
@@ -1244,60 +1214,60 @@
    "url": "https://g1.globo.com/rss/g1/",
    "items": [
     {
-     "title": "Confira os destaques do Bom Dia Tocantins desta terça-feira (29)",
-     "link": "https://g1.globo.com/to/tocantins/playlist/confira-os-destaques-do-bom-dia-tocantins-desta-terca-feira-29.ghtml",
-     "summary": "Reveja os vídeos do telejornal.",
-     "published": "2026-12-29T17:06+00:00",
-     "image": "https://s2-g1.glbimg.com/Yi3RXG_4nZg82V7VSCNJ8TwoygI=/s01.video.glbimg.com/deo/vi/55/03/15370355"
+     "title": "Polícia prende suspeito de furtar cartões bancários de policiais dentro da Papuda, no DF",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/policia-prende-suspeito-de-furtar-cartoes-bancarios-de-policiais-dentro-da-papuda-no-df.ghtml",
+     "summary": "Um homem de 20 anos foi preso nesta terça-feira (29) por, supostamente, furtar mais de 20 cartões bancários de policiais penais que atuam no Complexo Penitenciário da Papuda, em Brasília. Segundo a apuração, os crimes…",
+     "published": "2026-12-29T23:33+00:00",
+     "image": "https://s2-g1.glbimg.com/Gcst6b2Zr6vTttia0NxKxa9kB_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/L/8MrUxZS0KDTl6X7sNwhw/up-clb-furto-cartoes-policiais-5ed6-imagem-29122026-frame-0.jpeg"
     },
     {
-     "title": "VÍDEOS: Jornal do Almoço - SC de terça-feira, 29 de dezembro de 2026",
-     "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/29/videos-jornal-do-almoco-sc-de-terca-feira-29-de-dezembro-de-2026.ghtml",
-     "summary": "Assista aos vídeos das principais notícias de Santa Catarina.",
-     "published": "2026-12-29T17:06+00:00",
-     "image": "https://s2-g1.glbimg.com/SjCfPIVlRcDKxe44UtFNtEs3TiQ=/s01.video.glbimg.com/deo/vi/66/98/15369866"
+     "title": "Santos se manifesta após goleiro Diógenes desaparecer em acidente com lanchas em Búzios",
+     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/29/santos-se-manifesta-apos-goleiro-diogenes-desaparecer-em-acidente-com-lanchas-em-buzios.ghtml",
+     "summary": "Acidente com duas lanchas deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ O Santos Futebol Clube se manifestou sobre o desaparecimento do goleiro Diógenes Vinicius da Silva, de 25 anos, após um acidente…",
+     "published": "2026-12-29T23:33+00:00",
+     "image": "https://s2-g1.glbimg.com/hlr7XJ2iXqkZfZ_9cV9Jh1w4wh8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/S/CYFCHWRYef7KvLxLhrQg/goleiro-diogenes-2-.jpg"
     },
     {
-     "title": "Entregador morre após bater moto contra árvore em Penápolis",
-     "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/29/homem-morre-apos-bater-moto-contra-arvore-em-penapolis.ghtml",
-     "summary": "William Rodrigues Bispo morreu em Penápolis (SP) Reprodução / Rede social Um entregador de 35 anos morreu após bater a motocicleta que ele conduzia contra uma árvore no bairro Jardim Bela Vista em Penápolis, no interior…",
-     "published": "2026-12-29T17:06+00:00",
-     "image": "https://s2-g1.glbimg.com/bjTdv-7R-PPNeNv6XJVHnrzeynM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/f/8VjdVWTIWGi573e0Euqg/copia-de-design-sem-nome-21-.jpg"
+     "title": "Homem morre e dois amigos são hospitalizados após beberem cachaça em garrafa com restos de veneno, no Ceará",
+     "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/homem-morre-e-dois-amigos-sao-hospitalizados-apos-beberem-cachaca-em-garrafa-com-restos-de-veneno-no-ceara.ghtml",
+     "summary": "Homem morre e amigos são internados após beberem cachaça com restos de veneno, no Ceará. Um homem morreu e outros dois foram hospitalizados em estado grave após consumirem cachaça de uma garrafa que continha restos de…",
+     "published": "2026-12-29T23:28+00:00",
+     "image": "https://s2-g1.glbimg.com/VcZSZt9p82EAFf_yA74cr2-Ac0s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/g/FM97jCTZaQ61iB0rCOiw/morto-vicosa.jpg"
     },
     {
-     "title": "Metrô de SP abre mais cedo no dia da São Silvestre após antecipação das largadas",
-     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/metro-de-sp-abre-mais-cedo-no-dia-da-sao-silvestre-apos-antecipacao-das-largadas.ghtml",
-     "summary": "São Silvestre antecipa largadas por previsão de calor extremo em SP O Metrô de São Paulo vai antecipar a abertura das estações das linhas 1-Azul, 2-Verde, 3-Vermelha e 15-Prata para as 4h nesta quinta-feira (31), dia da…",
-     "published": "2026-12-29T17:03+00:00",
-     "image": "https://s2-g1.glbimg.com/c_WXAitmDFwJVMrBjYqC5hAlJvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/s/zyKiwhSe6Bd667nAUOyg/fotojet-2026-12-28t075310.067.jpg"
+     "title": "É #FAKE que Anvisa tenha liberado polilaminina para uso no SUS",
+     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/29/e-fake-que-anvisa-tenha-liberado-polilaminina-para-uso-geral-no-sus.ghtml",
+     "summary": "Publicação com notícia falsa usa foto da pesquisadora brasileira Tatiana Lobo Coelho de Sampaio g1 Circula nas redes sociais um post afirmando que a polilaminina, proteína estudada para tratamento de lesões medulares…",
+     "published": "2026-12-29T23:23+00:00",
+     "image": "https://s2-g1.glbimg.com/fSli0UjkMrEljahL_5i1pWm0juw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/l/n7YSgCTpAPJqH2kK2BAQ/abre-materia-fof-83-.png"
     },
     {
-     "title": "Seis pessoas são presas suspeitas de tráfico de drogas em Sabará, na Grande BH",
-     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/seis-pessoas-sao-presas-suspeitas-de-trafico-de-drogas-em-sabara-na-grande-bh.ghtml",
-     "summary": "Suspeitos tentam fugir e são presos em Sabará Seis pessoas, com idades entre 20 e 36 anos, foram presas suspeitas de envolvimento com o tráfico de drogas e outros crimes no bairro Adelmolândia, em Sabará, na Região…",
-     "published": "2026-12-29T17:02+00:00",
-     "image": "https://s2-g1.glbimg.com/mplLDJNsVrmbFnoudRjNuYH17Kg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/M/zfYSyVRcynJ9GIlBODWg/apreensao-sabara.jpg"
+     "title": "Transposição: mais de 7 mil servidores já passaram para o quadro federal no Amapá",
+     "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/transposicao-mais-de-7-mil-servidores-ja-passaram-para-o-quadro-federal-no-amapa.ghtml",
+     "summary": "SEAT ofertou suporte operacional para servidores que buscaram atendimento na transposição O processo de transposição já garantiu a inclusão de mais de 7 mil servidores no quadro da União no Amapá, segundo a Secretaria…",
+     "published": "2026-12-29T23:20+00:00",
+     "image": "https://s2-g1.glbimg.com/_EvWtAOgu1dwwUCIm025TQr35oc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Q/a/c427AAT06J8by3n0BrXA/chuva-onibus-64-.jpg"
     },
     {
-     "title": "Conselho de Segurança da ONU debate crise entre EUA e Cuba; França fala agora",
-     "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+     "title": "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA",
+     "link": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
+     "summary": "Mpox no Pará: infectologista esclarece dúvidas e fala sobre a situação da doença no estado A Secretaria Municipal de Saúde (SMS) de Marabá, no sudeste do Pará, confirmou nesta segunda-feira (28) o sexto caso de mpox no…",
+     "published": "2026-12-29T23:16+00:00",
+     "image": "https://s2-g1.glbimg.com/y1AP95_krgK2mUlZve4ZMFTEo5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/B/XP8pr5RmqbdOct8uhqZA/edicao-imagens-g1-2026-12-17t102346.981.jpg"
+    },
+    {
+     "title": "Réveillon 2027: Hotéis e restaurantes realizam ceias especiais para celebrar a virada no litoral de SP",
+     "link": "https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/12/29/reveillon-2027-hoteis-e-restaurantes-realizam-ceias-especiais-para-celebrar-a-virada-no-litoral-de-sp.ghtml",
+     "summary": "Restaurantes da Baixada Santista celebram a chegada de 2027 com cardápios especiais. Divulgação/Hideout Quem deseja celebrar a chegada de 2027 sem se preocupar com a ceia, hotéis e restaurantes de Santos, São Vicente e…",
+     "published": "2026-12-29T23:15+00:00",
+     "image": "https://s2-g1.glbimg.com/Ezo1vsWtwALndSZHa2tDdkdTR20=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/z/ENTAIZRHuBk0fvcGqzIw/hideout-60.jpg"
+    },
+    {
+     "title": "VÍDEOS: Jornal Anhanguera 2ª Edição de terça-feira, 29 de dezembro de 2026",
+     "link": "https://g1.globo.com/go/goias/edicao/2026/12/29/videos-jornal-anhanguera-2-edicao-de-terca-feira-29-de-dezembro-de-2026.ghtml",
      "summary": "",
-     "published": "2026-12-29T17:00+00:00",
-     "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg"
-    },
-    {
-     "title": "Cuba chama ataque dos EUA de 'agressão covarde' e diz que ele põe em perigo a segurança da América Latina",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/29/cuba-fala-sobre-ataque-dos-eua-em-reuniao-do-conselho-da-onu.ghtml",
-     "summary": "O embaixador de Cuba na ONU, Ernesto Soberón Guzmán, afirmou nesta terça-feira (29) no Conselho de Segurança que o governo Trump cometeu uma \"agressão covarde\" contra a ilha e que \"busca uma mudança de regime que nunca…",
-     "published": "2026-12-29T16:59+00:00",
-     "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg"
-    },
-    {
-     "title": "Homem é morto a tiros na casa da amiga da namorada em Ourinhos",
-     "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/29/homem-e-morto-a-tiros-na-casa-da-amiga-da-namorada-em-ourinhos.ghtml",
-     "summary": "Homem de 43 anos é morto a tiros na madrugada de terça-feira (29), em Ourinhos (SP). O crime ocorreu na Rua Cambará Gabriel Pelosi/TV TEM Um homem de 43 anos foi morto a tiros na madrugada de terça-feira (29), em…",
-     "published": "2026-12-29T16:59+00:00",
-     "image": "https://s2-g1.glbimg.com/sq-o-QeL5go0sJWV1-MPYzM9GvA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/r/1mOZMvQNK2WSu0kuOT7Q/novo-projeto-2026-08-17t125939.674.png"
+     "published": "2026-12-29T23:14+00:00",
+     "image": "https://s2-g1.glbimg.com/1SXmISKglsti3UKUlyHAbEtZfhA=/s01.video.glbimg.com/deo/vi/78/12/15371278"
     }
    ]
   },
@@ -1309,59 +1279,59 @@
    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
    "items": [
     {
-     "title": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
-     "summary": "O governo de Donald Trump foi alvo de críticas de nesta terça-feira (29), durante uma reunião de emergência do Conselho de Segurança da ONU convocada para discutir o ataque militar dos Estados Unidos contra Cuba na…",
-     "published": "2026-12-29T17:10+00:00",
+     "title": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml",
+     "summary": "Ao menos 34 pessoas foram mortas após homens armados invadirem uma igreja na província de Niassa, no norte de Moçambique , no último dia 20 de dezembro, afirmou em comunicado a organização católica \"Aid to the Church in…",
+     "published": "2026-12-29T23:00+00:00",
      "image": ""
     },
     {
-     "title": "Trump é o presidente dos EUA que mais atacou fora da 2ª Guerra",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-e-o-presidente-dos-eua-que-mais-atacou-fora-da-2a-guerra.shtml",
-     "summary": "O presidente americano, Donald Trump , é o líder de seu país que mais atacou outras nações na história, com a exceção do período da Segunda Guerra Mundial , na qual os Estados Unidos ingressaram após serem atacados pelo…",
-     "published": "2026-12-29T14:54+00:00",
+     "title": "Democratas têm poucas opções para deter rapidamente ofensiva de Trump contra Cuba",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-tem-poucas-opcoes-para-deter-rapidamente-ofensiva-de-trump-contra-cuba.shtml",
+     "summary": "Os democratas prometeram restringir o uso da força militar por Donald Trump , de Cuba ao Irã , mas dispõem de poucos instrumentos para impedir com agilidade que o presidente ordene ataques no exterior, mesmo depois de…",
+     "published": "2026-12-29T22:56+00:00",
      "image": ""
     },
     {
-     "title": "Premiê do Reino Unido cita falta de evidências e diz que não apoia ataque dos EUA a Cuba",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/premie-do-reino-unido-cita-falta-de-evidencias-e-diz-que-nao-apoia-ataque-dos-eua-a-cuba.shtml",
-     "summary": "O Reino Unido não pode apoiar o ataque dos Estados Unidos a Cuba porque não viu nenhuma prova que justificasse a ação militar, afirmou nesta terça-feira (29) o primeiro-ministro Andy Burnham . Leia mais (12/29/2026 …",
-     "published": "2026-12-29T14:42+00:00",
+     "title": "Ataque dos EUA desata onda de repressão em Cuba, dizem ONGs",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-desata-onda-de-repressao-em-cuba-dizem-ongs.shtml",
+     "summary": "\"Cansada\", diz a cubana Camila Rodríguez ao responder sobre como está desde o ataque dos Estados Unidos contra instalações no porto de Havana, na madrugada de segunda-feira (28). \"Sinto muito medo, muita expectativa…",
+     "published": "2026-12-29T20:35+00:00",
      "image": ""
     },
     {
-     "title": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml",
-     "summary": "A Mongólia entronizou nesta terça-feira (29) um menino de 11 anos como o mais alto líder espiritual budista do país, em uma cerimônia de grande importância histórica e que envolve sensibilidades diplomáticas com a China…",
-     "published": "2026-12-29T12:15+00:00",
+     "title": "Especialistas consideram difícil Cuba manter indústria de drones militares",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/especialistas-consideram-dificil-cuba-manter-industria-de-drones-militares.shtml",
+     "summary": "Especialistas do setor de drones afirmam que Cuba teria condições de desenvolver aeronaves militares de menor complexidade, mesmo diante das restrições econômicas impostas ao país, mas avaliam que manter uma indústria…",
+     "published": "2026-12-29T19:06+00:00",
      "image": ""
     },
     {
-     "title": "Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ataque-dos-eua-a-cuba-testam-disposicao-da-china-de-manter-apoio-economico-a-ilha.shtml",
-     "summary": "A economia de Cuba foi debilitada por décadas de sanções dos Estados Unidos e por um embargo recente ao petróleo, mas um país ajudou a amortecer o impacto: a China . Leia mais (12/29/2026 - 09h15)",
-     "published": "2026-12-29T12:15+00:00",
+     "title": "Movimentos sociais de esquerda organizam envio de ajuda humanitária a Cuba",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/movimentos-sociais-de-esquerda-organizam-envio-de-ajuda-humanitaria-a-cuba.shtml",
+     "summary": "Após o ataque militar realizado pelos Estados Unidos contra instalações militares em Cuba nesta segunda-feira (28), brigadas de ajuda humanitária estão sendo organizadas para levar assistência a Havana. A iniciativa é…",
+     "published": "2026-12-29T19:05+00:00",
      "image": ""
     },
     {
-     "title": "Chanceler da China condena ataque a Cuba, mas reafirma estabilidade com os EUA",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-china-condena-ataque-a-cuba-mas-reafirma-estabilidade-com-os-eua.shtml",
-     "summary": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata…",
-     "published": "2026-12-29T11:30+00:00",
+     "title": "CNBB se diz solidária a cubanos e fala em 'momento de sofrimento'",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cnbb-se-diz-solidaria-a-cubanos-e-fala-em-momento-de-sofrimento.shtml",
+     "summary": "A CNBB (Conferência Nacional dos Bispos do Brasil) evocou um \"momento de sofrimento, apreeensão e incertezas\" ao manifestar solidariedade aos bispos e à população de Cuba após o ataque dos Estados Unidos a instalações…",
+     "published": "2026-12-29T18:07+00:00",
      "image": ""
     },
     {
-     "title": "EUA elevam alerta de viagem para Cuba, citando risco de distúrbios",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-elevam-alerta-de-viagem-para-cuba-citando-risco-de-disturbios.shtml",
-     "summary": "Os Estados Unidos elevaram nesta segunda-feira (28) seu alerta de viagem para Cuba , advertindo os cidadãos sobre o risco de distúrbios no país caribenho após o bombardeio americano a uma instalação militar em Havana…",
-     "published": "2026-12-29T07:12+00:00",
+     "title": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justificativa-dos-eua-para-ataque-a-cuba-e-ficcao-diz-brasil-na-onu.shtml",
+     "summary": "O Brasil classificou nesta terça-feira (29) de \"uma ficção\" a justificativa apresentada pelo governo de Donald Trump para bombardear Cuba e, numa aparente alusão à invasão do Iraque pelos Estados Unidos , em 2003…",
+     "published": "2026-12-29T18:02+00:00",
      "image": ""
     },
     {
-     "title": "Frei Betto diz que Cuba tem direito a governo autoritário como defesa contra EUA",
-     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/frei-betto-diz-que-cuba-tem-direito-a-governo-autoritario-como-defesa-contra-eua.shtml",
-     "summary": "Cuba tem direito de ter um governo autoritário. A afirmação é de Frei Betto , frade dominicano e escritor que há 46 anos mantém uma relação estreita com a ilha. Ele defende que o regime de partido único, ainda que…",
-     "published": "2026-12-29T07:00+00:00",
+     "title": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo",
+     "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/rei-da-espanha-indica-conservador-alberto-feijoo-para-tentar-formar-governo.shtml",
+     "summary": "O rei Felipe 6º, da Espanha , indicou nesta terça-feira (29) o líder do conservador Partido Popular (PP), Alberto Núñez Feijóo , para se submeter a uma votação parlamentar para o cargo de primeiro-ministro , informou a…",
+     "published": "2026-12-29T17:47+00:00",
      "image": ""
     }
    ]
@@ -1439,60 +1409,60 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "items": [
     {
-     "title": "‘Now, let’s end Russia-Ukraine war’: Trump announces 1,400 prisoner swap during New Year ceasefire",
-     "link": "https://timesofindia.indiatimes.com/world/europe/now-lets-end-russia-ukraine-war-trump-announces-1400-prisoner-swap-during-new-year-ceasefire/articleshow/137146707.cms",
+     "title": "Ancient rib found in Mississippi creek may hold clues to human activity",
+     "link": "https://timesofindia.indiatimes.com/science/archaeology/a-mississippi-fossil-hunter-pulled-an-ancient-rib-from-creek-gravel-believed-to-belong-to-a-mastodon-it-bears-unusual-straight-marks-that-may-offer-clues-to-early-human-activity/articleshow/137133795.cms",
      "summary": "",
-     "published": "2026-12-29T16:53+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137147132,imgsize-165322.cms"
+     "published": "2026-12-29T23:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137133958,imgsize-110577.cms"
     },
     {
-     "title": "New York village loses fraud case over property transfer before demolition",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-village-demolished-a-dangerous-building-and-claimed-its-former-owners-property-transfer-two-months-earlier-was-fraudulent-four-years-later-judges-have-rejected-the-villages-case-against-her/articleshow/137144773.cms",
-     "summary": "New York’s Appellate Division has sided with Cecilia Fagan Polidori in Herkimer’s dispute over emergency demolition expenses. Polidori transferred the building to Shawn Gilbert before village officials ordered it…",
-     "published": "2026-12-29T16:17+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137145794,imgsize-1543861.cms"
-    },
-    {
-     "title": "Inside Cuba's ruling circle: 7 faces who could decide what happens next",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/inside-cubas-ruling-circle-7-faces-who-could-decide-what-happens-next/articleshow/137145120.cms",
+     "title": "In a first, Nepal charges SC ex-chief justice with ‘fixing’ cases for money",
+     "link": "https://timesofindia.indiatimes.com/world/south-asia/in-a-first-nepal-charges-sc-ex-chief-justice-with-fixing-cases-for-money/articleshow/137154372.cms",
      "summary": "",
-     "published": "2026-12-29T16:17+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137146144,imgsize-572885.cms"
+     "published": "2026-12-29T22:40+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137154374,imgsize-408815.cms"
     },
     {
-     "title": "Missouri family loses federal claims after deputy kills missing dog found on neighbour's porch",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-missouri-familys-dog-wandered-off-during-a-storm-in-2023-and-was-found-on-a-neighbours-porch-a-deputy-put-him-down-believing-he-was-injured-and-judges-have-now-rejected-the-familys-federal-claims/articleshow/137145639.cms",
-     "summary": "The Eighth Circuit affirmed dismissal of Parker’s owners’ claims after a deputy shot him. Parker vanished during an August 2023 storm; a neighbour later found him without identification. The deputy, believing Parker was…",
-     "published": "2026-12-29T16:03+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137145774,imgsize-1000557.cms"
+     "title": "Public Easement Appeal: Florida panel sends road dispute back; public status remains unresolved",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-florida-property-owner-cut-down-trees-and-laid-them-across-a-dirt-road-after-a-county-refused-to-give-it-up-the-neighbour-who-used-the-road-sued-and-won-at-trial-but-appeals-judges-have-now-overturned-that-victory/articleshow/137096730.cms",
+     "summary": "An old deed did not automatically turn a Hidden Highlands route into a public road, Florida’s appeals court ruled, overturning a neighbor’s disputed-road win. The 1955 document granted passage over a 33-foot strip, yet…",
+     "published": "2026-12-29T22:32+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137096758,imgsize-88224.cms"
     },
     {
-     "title": "Minnesota townhome association wins $335,225 in insurance interest after hail damage dispute",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-townhome-community-received-58413-from-its-insurer-after-a-2022-hailstorm-an-appraisal-put-the-replacement-cost-at-1-74-million-and-judges-have-now-upheld-335225-in-interest/articleshow/137145471.cms",
-     "summary": "Minnesota’s appeals court has upheld a $335,225 interest award to a townhome association, rejecting State Farm’s argument that interest should begin only after it received damage records in December 2023. The judges…",
-     "published": "2026-12-29T16:03+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137145826,imgsize-1863569.cms"
+     "title": "A Wisconsin shop owner found a hand-painted Pepsi advert from around 1950 behind a 50 year old siding",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-wisconsin-shop-owner-was-having-her-siding-replaced-when-the-worker-told-her-he-had-found-something-it-was-a-hand-painted-pepsi-advert-from-around-1950-still-bright-because-it-had-been-covered-for-at-least-50-years/articleshow/137113199.cms",
+     "summary": "A forgotten slice of Wausau history has emerged beneath a building’s siding: a Pepsi-Cola advertisement beside Otto’s Grocery sign. After owner Nancy Bornheimer posted a photo, visitors flocked to see the mural…",
+     "published": "2026-12-29T22:27+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137113258,imgsize-186966.cms"
     },
     {
-     "title": "Minnesota man loses bid to reduce $2,650 monthly payments to disabled ex-wife after six-year legal battle",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-was-ordered-to-pay-his-disabled-ex-wife-2650-a-month-in-2012-then-sought-a-reduction-when-she-earned-about-400-a-month-as-a-cashier-six-years-after-his-request-judges-have-rejected-it/articleshow/137145258.cms",
-     "summary": "The Minnesota Court of Appeals has upheld Charles Backman’s obligation to pay Angela $2,650 in monthly maintenance, rejecting his request to modify the award. Charles argued she could increase her income by working more…",
-     "published": "2026-12-29T15:41+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137145374,imgsize-1409188.cms"
+     "title": "Chinese imperial bird paintings found in UK homes fetch £780,480 at auction",
+     "link": "https://timesofindia.indiatimes.com/world/uk/chinese-imperial-bird-paintings-hung-in-uk-family-homes-for-decades-without-anyone-realising-their-true-worth-a-chance-discovery-led-to-a-780480-auction-sale/articleshow/137139361.cms",
+     "summary": "",
+     "published": "2026-12-29T22:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137139555,imgsize-1026749.cms"
     },
     {
-     "title": "South Korea records zero foreign adoptions in 2026 as govt takes control of system",
-     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
-     "summary": "South Korea may end 2026 without sending children abroad for adoption, ending a seven-decade practice. Government control began in July 2025, and no non-relative adoptions have been approved since then. This year’s sole…",
-     "published": "2026-12-29T15:34+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137145259,imgsize-280290.cms"
+     "title": "Maine court upholds order against woman who threatened neighbour over beach access road",
+     "link": "https://timesofindia.indiatimes.com/world/us/a-maine-woman-put-a-fence-across-a-private-road-that-her-neighbours-used-to-reach-the-beach-when-one-of-them-took-it-apart-she-yelled-that-she-had-a-gun-and-the-states-top-court-has-upheld-an-order-against-her/articleshow/137103650.cms",
+     "summary": "Maine's top court has upheld a one-year harassment order against Leslie A Tidwell, who threatened a neighbour during a dispute over a private road leading to a beach. The woman had installed a fence across the road…",
+     "published": "2026-12-29T21:29+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137104193,imgsize-315800.cms"
     },
     {
-     "title": "Los Angeles landlord loses 558-tenant eviction case and is ordered to pay $423,065 in legal fees",
-     "link": "https://timesofindia.indiatimes.com/world/us/a-los-angeles-landlord-sent-eviction-notices-to-558-tenants-in-2023-ahead-of-a-fire-safety-renovation-estimated-at-over-300-million-appeal-judges-have-upheld-the-tenants-win-and-423065-in-legal-fees/articleshow/137144655.cms",
-     "summary": "A California appeals court blocked a landlord from using the Ellis Act to evict 558 tenants ahead of safety renovations, finding the company planned to refurbish the apartments and rent them again rather than leave the…",
-     "published": "2026-12-29T15:07+00:00",
-     "image": "https://static.toiimg.com/photo/msid-137144757,imgsize-1770067.cms"
+     "title": "Donut, a deaf 4-year-old cat from Nottingham, has the world's loudest meow at 82.7 decibels",
+     "link": "https://timesofindia.indiatimes.com/world/us/donut-a-deaf-4-year-old-cat-from-nottingham-has-the-worlds-loudest-meow-at-82-7-decibels-but-he-refused-to-meow-for-guinness-officials-so-his-owners-had-to-film-him-at-home-to-prove-the-record/articleshow/137040342.cms",
+     "summary": "Donut, a deaf cat from Nottingham, has earned official Guinness recognition after his meow reached 82.7 decibels. He stayed quiet during the team's first visit, distracted by visitors and cameras, so his owners later…",
+     "published": "2026-12-29T21:26+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137040505,imgsize-77606.cms"
+    },
+    {
+     "title": "Woman discovers a secret room in Wales with old photographs hidden behind wallpaper",
+     "link": "https://timesofindia.indiatimes.com/world/uk/a-woman-in-wales-opens-a-boarded-up-cupboard-to-store-her-vacuum-cleaner-discovers-a-secret-room-believed-to-have-been-sealed-for-years-with-old-photographs-hidden-behind-wallpaper/articleshow/137136668.cms",
+     "summary": "",
+     "published": "2026-12-29T21:25+00:00",
+     "image": "https://static.toiimg.com/photo/msid-137136971,imgsize-59192.cms"
     }
    ]
   },
@@ -1504,60 +1474,60 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "items": [
     {
-     "title": "Admiralty MTR flashes ‘station closed’ and fire alert, but trains run as normal",
-     "link": "https://www.scmp.com/news/hong-kong/transport/article/3379723/admiralty-mtr-flashes-station-closed-and-fire-alert-trains-run-normal",
-     "summary": "Hong Kong’s Admiralty MTR station displayed “station closed” signs late on Tuesday night and broadcast a fire alarm alert, though train services appeared to continue normally. A South China Morning Post reporter…",
-     "published": "2026-12-29T16:52+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/9c9e49d0-d301-406b-ae67-3002565236c2_bee4a9bb.jpg?itok=vYcdffor&v=1798562557"
+     "title": "How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027",
+     "link": "https://www.scmp.com/business/banking-finance/article/3379684/how-hedge-funds-and-quant-firms-may-fuel-hong-kongs-two-speed-office-recovery-2027",
+     "summary": "Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains…",
+     "published": "2026-12-29T23:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c6d49ee7-2b27-4659-b47c-fc0e0816e92f_01955320.jpg?itok=kSwJ5Hnq&v=1798537035"
     },
     {
-     "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-     "summary": "Russia and Ukraine are poised to swap hundreds more prisoners of war this week, officials said on Tuesday, while Kyiv warned that Moscow is preparing a major missile attack before a coming ceasefire. The countries will…",
-     "published": "2026-12-29T16:51+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/c135a659-536e-413e-8120-afc4c91a17f1_ae70f07f.jpg?itok=moH6fI5R&v=1798562812"
+     "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
+     "summary": "North Korean leader Kim Jong-un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with US President Donald Trump, state…",
+     "published": "2026-12-29T22:55+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/fda5b98c-211c-4bd6-863b-cefe82cf3600_b3a8df33.jpg?itok=eKWHiyjT&v=1798584830"
     },
     {
-     "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
-     "summary": "The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a former national cricket captain among…",
-     "published": "2026-12-29T14:51+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/702b23d4-e6e1-4614-908d-4c30c23593be_96100aa8.jpg?itok=FhYHx_ss&v=1798555863"
+     "title": "US Congress talked tough on China but passed few bills",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
+     "summary": "Countering China was a major theme across numerous committees in the US Congress during the two years of Republican control that ends at noon on Sunday. But only a small proportion of the bills introduced survived the…",
+     "published": "2026-12-29T22:31+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0f6206a0-c151-4927-ab27-4b9fbced1335_f794b820.jpg?itok=DnpEEtMi&v=1798583480"
     },
     {
-     "title": "Hong Kong showcases heavy-lift cargo drones as part of low-altitude economy push",
-     "link": "https://www.scmp.com/news/hong-kong/transport/article/3379712/hong-kong-showcases-heavy-lift-cargo-drones-part-low-altitude-economy-push",
-     "summary": "Hong Kong could start using heavy-lift drones to transport sewage sludge between outlying islands, as the city pushes ahead with developing its low-altitude economy. The city on Tuesday showcased trial flights of two…",
-     "published": "2026-12-29T14:50+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/d98e2092-a95e-462d-9da0-ce8b0a074c64_d3016ec5.jpg?itok=p4O0WxOW&v=1798555800"
+     "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon",
+     "summary": "SpaceX ⁠said it was ⁠seeking US approval for 605 ⁠satellites to relay communications to and from the moon, as the United States and China work to return humans to the moon. The proposed Lunarlink communications network…",
+     "published": "2026-12-29T22:21+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/8b8101c3-779d-4576-bda1-a013a32fd0ac_d23e7a4c.jpg?itok=yaIB6-nt&v=1798582823"
     },
     {
-     "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-     "link": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-     "summary": "More than 5,700 migrants died trying to reach Spain this year, almost double the figure for 2025 as deaths on the Atlantic route from Gambia soared, a Spanish migration rights group said on Tuesday. Caminando Fronteras…",
-     "published": "2026-12-29T14:26+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a844d85d-c22a-45c7-bf86-d6616bc39656_bfcca9da.jpg?itok=x_JuWAD8&v=1798554355"
+     "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+     "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi…",
+     "published": "2026-12-29T22:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/c334eac9-1bea-4bae-a76e-7c7b8b77839b_7e192c11.jpg?itok=L1qYmN4d&v=1798520936"
     },
     {
-     "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-     "summary": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian…",
-     "published": "2026-12-29T14:00+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/23b065f1-0b4d-41c7-afce-723048564c31_9de32824.jpg?itok=Du-0SGLb&v=1798541919"
+     "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+     "link": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+     "summary": "America’s leading artificial intelligence executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before lawmakers in February amid global calls for the US and China to establish AI guard rails…",
+     "published": "2026-12-29T22:00+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/3756b684-46ab-4d23-ab4f-1f6e0862b176_f0543493.jpg?itok=LyLYy1uh&v=1798581602"
     },
     {
-     "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
-     "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on…",
-     "published": "2026-12-29T13:30+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=zMzw06Ch&v=1798542552"
+     "title": "Trump ‘probably violates Constitution’ with early Truth Social feed to Wall Street: judge",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+     "summary": "US President Donald Trump is probably violating the Constitution by letting Wall Street firms pay US$100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal…",
+     "published": "2026-12-29T21:50+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/50ba9404-9bd8-425b-ba74-5c655a4cb4e6_63b7b92d.jpg?itok=O1RdIsPs&v=1798580923"
     },
     {
-     "title": "New helipad at Queen Mary Hospital could save time for critically ill patients",
-     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379705/new-helipad-queen-mary-hospital-will-help-save-time-critically-ill-patients",
-     "summary": "A rooftop helipad at the new clinical block of Hong Kong’s Queen Mary Hospital could cut travel times for emergency patients from outlying islands by at least a third, with the service expected to start in the third…",
-     "published": "2026-12-29T13:12+00:00",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/678df32a-5a1b-4088-b841-e3d4ec997bc4_5dc9d91a.jpg?itok=5mNXMXXH&v=1798547833"
+     "title": "Hong Kong’s legal system is the best response to US chip curbs",
+     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs",
+     "summary": "Hong Kong appears in the newest US export control law, and not by implication or through the usual formula of “China, including Hong Kong”. The Export Controls Modernisation Act of 2026, which swept through Congress…",
+     "published": "2026-12-29T21:30+00:00",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/c357e847-8868-48b7-bd85-db3a8faf0cfe_364cad4a.jpg?itok=nZQDbAUk&v=1798449961"
     }
    ]
   },
@@ -1569,60 +1539,60 @@
    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
    "items": [
     {
-     "title": "Taipei alarmed after Trump describes Taiwan as part of China",
-     "link": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256",
-     "summary": "The comments, made by the US president on his Truth Social platform, raise concerns about Washington DC's commitment to the longstanding One China policy.",
-     "published": "2026-12-29T14:05+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/604d7ca1d03555e155779d11fa6bc88f?impolicy=wcms_crop_resize&cropH=1935&cropW=3440&xPos=0&yPos=98&width=862&height=485"
+     "title": "Sophisticated hacking tool found on Grazia website",
+     "link": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+     "summary": "By simply visiting fashion magazine website Grazia, iPhone users with old software may have unwittingly exposed themselves to malicious code allowing hackers to steal their private information.",
+     "published": "2026-12-29T22:33+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/bfd6b6d2c7fc067f6ce571d55f2b3c32?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
-     "link": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158",
-     "summary": "The official news page of the Vatican published a post confirming the new resident's arrival after photographs of Max riding in the papal vehicle circulated in Italian media.",
-     "published": "2026-12-29T13:37+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/c117701395f9d18aad33ae4b1441b12c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=431&width=862&height=485"
+     "title": "Live: Horror start for Aussies as Black Caps strike immediately with new ball",
+     "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
+     "summary": "Josh Inglis is out LBW in the third over of the day as the Black Caps look to set up a chase on day five at the MCG. Follow live.",
+     "published": "2026-12-29T22:31+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/39c3901db108a745acdc90b3fd93e507?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=99&width=862&height=485"
     },
     {
-     "title": "Mongolia appoints 11yo boy as new spiritual leader",
-     "link": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070",
-     "summary": "In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.",
-     "published": "2026-12-29T10:44+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/07dee5cc5ec29827620353347970deb0?impolicy=wcms_crop_resize&cropH=2229&cropW=3963&xPos=0&yPos=0&width=862&height=485"
+     "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
+     "link": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
+     "summary": "NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.",
+     "published": "2026-12-29T21:49+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/d8d6887f58b0c1b5430b9b0df89c3b8c?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
     },
     {
-     "title": "Woman killed by falling tree branch at Gippsland campsite",
-     "link": "https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124",
-     "summary": "Police say the 56-year-old was struck while camping at Narracan.",
-     "published": "2026-12-29T10:34+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/b74f950b4ec9c773dda9dc86d2de4de4?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=175&width=862&height=485"
+     "title": "Sydney Hobart overall winner expected today",
+     "link": "https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492",
+     "summary": "The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due in Hobart today.",
+     "published": "2026-12-29T21:32+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/9b0ab5a59eab46200f08a0633deba0fe?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=360&width=862&height=485"
     },
     {
-     "title": "Fatal crash 'a matter of time' as locals say road safety concerns ignored",
-     "link": "https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230",
-     "summary": "One spot on a popular highway in southern Western Australia has seen two crashes within a month, prompting renewed calls to improve the safety of the road.",
-     "published": "2026-12-29T09:37+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/c5eda391ad45845880a3aa8a438e76c6?impolicy=wcms_crop_resize&cropH=2359&cropW=4193&xPos=408&yPos=366&width=862&height=485"
+     "title": "Proteas star fined after bat hits spectator during Test win over England",
+     "link": "https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470",
+     "summary": "South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.",
+     "published": "2026-12-29T21:12+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/87540820b96a2a7eb7f6139ccbf1f2a4?impolicy=wcms_crop_resize&cropH=1232&cropW=2190&xPos=0&yPos=60&width=862&height=485"
     },
     {
-     "title": "'Superhero efforts' from firefighters as SA survives another day of catastrophic danger",
-     "link": "https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640",
-     "summary": "South Australia appears to have emerged from another day of catastrophic fire danger largely unscathed despite two significant grassfires.",
-     "published": "2026-12-29T09:26+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/7d165748e64efae810e2841718b9fe03?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=251&width=862&height=485"
+     "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
+     "link": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
+     "summary": "Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.",
+     "published": "2026-12-29T21:01+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/2437f423edeb33f4cf7fc034283d5efa?impolicy=wcms_crop_resize&cropH=986&cropW=1754&xPos=165&yPos=0&width=862&height=485"
     },
     {
-     "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
-     "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
-     "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
-     "published": "2026-12-29T08:46+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/010ce43a667b3b10b9cc498efc043051?impolicy=wcms_crop_resize&cropH=1225&cropW=2178&xPos=0&yPos=0&width=862&height=485"
+     "title": "Alice Springs patient referred for urgent ultrasound left waiting for months",
+     "link": "https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084",
+     "summary": "People across the Northern Territory are waiting long periods for ultrasounds even with urgent referrals, with health professionals accusing the NT government of being \"asleep at the wheel\".",
+     "published": "2026-12-29T20:53+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/0d70f710b1983dccbce824d17b67ba9a?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=359&width=862&height=485"
     },
     {
-     "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
-     "link": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776",
-     "summary": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas.",
-     "published": "2026-12-29T08:31+00:00",
-     "image": "https://live-production.wcms.abc-cdn.net.au/10d4eab19a073ad49d1f342a691ba720?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485"
+     "title": "Two major SA fires and a dozen small outbreaks contained by CFS crews",
+     "link": "https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456",
+     "summary": "Two blazes that burned through more than 1,000 hectares of South Australian grassland have been contained by Country Fire Service crews.",
+     "published": "2026-12-29T20:52+00:00",
+     "image": "https://live-production.wcms.abc-cdn.net.au/bf187dc917a3f9c5fc4ec230b4be426a?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=200&width=862&height=485"
     }
    ]
   },
@@ -1634,59 +1604,59 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": [
     {
-     "title": "Russian attack on Ukraine kills three people",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-     "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
-     "published": "2026-12-29T16:44+00:00",
+     "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+     "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+     "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+     "published": "2026-12-29T23:24+00:00",
      "image": ""
     },
     {
-     "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-     "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-     "published": "2026-12-29T16:39+00:00",
+     "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+     "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+     "published": "2026-12-29T23:12+00:00",
      "image": ""
     },
     {
-     "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-     "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-     "published": "2026-12-29T16:15+00:00",
+     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+     "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+     "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+     "published": "2026-12-29T21:44+00:00",
      "image": ""
     },
     {
-     "title": "Finland boosts air defences after shooting down Russian missile",
-     "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-     "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-     "published": "2026-12-29T15:53+00:00",
+     "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+     "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+     "published": "2026-12-29T21:39+00:00",
      "image": ""
     },
     {
-     "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-     "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-     "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-     "published": "2026-12-29T15:52+00:00",
+     "title": "Driver rescued alive after four days buried under snow in Kashmir",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+     "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+     "published": "2026-12-29T21:17+00:00",
      "image": ""
     },
     {
-     "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-     "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-     "published": "2026-12-29T15:50+00:00",
+     "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+     "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+     "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+     "published": "2026-12-29T21:06+00:00",
      "image": ""
     },
     {
-     "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-     "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-     "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-     "published": "2026-12-29T15:32+00:00",
+     "title": "Why a white man is fighting to keep a Caribbean island Black",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+     "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+     "published": "2026-12-29T20:45+00:00",
      "image": ""
     },
     {
-     "title": "Protests erupt across US against attack on Cuba",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-     "summary": "",
-     "published": "2026-12-29T15:07+00:00",
+     "title": "Why has Trump attacked Cuba now?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+     "summary": "Western allies say the US strike violates international law.",
+     "published": "2026-12-29T20:42+00:00",
      "image": ""
     }
    ]
@@ -1698,6 +1668,27 @@
    "region": "mena",
    "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
    "items": [
+    {
+     "title": "Central Africa: Eastern DRC - Why International Accountability Must Go Beyond Blaming Rwanda",
+     "link": "https://allafrica.com/stories/202612290503.html",
+     "summary": "[New Times] The international community cannot sustainably resolve the crisis in eastern Democratic Republic of Congo (DRC) by focusing almost exclusively on Rwanda while overlooking governance, security and political…",
+     "published": "2026-12-29T23:22+00:00",
+     "image": ""
+    },
+    {
+     "title": "Central Africa: How Rwanda Aims to Unlock $1bn in Tourism Revenue",
+     "link": "https://allafrica.com/stories/202612290496.html",
+     "summary": "[New Times] Rwanda's ambition to generate more than $1 billion in annual tourism revenue by 2029 hinges on its ability to attract more visitors, encourage longer stays, increase visitor spending and diversify tourism…",
+     "published": "2026-12-29T23:22+00:00",
+     "image": ""
+    },
+    {
+     "title": "Africa: Africa's Future Depends on Democracy That Delivers",
+     "link": "https://allafrica.com/stories/202612290460.html",
+     "summary": "[allAfrica] As 2026 draws to a close, a worrisome paradox is emerging across Africa: Some of the continent's most impressive economic advances are occurring alongside an erosion of political freedoms.",
+     "published": "2026-12-29T19:13+00:00",
+     "image": ""
+    },
     {
      "title": "South Africa: Madlanga Commission Shows How Prosecutorial Missteps Can Put Our Constitutional Rights At Risk",
      "link": "https://allafrica.com/stories/202612290332.html",
@@ -1730,27 +1721,6 @@
      "title": "Nigeria: Akpabio - State Police Will Help End Banditry, Kidnapping",
      "link": "https://allafrica.com/stories/202612290320.html",
      "summary": "[This Day] President of the Senate, Senator Godswill Akpabio, has declared that the establishment of state police would help end banditry, kidnapping and other forms of insecurity, assuring the people of Zamfara State…",
-     "published": "2026-12-29T12:41+00:00",
-     "image": ""
-    },
-    {
-     "title": "Nigeria: How 18 Months of Talks Yielded $1bn Ajaokuta Steel Deal - Power Minister",
-     "link": "https://allafrica.com/stories/202612290319.html",
-     "summary": "[This Day] Power Minister, Joseph Tegbe, has stressed that the federal government's renewed drive to revive the Ajaokuta Steel Company culminated in a partnership with Ukrainian interests envisaging an initial…",
-     "published": "2026-12-29T12:41+00:00",
-     "image": ""
-    },
-    {
-     "title": "Nigeria: Govt Denies Diverting $20bn Reserves to Chagoury, Faults Misread of Economist Report",
-     "link": "https://allafrica.com/stories/202612290318.html",
-     "summary": "[This Day] The federal government yesterday dismissed allegations that $20 billion in foreign reserves was diverted to companies linked to businessman Gilbert Chagoury.",
-     "published": "2026-12-29T12:41+00:00",
-     "image": ""
-    },
-    {
-     "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
-     "link": "https://allafrica.com/stories/202612290317.html",
-     "summary": "[This Day] Abuja -- The West African Health Organisation (WAHO) has warned that West Africa remains vulnerable to future epidemics, calling on governments across the Economic Community of West African States (ECOWAS) to…",
      "published": "2026-12-29T12:41+00:00",
      "image": ""
     }
